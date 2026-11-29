@@ -1,0 +1,6726 @@
+{
+  "source": "https://elden.dingdangmarket.com/data-browser",
+  "extractedAt": "2026-09-02T17:41:12.802Z",
+  "tabs": {
+    "inside": [
+      {
+        "entry_id": "8000000",
+        "entry_name": "提升血量上限",
+        "entry_type": "能力",
+        "explanation": "生命值上限+10% / +15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8010000",
+        "entry_name": "提升专注值上限",
+        "entry_type": "能力",
+        "explanation": "专注值上限+10% / +15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8010100",
+        "entry_name": "减少专注值消耗",
+        "entry_type": "能力",
+        "explanation": "专注值消耗-10% / -15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8020000",
+        "entry_name": "提升精力上限",
+        "entry_type": "能力",
+        "explanation": "精力值上限+10% / +15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8020200",
+        "entry_name": "提升精力恢复速度",
+        "entry_type": "能力",
+        "explanation": "精力回复速度+4点/秒 / +6点/秒",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8100000",
+        "entry_name": "提升物理攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的物理属性伤害+6% / +9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8100100",
+        "entry_name": "提升魔力属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的魔力属性伤害+6% / +9% / +12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8100200",
+        "entry_name": "提升火属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的火属性伤害+6% / +9% / +12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8100300",
+        "entry_name": "提升雷属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的雷属性伤害+6% / +9% / +12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8100400",
+        "entry_name": "提升圣属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的圣属性伤害+6% / +9% / +12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8110000",
+        "entry_name": "附加异常状态中毒",
+        "entry_type": "附加异常状态",
+        "explanation": "附加中毒值18 / 23 / 30",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110100",
+        "entry_name": "附加异常状态出血",
+        "entry_type": "附加异常状态",
+        "explanation": "附加出血值18 / 23 / 30",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110200",
+        "entry_name": "附加异常状态催眠",
+        "entry_type": "附加异常状态",
+        "explanation": "附加睡眠值18 / 23 / 30",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110400",
+        "entry_name": "附加异常状态腐败",
+        "entry_type": "附加异常状态",
+        "explanation": "附加腐败值18 / 23 / 30",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110500",
+        "entry_name": "附加异常状态冻伤",
+        "entry_type": "附加异常状态",
+        "explanation": "附加冻伤值18 / 23 / 30",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110700",
+        "entry_name": "武器变为火属性",
+        "entry_type": "武器属性",
+        "explanation": "降低物理攻击力25 / 30 / 35 / 26，\n并增加火属性攻击力25 / 30 / 35 / 26",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110800",
+        "entry_name": "武器变为魔力属性",
+        "entry_type": "武器属性",
+        "explanation": "降低物理攻击力25 / 30 / 35 / 26，\n并增加魔力属性攻击力25 / 30 / 35 / 26",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8110900",
+        "entry_name": "武器变为雷属性",
+        "entry_type": "武器属性",
+        "explanation": "降低物理攻击力25 / 30 / 35 / 26，\n并增加雷属性攻击力25 / 30 / 35 / 26",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8111000",
+        "entry_name": "武器变为圣属性",
+        "entry_type": "武器属性",
+        "explanation": "降低物理攻击力25 / 30 / 35 / 26，\n并增加圣属性攻击力25 / 30 / 35 / 26",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8120000",
+        "entry_name": "提升让敌人失去平衡的能力",
+        "entry_type": "攻击力",
+        "explanation": "造成的削韧+10% / +15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8130000",
+        "entry_name": "强化致命一击",
+        "entry_type": "攻击力",
+        "explanation": "致命一击造成的伤害+12% / +18% / +24%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8140000",
+        "entry_name": "提升瓦解防御的能力",
+        "entry_type": "攻击力",
+        "explanation": "攻击举盾防御的敌人时，敌人消耗的精力值+30% / +45% / +60%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8200000",
+        "entry_name": "提升物理减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的物理属性伤害-12% / -18%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8200100",
+        "entry_name": "提升魔力属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的魔力属性伤害-12% / -16% / -20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8200200",
+        "entry_name": "提升火属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的火属性伤害-12% / -16% / -20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8200300",
+        "entry_name": "提升雷属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的雷属性伤害-12% / -16% / -20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8200400",
+        "entry_name": "提升圣属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的圣属性伤害-12% / -16% / -20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8200500",
+        "entry_name": "提升物理以外的减伤率",
+        "entry_type": "减伤率",
+        "explanation": "减少受到的除物理外伤害-12% / -18%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210000",
+        "entry_name": "提升对中毒的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "中毒异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210100",
+        "entry_name": "提升对出血的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "出血异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210200",
+        "entry_name": "提升对催眠的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "催眠异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210300",
+        "entry_name": "提升对骤死的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "骤死异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210400",
+        "entry_name": "提升对腐败的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "腐败异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210500",
+        "entry_name": "提升对冻伤的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "冻伤异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8210600",
+        "entry_name": "提升对发狂的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "发狂异常耐受上限+57 / +75 / +112点",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8220000",
+        "entry_name": "提升防御强度",
+        "entry_type": "能力",
+        "explanation": "防御时，最终损失的精力值-10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8220001",
+        "entry_name": "提升防御强度+1",
+        "entry_type": "能力",
+        "explanation": "防御时，最终损失的精力值-15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8220002",
+        "entry_name": "提升防御强度+2",
+        "entry_type": "能力",
+        "explanation": "防御时，最终损失的精力值-20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8230000",
+        "entry_name": "提升强韧度",
+        "entry_type": "能力",
+        "explanation": "受到的韧性伤害-25% / -38%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8300000",
+        "entry_name": "提升双手共持时的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "双手共持武器时造成的伤害+12% / +15% / +18%",
+        "note": "仅增益双手共持模组\n钩爪/碎星大剑等成对武器/弓箭/法术等无法加成",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8300100",
+        "entry_name": "提升双手共持时，造成失去平衡的能力",
+        "entry_type": "攻击力",
+        "explanation": "双手共持武器时造成的韧性伤害+5% / +6% / +7%",
+        "note": "仅增益双手共持模组\n钩爪/碎星大剑等成对武器/弓箭/法术等无法加成",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8310000",
+        "entry_name": "提升双手各持时的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "双手各持武器时造成的伤害+12% / +15% / +18%",
+        "note": "仅增益成对模组，双武器或成对武器共持\n弓箭/法术等无法加成",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8310100",
+        "entry_name": "提升双手各持时，造成失去平衡的能力",
+        "entry_type": "攻击力",
+        "explanation": "双手各持武器时造成的韧性伤害+5% / +6% / +7%",
+        "note": "仅增益成对模组，双武器或成对武器共持\n弓箭/法术等无法加成",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8320000",
+        "entry_name": "强化连续攻击的最后攻击",
+        "entry_type": "攻击力",
+        "explanation": "连续攻击的最后攻击伤害+21% / +26% / +31%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8320100",
+        "entry_name": "强化蓄力攻击",
+        "entry_type": "攻击力",
+        "explanation": "蓄力攻击的伤害+6% / +9% / +12%",
+        "note": "仅增加武器的满蓄力攻击\n法术/战技的蓄力攻击无法加成",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8320300",
+        "entry_name": "强化跳跃攻击",
+        "entry_type": "攻击力",
+        "explanation": "跳跃攻击造成的伤害+14% / +17% / +20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8320400",
+        "entry_name": "蓄力攻击时，提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "使用蓄力攻击时，产生一个10秒增益状态，受到的伤害-34%\n内置11秒冷却时间",
+        "note": "",
+        "superposability": "不同级别可叠加"
+      },
+      {
+        "entry_id": "8330000",
+        "entry_name": "强化魔法",
+        "entry_type": "强化",
+        "explanation": "魔法造成的伤害+5% / +8% / +11% (只要用魔法杖打出的都算)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330100",
+        "entry_name": "强化祷告",
+        "entry_type": "强化",
+        "explanation": "祷告造成的伤害+5% / +8% / +11%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330200",
+        "entry_name": "强化魔法的蓄力施展",
+        "entry_type": "强化",
+        "explanation": "蓄力魔法的伤害+9% / +13% / +18%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330300",
+        "entry_name": "强化祷告的蓄力执行",
+        "entry_type": "强化",
+        "explanation": "蓄力祷告的伤害+9% / +13% / +18%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330400",
+        "entry_name": "缩短魔法、祷告的咏唱时间",
+        "entry_type": "强化",
+        "explanation": "增加相当于30 / 60点灵巧所带来的施法速度",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330500",
+        "entry_name": "延长魔法、祷告的有效时间",
+        "entry_type": "强化",
+        "explanation": "延长魔法、祷告的有效时间(延长为200%，向下取整)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330600",
+        "entry_name": "减少魔法、祷告专注值消耗",
+        "entry_type": "强化",
+        "explanation": "魔法、祷告专注值消耗-10% / -15% / -20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8330700",
+        "entry_name": "龙飨祷告对武器附加增伤【龙】",
+        "entry_type": "强化",
+        "explanation": "使用龙飨祷告会对武器施加45秒“龙特攻”附魔，\n对古龙造成1.2倍伤害，对普通龙造成1.3倍伤害",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8330900",
+        "entry_name": "咏唱魔法、祷告时，提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "咏唱魔法、祷告时，受到的伤害-18%",
+        "note": "",
+        "superposability": ""
+      },
+      {
+        "entry_id": "8340000",
+        "entry_name": "强化射击",
+        "entry_type": "强化",
+        "explanation": "箭矢造成的伤害+7% / +10% / +14%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8340100",
+        "entry_name": "降低射击时，伤害随距离递减的影响",
+        "entry_type": "强化",
+        "explanation": "弓弩基础射程距离+30% / +40% / +50%(基础射程为50)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8350000",
+        "entry_name": "提升战技攻击力",
+        "entry_type": "攻击力",
+        "explanation": "战技造成的伤害+15% / +18% / +21%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8350200",
+        "entry_name": "减少战技专注值消耗",
+        "entry_type": "强化",
+        "explanation": "战技专注值消耗-12% / -18% / -24%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8350400",
+        "entry_name": "格挡时，发动黄金式奉还",
+        "entry_type": "强化",
+        "explanation": "能以格挡消除魔法、祷告，再释放光芒球",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8360000",
+        "entry_name": "强化自然累积绝招量表",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表累积速率+6%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8370000",
+        "entry_name": "缩短技艺的冷却时间",
+        "entry_type": "技艺/绝招",
+        "explanation": "技艺冷却时间-10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8380000",
+        "entry_name": "强化咆哮与吐息",
+        "entry_type": "强化",
+        "explanation": "增加15%吐息和咆哮造成的伤害",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8390000",
+        "entry_name": "强化投掷壶",
+        "entry_type": "强化",
+        "explanation": "增加20%投掷壶造成的伤害",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8400000",
+        "entry_name": "强化调香术",
+        "entry_type": "强化",
+        "explanation": "增加15%调香类道具造成的伤害",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8410000",
+        "entry_name": "强化闪避能力",
+        "entry_type": "强化",
+        "explanation": "增强闪避动作无敌帧",
+        "note": "各角色的闪避无敌帧情况不同，具体不作展开。",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8410100",
+        "entry_name": "闪避时，在周围降下落雷",
+        "entry_type": "额外效果",
+        "explanation": "翻滚、后跃闪避时，能在周围降下落雷",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8420000",
+        "entry_name": "强化防御反击",
+        "entry_type": "强化",
+        "explanation": "防御反击造成的伤害+17% / +20% / +23%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8420100",
+        "entry_name": "防御反击时，触发圣属性攻击",
+        "entry_type": "额外效果",
+        "explanation": "使出防御反击时，能引发圣属性的爆炸",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8420200",
+        "entry_name": "防御反击时，触发召唤攻击",
+        "entry_type": "额外效果",
+        "explanation": "使出防御反击时，能召唤因死迷途者攻击",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8430000",
+        "entry_name": "强化突刺反击",
+        "entry_type": "强化",
+        "explanation": "触发突刺反击时，额外造成物理伤害+10% / +15% / +20%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8440000",
+        "entry_name": "提升圣杯瓶恢复量",
+        "entry_type": "恢复",
+        "explanation": "红露滴圣杯瓶恢复量+20% / +30%",
+        "note": "与“使用圣杯瓶时，改为缓慢恢复”不能叠加",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8440200",
+        "entry_name": "使用圣杯瓶时，改为缓慢恢复",
+        "entry_type": "恢复",
+        "explanation": "使用圣杯瓶时，能缓慢恢复血量",
+        "note": "与“提升圣杯瓶恢复量”不能叠加",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8450000",
+        "entry_name": "急速冲刺时，喷出熔岩",
+        "entry_type": "额外效果",
+        "explanation": "能在急速冲刺的起点喷出熔岩",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8450100",
+        "entry_name": "急速冲刺时，刮起冰风暴",
+        "entry_type": "额外效果",
+        "explanation": "能在急速冲刺的起点刮起冰风暴",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8460000",
+        "entry_name": "慢步移动时，形成黑暗消除自身存在",
+        "entry_type": "额外效果",
+        "explanation": "慢步移动时，身影会变得难以辨认\n也会消除脚步声",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8460100",
+        "entry_name": "慢步移动时，剧烈燃烧周围",
+        "entry_type": "额外效果",
+        "explanation": "慢步移动时，能引发剧烈自燃\n连同周围一起燃烧",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8460200",
+        "entry_name": "慢步移动时，迸发剧烈癫火",
+        "entry_type": "额外效果",
+        "explanation": "慢步移动时，能迸发剧烈黄色癫火",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8460300",
+        "entry_name": "慢步移动时，释放咒魂",
+        "entry_type": "额外效果",
+        "explanation": "慢步移动时，能释放穷追不舍的咒魂",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8460400",
+        "entry_name": "慢步移动时，降下磅礡的星雨",
+        "entry_type": "额外效果",
+        "explanation": "慢步移动时，能在空中召唤出黑暗星云\n降下磅礡的星雨",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8460500",
+        "entry_name": "慢步移动时，召唤红落雷",
+        "entry_type": "额外效果",
+        "explanation": "慢步移动时，能在周围召唤红落雷",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8500000",
+        "entry_name": "打倒敌人时，增加获得的卢恩",
+        "entry_type": "能力",
+        "explanation": "获得的卢恩+10%，仅对击杀奖励有效",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8510000",
+        "entry_name": "提升观察力",
+        "entry_type": "能力",
+        "explanation": "观察力+20",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8520000",
+        "entry_name": "敌人比较不会攻击自己",
+        "entry_type": "能力",
+        "explanation": "仇恨增益-300 / -450 / -600",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8530000",
+        "entry_name": "一定时间间隔内，形成多支辉剑",
+        "entry_type": "额外效果",
+        "explanation": "辉剑会先后形成，自动攻击敌人",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8530100",
+        "entry_name": "一定时间间隔内，形成大量辉剑",
+        "entry_type": "额外效果",
+        "explanation": "辉剑会先后形成，自动攻击敌人",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8530200",
+        "entry_name": "一定时间间隔内，形成巨大辉剑",
+        "entry_type": "额外效果",
+        "explanation": "辉剑会先后形成，自动攻击敌人",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8540000",
+        "entry_name": "持续恢复血量",
+        "entry_type": "恢复",
+        "explanation": "每秒恢复1点生命值",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8600100",
+        "entry_name": "攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "每次攻击固定回复4点生命值",
+        "note": "",
+        "superposability": "未知",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8600200",
+        "entry_name": "攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "每次攻击固定回复1点专注值",
+        "note": "",
+        "superposability": "未知",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8600300",
+        "entry_name": "攻击时，敌人偶尔会骤死",
+        "entry_type": "额外效果",
+        "explanation": "命中可触发骤死判定；概率由敌人分档和判定时剩余血量决定。",
+        "note": "剩余血量依次为(75%,100%]、(50%,75%]、(25%,50%]、(0%,25%]时，第1档：5% / 7% / 9% / 15%；第2档：3% / 5% / 7% / 13%；第3档：0% / 2% / 4% / 6%；第4档：0% / 0% / 1% / 2%。无对应敌人标记时不触发。判定按敌人独立计时，成功或失败均重置，间隔须超过0.5秒；首次无需等待。这是直接骤死，不是咒死量表。",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8610000",
+        "entry_name": "连续攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "连续攻击回复血量，回复最大生命值的3%，内置4秒冷却时间",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8610100",
+        "entry_name": "连续攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "连续攻击回复专注值，回复最大专注值的10%，内置4秒冷却时间",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8610300",
+        "entry_name": "蓄力攻击时，追加魔力属性攻击",
+        "entry_type": "额外效果",
+        "explanation": "蓄力攻击时，追加75点基础魔力属性伤害，1点削韧，3号冲击力",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8610400",
+        "entry_name": "蓄力攻击时，追加火属性攻击",
+        "entry_type": "额外效果",
+        "explanation": "蓄力攻击时，追加75点基础火属性伤害，1点削韧，3号冲击力",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8610500",
+        "entry_name": "蓄力攻击时，追加雷属性攻击",
+        "entry_type": "额外效果",
+        "explanation": "蓄力攻击时，追加75点基础雷属性伤害，1点削韧，3号冲击力",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8610600",
+        "entry_name": "蓄力攻击时，追加圣属性攻击",
+        "entry_type": "额外效果",
+        "explanation": "蓄力攻击时，追加75点基础圣属性伤害，1点削韧，3号冲击力",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8610700",
+        "entry_name": "连续攻击时，仅限一次提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "连续攻击时，触发仅一次的减伤效果，受到的伤害-38% / -48% / -60%\n可持续30秒，内置31秒冷却时间",
+        "note": "",
+        "superposability": "不同级别可叠加"
+      },
+      {
+        "entry_id": "8620000",
+        "entry_name": "受到损伤时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "每次受到伤害回复2点专注值",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8620100",
+        "entry_name": "受到损伤时，提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "每次受到伤害，触发减伤效果，受到的伤害-21%\n效果持续10秒，内置11秒冷却时间",
+        "note": "",
+        "superposability": "不同级别可叠加"
+      },
+      {
+        "entry_id": "8630000",
+        "entry_name": "打倒敌人时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "击杀一名敌人后，固定回复20点生命值",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8630100",
+        "entry_name": "打倒敌人时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "击杀一名敌人后，固定回复最大专注值的4%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8630200",
+        "entry_name": "打倒多名敌人时，释放咒魂",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能释放穷追不舍的咒魂",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8630300",
+        "entry_name": "打倒多名敌人时，形成魅惑烟雾",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能形成魅惑烟雾",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8630400",
+        "entry_name": "打倒多名敌人时，召唤怨魂",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能召唤穷追不舍的怨魂群",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8630500",
+        "entry_name": "打倒多名敌人时，形成熔岩",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能形成滚烫熔岩",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8630600",
+        "entry_name": "打倒多名敌人时，形成寒气冻雾",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能形成寒气冻雾",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8630700",
+        "entry_name": "打倒多名敌人时，降下落雷",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能降下落雷",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8630800",
+        "entry_name": "打倒多名敌人时，形成黄金冲击波",
+        "entry_type": "额外效果",
+        "explanation": "打倒多名敌人时，能形成黄金冲击波",
+        "note": "",
+        "superposability": "不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8640000",
+        "entry_name": "致命一击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "致命一击回复血量，回复最大生命值的18%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8640100",
+        "entry_name": "致命一击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "致命一击回复专注值，回复最大专注值的10%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8650000",
+        "entry_name": "防御成功时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复10点生命值",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8650100",
+        "entry_name": "防御成功时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8652000",
+        "entry_name": "防御成功时，提升强韧度",
+        "entry_type": "能力",
+        "explanation": "10秒内，受到的韧性伤害-12%，内置11秒冷却时间",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "8652100",
+        "entry_name": "防御成功时，提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "10秒内，受到的伤害-12%，内置11秒冷却时间",
+        "note": "",
+        "superposability": "不同级别可叠加"
+      },
+      {
+        "entry_id": "8660000",
+        "entry_name": "血量偏低时，提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "生命值小于40%时，造成的伤害+13% / +17% / +21%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8660101",
+        "entry_name": "血量偏低时，提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "生命值小于40%时，受到的伤害-29% / -38% / -48%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8660200",
+        "entry_name": "致命一击时，附加异常状态出血",
+        "entry_type": "附加异常状态",
+        "explanation": "致命一击时，为武器附魔，\n65秒内，增加30点物理攻击力，50点出血值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8660300",
+        "entry_name": "血量偏低时，展开圣域",
+        "entry_type": "额外效果",
+        "explanation": "生命值小于40%时，展开圣域\n圣域：附近的友方单位，受到的伤害-20%，\n每1.5秒回复10点生命值，持续35秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8670000",
+        "entry_name": "血量全满时，提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "生命值为100%时，造成的伤害+7% / +10.5% / +14%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8670101",
+        "entry_name": "血量全满时，提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "生命值为100%时，受到的伤害-24% / -32% / -40%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8690000",
+        "entry_name": "陷入中毒时，形成毒性烟雾",
+        "entry_type": "额外效果",
+        "explanation": "陷入中毒时，释放中毒值为200点的毒性烟雾",
+        "note": "中毒状态触发一次范围判定，每个目标只结算一次200点中毒累积。之后残留的烟雾不会持续重复累积。",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8690100",
+        "entry_name": "陷入发狂时，释放癫火",
+        "entry_type": "额外效果",
+        "explanation": "陷入发狂时，释放癫火，每束癫火附带90点发狂值，\n造成125点基础火属性伤害，5点削韧，2号冲击力",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8690200",
+        "entry_name": "陷入猩红腐败时，形成腐败烟雾",
+        "entry_type": "额外效果",
+        "explanation": "陷入猩红腐败时，释放腐败值为300点的腐败烟雾",
+        "note": "猩红腐败状态触发一次范围判定，每个目标只结算一次300点腐败累积。之后残留的烟雾不会持续重复累积。",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8690300",
+        "entry_name": "陷入冻伤时，形成寒气冻雾",
+        "entry_type": "额外效果",
+        "explanation": "陷入冻伤时，释放冻伤值为300点的寒气冻雾",
+        "note": "冻伤状态触发一次范围判定，每个目标只结算一次300点冻伤累积。之后残留的烟雾不会持续重复累积。",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8690400",
+        "entry_name": "陷入催眠时，形成催眠烟雾",
+        "entry_type": "额外效果",
+        "explanation": "陷入催眠时，释放睡眠值为29点的催眠烟雾",
+        "note": "催眠烟雾持续6秒，每次命中累积29点睡眠。同一目标的命中记录间隔为0.2秒；处于烟雾范围内可反复累积。",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "8970000",
+        "entry_name": "赐福王的余威",
+        "entry_type": "突袭事件",
+        "explanation": "根据新发现的赐福数量，提升攻击力",
+        "note": "以全队新发现的赐福计数，每处使各属性攻击力乘以1.02，最多计入10处。达到上限时约提升21.9%",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20720.png"
+      },
+      {
+        "entry_id": "8970010",
+        "entry_name": "智慧的汇集",
+        "entry_type": "突袭事件",
+        "explanation": "攻击时，偶尔能夺取大量卢恩",
+        "note": "命中后进行随机判定，成功率8%，获得10000卢恩。两次有效判定间隔超过1.2秒。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20721.png"
+      },
+      {
+        "entry_id": "8970020",
+        "entry_name": "融合的生命",
+        "entry_type": "突袭事件",
+        "explanation": "使用圣杯瓶时，也会恢复专注值",
+        "note": "饮用圣杯瓶时，额外恢复专注值上限的30%。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20722.png"
+      },
+      {
+        "entry_id": "8970030",
+        "entry_name": "恶魔的添翼",
+        "entry_type": "突袭事件",
+        "explanation": "根据持有卢恩的多寡，提升攻击力",
+        "note": "随当前持有卢恩提高各属性攻击力：5万为20%，10万为30%，90万为90%，1000万达到200%上限。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20723.png"
+      },
+      {
+        "entry_id": "8970040",
+        "entry_name": "冷冽海市蜃楼",
+        "entry_type": "突袭事件",
+        "explanation": "在生死关头时，能隐藏自己的身影；短暂时间内，让所有攻击失效",
+        "note": "仍存活且即将承受致命损伤时触发，隐藏身影并使攻击失效，持续5秒。在死亡后复活，或是触碰赐福之后，就能够再次使用。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20724.png"
+      },
+      {
+        "entry_id": "8970050",
+        "entry_name": "野兽的“猎捕”",
+        "entry_type": "突袭事件",
+        "explanation": "连续攻击时，恢复包含我方人物的精力，并提升精力恢复速度",
+        "note": "按连击计数触发。触发时恢复15米范围内我方人物100点精力，并使精力恢复速度提高5点，持续15秒。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20725.png"
+      },
+      {
+        "entry_id": "8970060",
+        "entry_name": "安定世界的力量",
+        "entry_type": "突袭事件",
+        "explanation": "在濒死时，偶尔能自行脱险；受到救援时，会提升攻击力",
+        "note": "满足濒死触发条件时，有30%概率自行脱险。受到救援后，各属性攻击力提高10%，持续45秒。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20726.png"
+      },
+      {
+        "entry_id": "9021400",
+        "entry_name": "夜与火的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "发动战技后，能附加魔力或火属性攻击力",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9030900",
+        "entry_name": "暗月的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "攻击时，能降低敌人的魔力属性减伤率",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9031000",
+        "entry_name": "无上庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出蓄力攻击时，能释放光波",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9031400",
+        "entry_name": "亵渎的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "打倒敌人时，能恢复血量",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9031500",
+        "entry_name": "玛雷家的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "打倒敌人后提升攻击力；每层物理、魔力、火、雷、圣属性攻击力×1.011",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9031700",
+        "entry_name": "黄金律法的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出蓄力攻击时，能治愈所有异常状态，并消除暂时性的效果",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9040200",
+        "entry_name": "命定之死的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "命中后持续0.8秒，每0.1秒减少目标最大血量的1%，并额外减少2点血量",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9040500",
+        "entry_name": "碎星的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "双手各持一把武器，在连续攻击的第一记攻击，能形成拉近敌人的重力波",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9040800",
+        "entry_name": "毁灭的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出蓄力攻击时，能形成重力波",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9041000",
+        "entry_name": "复仇的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "打倒敌人后可叠加强化；每层血量、专注、精力上限及各属性攻击力×1.007，所受各类伤害×0.999",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9060400",
+        "entry_name": "龙王的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "跳跃重攻击会产生变化：自己化为雷云，再用缠绕雷电的剑身贯穿敌人",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9071000",
+        "entry_name": "绝望的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "攻击命中的敌人，较容易无关血量多寡立刻死亡",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9081000",
+        "entry_name": "恶兆王的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出致命一击时，能引发火焰爆炸",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9090200",
+        "entry_name": "战无不胜的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "受到损伤时，能通过攻击恢复部分血量",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9111500",
+        "entry_name": "女王的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出蓄力攻击时，能形成圣属性的冲击波",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9122000",
+        "entry_name": "亵渎的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "打倒敌人时，能恢复血量",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9130300",
+        "entry_name": "黑暗的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "攻击时，偶尔会形成星云：星云会在短时间内爆炸消失",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9150400",
+        "entry_name": "黄金一族的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出蓄力攻击时，能产生冲击波，也能撼动地面",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9151100",
+        "entry_name": "祖灵的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "攻击时，偶尔会暂时降低周围敌人的减伤率",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9160900",
+        "entry_name": "大古龙的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "蓄力发动战技后，能附加雷属性攻击力",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9170100",
+        "entry_name": "鲜血君王的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "周围人物陷入异常状态出血时，能提升攻击力",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9200600",
+        "entry_name": "巨人的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "发动战技后，能在周围燃起接连形成的火焰柱",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9210600",
+        "entry_name": "飞龙的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出致命一击时，能释放龙焰",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9230500",
+        "entry_name": "初始之王的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "使出蓄力攻击时，能提升攻击力",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9330900",
+        "entry_name": "满月的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "在咏唱魔法、祷告时，能消除敌人的法，再借力形成辉剑",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9420000",
+        "entry_name": "将军的庇佑",
+        "entry_type": "庇佑",
+        "explanation": "重攻击时，能一次射出多支箭",
+        "note": "",
+        "superposability": "无",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "9990100",
+        "entry_name": "追踪者的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3力气 +3灵巧",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990200",
+        "entry_name": "守护者的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3生命力 +3耐力",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990300",
+        "entry_name": "铁之眼的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3耐力 +3灵巧",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990400",
+        "entry_name": "女爵的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3灵巧 +3智力",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990500",
+        "entry_name": "无赖的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3生命力 +3力气",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990600",
+        "entry_name": "复仇者的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3信仰 +3感应",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990700",
+        "entry_name": "隐士的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3集中力 +3智力",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "9990800",
+        "entry_name": "执行者的不甘",
+        "entry_type": "不甘",
+        "explanation": "+3灵巧 +3感应",
+        "note": "",
+        "superposability": "同种不甘不可叠加"
+      },
+      {
+        "entry_id": "8320500",
+        "entry_name": "提升近战攻击力",
+        "entry_type": "攻击力",
+        "explanation": "近战攻击造成的伤害+9% / +12% / +15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8320600",
+        "entry_name": "强化冲刺攻击",
+        "entry_type": "攻击力",
+        "explanation": "冲刺攻击造成的伤害+20% / +24% / +28%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8320700",
+        "entry_name": "强化翻滚攻击",
+        "entry_type": "攻击力",
+        "explanation": "翻滚攻击造成的伤害+20% / +24% / +28%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6999300",
+        "entry_name": "山顶的恩惠",
+        "entry_type": "特殊地形",
+        "explanation": "冻伤量表的累积与冻伤的损伤减半；周围人物陷入异常状态冻伤时，提升攻击力",
+        "note": "来源：山顶。冻伤量表累积减少50%，冻伤损伤为原来的50%。周围人物发生冻伤时，各属性攻击力提高15%，持续20秒。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/22206.png"
+      },
+      {
+        "entry_id": "6999100",
+        "entry_name": "“隐城”诺克拉缇欧的恩惠",
+        "entry_type": "特殊地形",
+        "explanation": "在落败时仅限一次，能自行脱险；并暂时强化自身",
+        "note": "来源：“隐城”诺克拉缇欧。落败时仅限一次自行脱险；之后血量、专注值、精力上限提高30%，持续40秒。另在10秒内，每0.5秒恢复血量上限的5%加1点血量；每1秒补充3点绝招量表，持续10秒。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/22291.png"
+      },
+      {
+        "entry_id": "6999200",
+        "entry_name": "腐败森林的恩惠",
+        "entry_type": "特殊地形",
+        "explanation": "不会受到猩红腐败影响，提升血量上限；受到损伤时，能通过攻击恢复部分血量",
+        "note": "来源：腐败森林。免疫猩红腐败，血量上限提高25%；受伤后可通过攻击恢复部分血量。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/22291.png"
+      },
+      {
+        "entry_id": "6999610",
+        "entry_name": "大空洞的恩惠",
+        "entry_type": "特殊地形",
+        "explanation": "让结晶的诅咒气息失效；圣杯瓶数量归零时，能累积绝招量表",
+        "note": "来源：大空洞，破坏结晶后获得。结晶的诅咒气息失效。存活时，圣杯瓶从非零变为零会补充100点绝招量表，并使自然充能速度提高30%，持续40秒。该临时增益期间不会重复触发；需要再次经历瓶数从非零归零。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/22297.png"
+      },
+      {
+        "entry_id": "98290",
+        "entry_name": "大卢恩的虚像",
+        "entry_type": "特殊地形",
+        "explanation": "加快绝招量表的自然累积速度；此外，战斗结束后，会额外获得暗痕",
+        "note": "来源：大空洞的神授塔。额外每1秒自然补充1点绝招量表；战斗结束后额外获得暗痕。",
+        "superposability": "不适用",
+        "icon": "assets/affix-icons/20690.png"
+      }
+    ],
+    "outside": [
+      {
+        "entry_id": "7000000",
+        "entry_name": "生命力+1",
+        "entry_type": "能力",
+        "explanation": "+1点生命力(固定+20点生命值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000001",
+        "entry_name": "生命力+2",
+        "entry_type": "能力",
+        "explanation": "+2点生命力(固定+40点生命值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000002",
+        "entry_name": "生命力+3",
+        "entry_type": "能力",
+        "explanation": "+3点生命力(固定+60点生命值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000090",
+        "entry_name": "提升血量上限",
+        "entry_type": "能力",
+        "explanation": "+5点生命力(固定+100点生命值上限)",
+        "note": "深海的黑夜、深海的暗夜",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000100",
+        "entry_name": "集中力+1",
+        "entry_type": "能力",
+        "explanation": "+1点集中力(固定+5点专注值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000101",
+        "entry_name": "集中力+2",
+        "entry_type": "能力",
+        "explanation": "+2点集中力(固定+10点专注值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000102",
+        "entry_name": "集中力+3",
+        "entry_type": "能力",
+        "explanation": "+3点集中力(固定+15点专注值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000190",
+        "entry_name": "提升专注值上限",
+        "entry_type": "能力",
+        "explanation": "+5点集中力(固定+25点专注值上限)",
+        "note": "智的黑夜、智的暗夜",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000200",
+        "entry_name": "耐力+1",
+        "entry_type": "能力",
+        "explanation": "+1点耐力(固定+2点精力值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000201",
+        "entry_name": "耐力+2",
+        "entry_type": "能力",
+        "explanation": "+2点耐力(固定+4点精力值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000202",
+        "entry_name": "耐力+3",
+        "entry_type": "能力",
+        "explanation": "+3点耐力(固定+6点精力值上限)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000290",
+        "entry_name": "提升精力上限",
+        "entry_type": "能力",
+        "explanation": "+5点耐力(固定+10点精力值上限)",
+        "note": "猎人的黑夜、猎人的暗夜",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000300",
+        "entry_name": "力气+1",
+        "entry_type": "能力",
+        "explanation": "+1点力气",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000301",
+        "entry_name": "力气+2",
+        "entry_type": "能力",
+        "explanation": "+2点力气",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000302",
+        "entry_name": "力气+3",
+        "entry_type": "能力",
+        "explanation": "+3点力气",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000400",
+        "entry_name": "灵巧+1",
+        "entry_type": "能力",
+        "explanation": "+1点灵巧",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000401",
+        "entry_name": "灵巧+2",
+        "entry_type": "能力",
+        "explanation": "+2点灵巧",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000402",
+        "entry_name": "灵巧+3",
+        "entry_type": "能力",
+        "explanation": "+3点灵巧",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000500",
+        "entry_name": "智力+1",
+        "entry_type": "能力",
+        "explanation": "+1点智力",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000501",
+        "entry_name": "智力+2",
+        "entry_type": "能力",
+        "explanation": "+2点智力",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000502",
+        "entry_name": "智力+3",
+        "entry_type": "能力",
+        "explanation": "+3点智力",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000600",
+        "entry_name": "信仰+1",
+        "entry_type": "能力",
+        "explanation": "+1点信仰",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000601",
+        "entry_name": "信仰+2",
+        "entry_type": "能力",
+        "explanation": "+2点信仰",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000602",
+        "entry_name": "信仰+3",
+        "entry_type": "能力",
+        "explanation": "+3点信仰",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000700",
+        "entry_name": "感应+1",
+        "entry_type": "能力",
+        "explanation": "+1点感应",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000701",
+        "entry_name": "感应+2",
+        "entry_type": "能力",
+        "explanation": "+2点感应",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000702",
+        "entry_name": "感应+3",
+        "entry_type": "能力",
+        "explanation": "+3点感应",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000800",
+        "entry_name": "缩短技艺的冷却时间+1",
+        "entry_type": "技艺/绝招",
+        "explanation": "技艺冷却时间-5%",
+        "note": "只缩短技艺的冷却计时，不改变绝招充能。复仇者灵体的恢复、隐士属性残渣的生成、执行者妖刀的解放积累不属于该冷却计时，不能按这项词条的比例换算。",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000801",
+        "entry_name": "缩短技艺的冷却时间+2",
+        "entry_type": "技艺/绝招",
+        "explanation": "技艺冷却时间-7.5%",
+        "note": "只缩短技艺的冷却计时，不改变绝招充能。复仇者灵体的恢复、隐士属性残渣的生成、执行者妖刀的解放积累不属于该冷却计时，不能按这项词条的比例换算。",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000802",
+        "entry_name": "缩短技艺的冷却时间+3",
+        "entry_type": "技艺/绝招",
+        "explanation": "技艺冷却时间-10%",
+        "note": "只缩短技艺的冷却计时，不改变绝招充能。复仇者灵体的恢复、隐士属性残渣的生成、执行者妖刀的解放积累不属于该冷却计时，不能按这项词条的比例换算。",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000900",
+        "entry_name": "自然累积绝招量表+1",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表自然累积速率+5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000901",
+        "entry_name": "自然累积绝招量表+2",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表自然累积速率+7.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7000902",
+        "entry_name": "自然累积绝招量表+3",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表自然累积速率+10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001000",
+        "entry_name": "强韧度+1",
+        "entry_type": "能力",
+        "explanation": "受到的韧性伤害-5%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7001001",
+        "entry_name": "强韧度+2",
+        "entry_type": "能力",
+        "explanation": "受到的韧性伤害-10%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7001002",
+        "entry_name": "强韧度+3",
+        "entry_type": "能力",
+        "explanation": "受到的韧性伤害-15%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7001400",
+        "entry_name": "提升物理攻击力",
+        "entry_type": "攻击力",
+        "explanation": "物理攻击力+4%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001401",
+        "entry_name": "提升物理攻击力+1",
+        "entry_type": "攻击力",
+        "explanation": "物理攻击力+5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001402",
+        "entry_name": "提升物理攻击力+2",
+        "entry_type": "攻击力",
+        "explanation": "物理攻击力+6%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001500",
+        "entry_name": "提升魔力属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "魔力属性攻击力+4.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001501",
+        "entry_name": "提升魔力属性攻击力+1",
+        "entry_type": "攻击力",
+        "explanation": "魔力属性攻击力+5.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001502",
+        "entry_name": "提升魔力属性攻击力+2",
+        "entry_type": "攻击力",
+        "explanation": "魔力属性攻击力+6.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001600",
+        "entry_name": "提升火属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "火属性攻击力+4.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001601",
+        "entry_name": "提升火属性攻击力+1",
+        "entry_type": "攻击力",
+        "explanation": "火属性攻击力+5.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001602",
+        "entry_name": "提升火属性攻击力+2",
+        "entry_type": "攻击力",
+        "explanation": "火属性攻击力+6.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001700",
+        "entry_name": "提升雷属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "雷属性攻击力+4.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001701",
+        "entry_name": "提升雷属性攻击力+1",
+        "entry_type": "攻击力",
+        "explanation": "雷属性攻击力+5.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001702",
+        "entry_name": "提升雷属性攻击力+2",
+        "entry_type": "攻击力",
+        "explanation": "雷属性攻击力+6.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001800",
+        "entry_name": "提升圣属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "圣属性攻击力+4.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001801",
+        "entry_name": "提升圣属性攻击力+1",
+        "entry_type": "攻击力",
+        "explanation": "圣属性攻击力+5.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7001802",
+        "entry_name": "提升圣属性攻击力+2",
+        "entry_type": "攻击力",
+        "explanation": "圣属性攻击力+6.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7002600",
+        "entry_name": "提升魔力属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的魔力属性伤害-10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7002700",
+        "entry_name": "提升火属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的火属性伤害-10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7002800",
+        "entry_name": "提升雷属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的雷属性伤害-10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7002900",
+        "entry_name": "提升圣属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的圣属性伤害-10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003000",
+        "entry_name": "提升对中毒的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点中毒异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003100",
+        "entry_name": "提升对出血的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点出血异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003200",
+        "entry_name": "提升对催眠的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点催眠异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003300",
+        "entry_name": "提升对死亡的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点死亡异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003400",
+        "entry_name": "提升对猩红腐败的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点猩红腐败异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003500",
+        "entry_name": "提升对冻伤的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点冻伤异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7003600",
+        "entry_name": "提升对发狂的抵抗力",
+        "entry_type": "对异常状态的抵抗力",
+        "explanation": "+75点发狂异常耐受上限",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7005600",
+        "entry_name": "受到损伤的当下，能通过攻击恢复部分血量",
+        "entry_type": "恢复",
+        "explanation": "最近一次被攻击的4s内，可通过攻击恢复这部分虚血\n每次攻击的恢复量=武器基础回血量×动作回血倍率",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7006000",
+        "entry_name": "提升双手共持时，造成失去平衡的能力",
+        "entry_type": "攻击力",
+        "explanation": "双手共持时，造成的削韧+5%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7006100",
+        "entry_name": "提升双手各持时，造成失去平衡的能力",
+        "entry_type": "攻击力",
+        "explanation": "双手各持时，造成的削韧+5%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7010200",
+        "entry_name": "使用圣杯瓶时，连同恢复周围我方人物",
+        "entry_type": "队伍成员",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7010500",
+        "entry_name": "【追踪者】发动绝招时，能燃起火焰、蔓延周围",
+        "entry_type": "仅限特定角色",
+        "explanation": "每秒造成35点基础火属性伤害",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7010700",
+        "entry_name": "【女爵】以短剑使出连续攻击时，\n能对着周围的敌人，再次上演最近做过的行动",
+        "entry_type": "仅限特定角色",
+        "explanation": "女爵用短剑连续攻击，用出整套动作最后一下时触发重演\n重演造成伤害的40%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7010900",
+        "entry_name": "【复仇者】发动绝招时，能以自己的血量为代价完全恢复我方人物的血量",
+        "entry_type": "仅限特定角色",
+        "explanation": "扣除自身最大生命值的50%，恢复周围友军最大生命值的100%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7011000",
+        "entry_name": "【守护者】延长技艺的有效时间",
+        "entry_type": "仅限特定角色",
+        "explanation": "技艺从单次伤害变为，不蓄力持续4秒，蓄力持续7秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7011200",
+        "entry_name": "【复仇者】发动绝招时，能引发灵火爆炸",
+        "entry_type": "仅限特定角色",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7011600",
+        "entry_name": "【守护者】以戟蓄力攻击时，能引发旋风",
+        "entry_type": "仅限特定角色",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7011700",
+        "entry_name": "【执行者】在绝招发动期间，能以咆哮恢复血量",
+        "entry_type": "仅限特定角色",
+        "explanation": "恢复最大生命值的15%，内置0.9秒冷却时间",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7012000",
+        "entry_name": "【守护者】发动绝招时，能缓慢恢复周围我方人物的血量",
+        "entry_type": "仅限特定角色",
+        "explanation": "每秒恢复最大生命值的10%+12",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7012200",
+        "entry_name": "血量偏低时，包含周围我方人物缓慢恢复血量",
+        "entry_type": "恢复",
+        "explanation": "生命值量小于40%时，50秒内，\n每秒恢复最大生命值的0.5%+1，内置50秒冷却时间",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7012300",
+        "entry_name": "血量偏低时，能提升减伤率",
+        "entry_type": "减伤率",
+        "explanation": "生命值量小于40%时，受到的伤害-16%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7020000",
+        "entry_name": "【追踪者】发动技艺时，轻攻击能使出缠绕火焰的追加攻击(仅限大剑)",
+        "entry_type": "仅限特定角色",
+        "explanation": "使用技艺后用大剑进行轻攻击，造成武器面板的155%伤害，削韧16.5武器+20点火属性攻击力，持续20秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7030000",
+        "entry_name": "身在图腾碑石周围时，能提升强韧度",
+        "entry_type": "能力",
+        "explanation": "在图腾碑石周围时，受到的韧性伤害-50%，内置30秒冷却时间\n该效果为触发型而非“光环效果”，\n只要无赖释放绝招“图腾石碑”的时候你在周围，就能触发\n反过来说，如果释放的时候你不在周围，之后靠近石碑不能触发效果",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7030200",
+        "entry_name": "食用苔药等等道具时，能恢复血量",
+        "entry_type": "恢复",
+        "explanation": "使用对应道具后立即回复50点生命值，\n然后每秒回复最大生命值的0.5%+1，持续20秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7030600",
+        "entry_name": "防御成功时，能累积绝招量表",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表+1",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7030700",
+        "entry_name": "防御时，变得容易被敌人攻击",
+        "entry_type": "行动",
+        "explanation": "仇恨增益+300",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7030800",
+        "entry_name": "使出致命一击时，加快累积绝招量表",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表+5",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7030900",
+        "entry_name": "涂抹油脂类道具时，能额外提升物理攻击力",
+        "entry_type": "攻击力",
+        "explanation": "30秒内，增加物理伤害+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7031200",
+        "entry_name": "【复仇者】发动绝招时，能强化家人与我方人物",
+        "entry_type": "仅限特定角色",
+        "explanation": "30秒内，造成的伤害+25%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7031300",
+        "entry_name": "【无赖】在技艺发动期间，受到攻击时\n能提升攻击力与精力上限",
+        "entry_type": "仅限特定角色",
+        "explanation": "20秒内，最大精力值+20%，造成的伤害+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7031800",
+        "entry_name": "【女爵】从背后使出致命一击后，\n自己的身影会变得难以辨识，并消除脚步声",
+        "entry_type": "仅限特定角色",
+        "explanation": "10秒内，\n敌人靠视觉发现你的概率变为0.01%\n敌人靠听觉发现你的概率变为0",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7031900",
+        "entry_name": "使出致命一击时，能获得卢恩",
+        "entry_type": "null",
+        "explanation": "+600卢恩",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7032200",
+        "entry_name": "受到攻击时，能提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "10秒内，造成的伤害+15%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7032400",
+        "entry_name": "【追踪者】发动能力时，能累积绝招量表",
+        "entry_type": "仅限特定角色",
+        "explanation": "绝招量表+18",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7032700",
+        "entry_name": "【女爵】在绝招发动期间，打倒敌人时能提升攻击力",
+        "entry_type": "仅限特定角色",
+        "explanation": "在12.5秒内，如果击杀敌人，会触发30秒增益状态，\n造成的伤害+15%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7032800",
+        "entry_name": "【隐士】收集属性痕时，能触发“魔法之境”",
+        "entry_type": "仅限特定角色",
+        "explanation": "产生持续30秒的“魔法之境”，\n在周围的玩家造成的魔力属性伤害+15%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7032900",
+        "entry_name": "【隐士】发动绝招时，\n自己陷入异常状态出血，提升攻击力",
+        "entry_type": "仅限特定角色",
+        "explanation": "引发特殊的出血异常，固定扣除自身最大生命值的20%\n30秒内，造成的伤害+16%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7033200",
+        "entry_name": "【追踪者】技艺的使用次数+1",
+        "entry_type": "仅限特定角色",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7033400",
+        "entry_name": "【守护者】在能力发动期间，防御成功时能形成冲击波",
+        "entry_type": "仅限特定角色",
+        "explanation": "造成固定100点物理伤害，5点削韧，3号冲击力",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7034100",
+        "entry_name": "【隐士】发动绝招时，能提升血量上限",
+        "entry_type": "仅限特定角色",
+        "explanation": "30秒内，提升生命值上限50%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7034400",
+        "entry_name": "【执行者】提升技艺发动期间的攻击力\n但攻击时会减少血量",
+        "entry_type": "仅限特定角色",
+        "explanation": "发动技艺时，每次攻击-10点生命值，\n造成的伤害+8%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7034500",
+        "entry_name": "【执行者】在技艺发动期间，\n妖刀进入解放状态时，能恢复血量",
+        "entry_type": "仅限特定角色",
+        "explanation": "固定回复100点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7034600",
+        "entry_name": "【铁之眼】蓄力发动绝招时，附加异常状态中毒",
+        "entry_type": "仅限特定角色",
+        "explanation": "附带300点中毒值，造成中毒异常，\n40秒内，每秒扣除敌人最大生命值的0.1%+10",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7034700",
+        "entry_name": "【铁之眼】发动绝招后，强化突刺反击",
+        "entry_type": "仅限特定角色",
+        "explanation": "30秒内，触发突刺反击时，造成的物理伤害+20%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7035100",
+        "entry_name": "使出致命一击时，能提升精力的恢复速度",
+        "entry_type": "恢复",
+        "explanation": "15秒内，精力回复速度+10点/秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7035400",
+        "entry_name": "通过肢体动作“盘腿坐”，能累积发狂量表",
+        "entry_type": "行动",
+        "explanation": "每2秒+10点发狂值，\n触发发狂异常时，扣除最大生命值10%+100，\n固定扣除30点专注值，造成2.4秒特殊发狂硬直",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7035500",
+        "entry_name": "引发异常状态发狂后，能持续恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "引发发狂异常后，25秒内，每0.5秒回复1点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7035700",
+        "entry_name": "切换武器时，能附加随机的属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "10秒内，增加随机属性的攻击力+20",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7035800",
+        "entry_name": "附加属性攻击力时，能提升属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "魔力/火/雷/圣属性伤害+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7035900",
+        "entry_name": "切换武器时，能提升物理攻击力",
+        "entry_type": "攻击力",
+        "explanation": "10秒内，物理攻击力+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7036100",
+        "entry_name": "防御成功时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复8点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7040000",
+        "entry_name": "强化轻攻击的第一记攻击",
+        "entry_type": "攻击力",
+        "explanation": "轻击第一下造成的伤害+15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7040100",
+        "entry_name": "强化防御反击",
+        "entry_type": "攻击力",
+        "explanation": "防御反击造成的伤害+18%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7040200",
+        "entry_name": "强化致命一击",
+        "entry_type": "攻击力",
+        "explanation": "致命一击造成的伤害+23%",
+        "note": "碎身巨颚专属遗物\n可以和\"强化致命一击\"叠加\n爵的黑夜/爵的暗夜互相无法叠加",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7040201",
+        "entry_name": "强化致命一击+1 (爵的黑夜)",
+        "entry_type": "攻击力",
+        "explanation": "致命一击造成的伤害+20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7040300",
+        "entry_name": "提升投掷壶的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "投掷壶造成的伤害+15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7040400",
+        "entry_name": "提升投掷小刀的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "投投掷小刀造成的伤害+15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7040500",
+        "entry_name": "提升使用辉石、重力石道具的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "投投掷石头造成的伤害+15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043000",
+        "entry_name": "强化咆哮与吐息",
+        "entry_type": "攻击力",
+        "explanation": "咆哮与吐息造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043100",
+        "entry_name": "强化调香术",
+        "entry_type": "攻击力",
+        "explanation": "调香术造成的伤害+30%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043200",
+        "entry_name": "强化挖石的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "挖石的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043300",
+        "entry_name": "强化卡利亚剑的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "卡利亚剑的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043400",
+        "entry_name": "强化辉剑的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "辉剑的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043500",
+        "entry_name": "强化隐形的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "隐形的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043600",
+        "entry_name": "强化结晶人的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "结晶人的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043700",
+        "entry_name": "强化重力的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "重力的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7043800",
+        "entry_name": "强化荆棘的魔法",
+        "entry_type": "魔法/祷告",
+        "explanation": "荆棘的魔法造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044000",
+        "entry_name": "强化黄金律法基本主义的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "黄金律法基本主义的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044100",
+        "entry_name": "强化王城古龙信仰的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "王城古龙信仰的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044200",
+        "entry_name": "强化巨人火焰的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "巨人火焰的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044300",
+        "entry_name": "强化狩猎神祇的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "狩猎神祇的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044400",
+        "entry_name": "强化野兽的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "野兽的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044500",
+        "entry_name": "强化癫火的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "癫火的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7044600",
+        "entry_name": "强化龙飨的祷告",
+        "entry_type": "魔法/祷告",
+        "explanation": "龙飨的祷告造成的伤害+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7050000",
+        "entry_name": "不包含自己，提升周围我方人物的精力恢复速度",
+        "entry_type": "队伍成员",
+        "explanation": "周围友方人物但不包括自己，精力恢复速度+4点/秒",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7050100",
+        "entry_name": "道具效用能扩及我方人物",
+        "entry_type": "队伍成员",
+        "explanation": "null",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7060000",
+        "entry_name": "每次打倒封印监牢里的囚犯，能提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害每次+5%，局内无限成长",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7060100",
+        "entry_name": "每次解开魔法师塔的机关，能提升专注值上限",
+        "entry_type": "能力",
+        "explanation": "专注值上限每次+18%，局内无限成长",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7060200",
+        "entry_name": "每次打倒黑夜入侵者，能提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害每次+7%，局内无限成长",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7070000",
+        "entry_name": "能显示地图上隐藏宝藏的位置",
+        "entry_type": "场地环境",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080000",
+        "entry_name": "装备三把以上类别为短剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080100",
+        "entry_name": "装备三把以上类别为直剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080200",
+        "entry_name": "装备三把以上类别为大剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080300",
+        "entry_name": "装备三把以上类别为特大剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080400",
+        "entry_name": "装备三把以上类别为曲剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080500",
+        "entry_name": "装备三把以上类别为大曲剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080600",
+        "entry_name": "装备三把以上类别为刀的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080700",
+        "entry_name": "装备三把以上类别为双头剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080800",
+        "entry_name": "装备三把以上类别为刺剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7080900",
+        "entry_name": "装备三把以上类别为重刺剑的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081000",
+        "entry_name": "装备三把以上类别为斧的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081100",
+        "entry_name": "装备三把以上类别为大斧的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081200",
+        "entry_name": "装备三把以上类别为槌的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081300",
+        "entry_name": "装备三把以上类别为大槌的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081400",
+        "entry_name": "装备三把以上类别为连枷的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081500",
+        "entry_name": "装备三把以上类别为矛的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081700",
+        "entry_name": "装备三把以上类别为大矛的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081800",
+        "entry_name": "装备三把以上类别为戟的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7081900",
+        "entry_name": "装备三把以上类别为镰刀的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082000",
+        "entry_name": "装备三把以上类别为拳头的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082100",
+        "entry_name": "装备三把以上类别为钩爪的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082200",
+        "entry_name": "装备三把以上类别为软鞭的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082300",
+        "entry_name": "装备三把以上类别为特大武器的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082400",
+        "entry_name": "装备三把以上类别为弓的武器，能提升攻击力",
+        "entry_type": "仅限特定武器",
+        "explanation": "造成的伤害+20%，指定放在背包里就可生效，用别的武器也可增伤",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082500",
+        "entry_name": "装备三把以上类别为手杖的武器，能提升专注值上限",
+        "entry_type": "仅限特定武器",
+        "explanation": "+10点集中力(固定+50点专注值上限)",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082600",
+        "entry_name": "装备三把以上类别为圣印记的武器，能提升专注值上限",
+        "entry_type": "仅限特定武器",
+        "explanation": "+10点集中力(固定+50点专注值上限)",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082700",
+        "entry_name": "装备三把以上类别为小盾的武器，能提升血量上限",
+        "entry_type": "仅限特定武器",
+        "explanation": "+10点生命力(固定+200点生命值上限)",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082800",
+        "entry_name": "装备三把以上类别为中盾的武器，能提升血量上限",
+        "entry_type": "仅限特定武器",
+        "explanation": "+10点生命力(固定+200点生命值上限)",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7082900",
+        "entry_name": "装备三把以上类别为大盾的武器，能提升血量上限",
+        "entry_type": "仅限特定武器",
+        "explanation": "+10点生命力(固定+200点生命值上限)",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7090000",
+        "entry_name": "提升打倒敌人时，绝招量表的累积量表",
+        "entry_type": "技艺/绝招",
+        "explanation": "绝招量表+5",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7090100",
+        "entry_name": "打倒敌人时，除了自己恢复周围我方人物的血量",
+        "entry_type": "队伍成员",
+        "explanation": "固定回复20点生命值，有0.5秒内置冷却时间",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7090300",
+        "entry_name": "在图腾碑石周围打倒敌人时，能恢复血量",
+        "entry_type": "恢复",
+        "explanation": "20秒内，每击杀一个敌人回复最大生命值的20%，\n不在图腾石碑周围也可触发回复，该buff会和图腾石碑增伤buff同时赋予\n只要无赖玩家释放图腾石碑时，其他玩家在附近能吃到增伤buff就可以",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7100100",
+        "entry_name": "攻击命中时，能恢复精力",
+        "entry_type": "恢复",
+        "explanation": "攻击成功时，+2点精力值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7100110",
+        "entry_name": "攻击成功时，能恢复精力+1 (野兽的黑夜)",
+        "entry_type": "恢复",
+        "explanation": "攻击成功时，+3点精力值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7110000",
+        "entry_name": "增加自己与我方人物获得的卢恩",
+        "entry_type": "队伍成员",
+        "explanation": "获得的卢恩+3.5%，仅对击杀奖励有效，全队有效",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7120000",
+        "entry_name": "出击时的武器，附加魔力属性攻击力",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "根据武器类型降低物理攻击力30/40/50/60，\n并增加魔力属性攻击力33/44/55/66",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120100",
+        "entry_name": "出击时的武器，附加火属性攻击力",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "根据武器类型降低物理攻击力30/40/50/60，\n并增加火属性攻击力33/44/55/66",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120200",
+        "entry_name": "出击时的武器，附加雷属性攻击力",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "根据武器类型降低物理攻击力30/40/50/60，\n并增加雷属性攻击力33/44/55/66",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120300",
+        "entry_name": "出击时的武器，附加圣属性攻击力",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "根据武器类型降低物理攻击力30/40/50/60，\n并增加圣属性攻击力33/44/55/66",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120400",
+        "entry_name": "出击时的武器，附加异常状态冻伤",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "附带35点基础冻伤值，武器造成的伤害-15%\n冻伤：扣除敌人最大生命值的10%+50，\n30秒内，玩家造成的伤害+15%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120500",
+        "entry_name": "出击时的武器，附加异常状态中毒",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "附带35点基础中毒值，武器造成的伤害-15%\n中毒：40秒内，每秒扣除敌人最大生命值的0.1%+10",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120600",
+        "entry_name": "出击时的武器，附加异常状态出血",
+        "entry_type": "出击时的武器(附加)",
+        "explanation": "附带25点基础出血值，武器造成的伤害-15%\n出血：扣除敌人最大生命值的12.5%+100",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7120900",
+        "entry_name": "出击时，会持有“石剑钥匙”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7121000",
+        "entry_name": "出击时，会持有“小型随身包包”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121100",
+        "entry_name": "出击时，会持有“火焰壶”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121200",
+        "entry_name": "出击时，会持有“魔力壶”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121300",
+        "entry_name": "出击时，会持有“雷电壶”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121400",
+        "entry_name": "出击时，会持有“圣水壶”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121500",
+        "entry_name": "出击时，会持有“兽骨毒飞刀”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121600",
+        "entry_name": "出击时，会持有“结晶飞刀”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121700",
+        "entry_name": "出击时，会持有“投掷匕首”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121800",
+        "entry_name": "出击时，会持有“崩裂辉石”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7121900",
+        "entry_name": "出击时，会持有“块状重力石”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122000",
+        "entry_name": "出击时，会持有“魅惑树枝”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122100",
+        "entry_name": "出击时，会持有“召咒魂铃”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122200",
+        "entry_name": "出击时，会持有“火油脂”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122300",
+        "entry_name": "出击时，会持有“魔力油脂”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122400",
+        "entry_name": "出击时，会持有“雷油脂”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122500",
+        "entry_name": "出击时，会持有“圣油脂”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122600",
+        "entry_name": "出击时，会持有“坚盾油脂”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7122700",
+        "entry_name": "出击时，武器战技改为“辉剑圆阵”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7122800",
+        "entry_name": "出击时，武器战技改为“重力”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7122900",
+        "entry_name": "出击时，武器战技改为“炎击”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123000",
+        "entry_name": "出击时，武器战技改为“熔岩火浆”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123100",
+        "entry_name": "出击时，武器战技改为“落雷”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123200",
+        "entry_name": "出击时，武器战技改为“雷击斩”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123300",
+        "entry_name": "出击时，武器战技改为“神圣刀刃”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123400",
+        "entry_name": "出击时，武器战技改为“祈祷一击”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123500",
+        "entry_name": "出击时，武器战技改为“毒雾”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123600",
+        "entry_name": "出击时，武器战技改为“双吻毒蛾”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123700",
+        "entry_name": "出击时，武器战技改为“血刃”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123800",
+        "entry_name": "出击时，武器战技改为“切腹”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7123900",
+        "entry_name": "出击时，武器战技改为“寒气冻雾”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124000",
+        "entry_name": "出击时，武器战技改为“冻霜踏地”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124100",
+        "entry_name": "出击时，武器战技改为“白影诱惑”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124300",
+        "entry_name": "出击时，武器战技改为“忍耐”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124400",
+        "entry_name": "出击时，武器战技改为“碎步”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124500",
+        "entry_name": "出击时，武器战技改为“风暴足”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124600",
+        "entry_name": "出击时，武器战技改为“决心”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7124700",
+        "entry_name": "出击时，武器战技改为“箭雨”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7126000",
+        "entry_name": "出击时，会持有“星光碎片”",
+        "entry_type": "出击时的道具",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7150000",
+        "entry_name": "防御反击成功时，能依照自己目前的血量提升伤害",
+        "entry_type": "攻击力",
+        "explanation": "提升防御反击伤害，提升数值为人物最大生命值的5%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7160000",
+        "entry_name": "突刺反击成功时，能恢复血量",
+        "entry_type": "恢复",
+        "explanation": "触发突刺反击时，回复人物最大生命值的2.5%\n突刺反击本身的物理伤害增益不同于艾尔登法环的30%变为10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7220000",
+        "entry_name": "【复仇者】与家人并肩战斗期间，能强化自身",
+        "entry_type": "仅限特定角色",
+        "explanation": "召唤家人时激活不同的增益效果\n海伦：玩家每秒回复1点生命值\n弗雷德利克：玩家造成的伤害+10%\n塞巴斯蒂安：玩家受到的魔力/火/雷/圣属性伤害-20%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7230000",
+        "entry_name": "在出击期间，减少于商店购物时所需的卢恩",
+        "entry_type": "场地环境",
+        "explanation": "物品出售价格-10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7230001",
+        "entry_name": "在出击期间，大幅减少于商店购物时所需的卢恩",
+        "entry_type": "场地环境",
+        "explanation": "物品出售价格-20%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7240000",
+        "entry_name": "受到损伤并被弹飞时，能提升强韧度与减伤率",
+        "entry_type": "减伤率",
+        "explanation": "玩家被击飞时，20秒内，受到的伤害-20%，受到的韧性伤害-20%",
+        "note": "",
+        "superposability": "未知"
+      },
+      {
+        "entry_id": "7260000",
+        "entry_name": "对陷入中毒的敌人，能强化攻击",
+        "entry_type": "行动",
+        "explanation": "对中毒的敌人造成的伤害+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7260300",
+        "entry_name": "对陷入猩红腐败的敌人，能强化攻击",
+        "entry_type": "行动",
+        "explanation": "对猩红腐败的敌人造成的伤害+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7260400",
+        "entry_name": "对陷入冻伤的敌人，能强化攻击",
+        "entry_type": "行动",
+        "explanation": "对冻伤的敌人造成的伤害+10%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7260700",
+        "entry_name": "周围人物陷入异常状态冻伤时，能隐藏自己的身影",
+        "entry_type": "行动",
+        "explanation": "隐身时间为5秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7260800",
+        "entry_name": "周围人物陷入中毒、腐败时，能提升攻击力 (智的黑夜)",
+        "entry_type": "行动",
+        "explanation": "20秒内，玩家造成的伤害+12%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7270100",
+        "entry_name": "【铁之眼】技艺的使用次数+1",
+        "entry_type": "仅限特定角色",
+        "explanation": "null",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7280000",
+        "entry_name": "【铁之眼】延长弱点显露的时间",
+        "entry_type": "仅限特定角色",
+        "explanation": "增加标记存在时间，标记存在22秒\n不使用这个词条的遗物为17.5秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7290000",
+        "entry_name": "【女爵】提升技艺造成的伤害",
+        "entry_type": "仅限特定角色",
+        "explanation": "重演从50%伤害变为60%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7310000",
+        "entry_name": "【无赖】延长绝招的有效时间",
+        "entry_type": "仅限特定角色",
+        "explanation": "墓碑存在时间从20秒变为30秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7330000",
+        "entry_name": "提升短剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330100",
+        "entry_name": "提升直剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330200",
+        "entry_name": "提升大剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330300",
+        "entry_name": "提升特大剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330400",
+        "entry_name": "提升曲剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330500",
+        "entry_name": "提升大曲剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330600",
+        "entry_name": "提升刀的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330700",
+        "entry_name": "提升双头剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330800",
+        "entry_name": "提升刺剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7330900",
+        "entry_name": "提升重刺剑的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331000",
+        "entry_name": "提升斧的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331100",
+        "entry_name": "提升大斧的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331200",
+        "entry_name": "提升槌的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331300",
+        "entry_name": "提升大槌的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331400",
+        "entry_name": "提升连枷的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331500",
+        "entry_name": "提升矛的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331700",
+        "entry_name": "提升大矛的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331800",
+        "entry_name": "提升戟的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7331900",
+        "entry_name": "提升镰刀的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7332000",
+        "entry_name": "提升拳头的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7332100",
+        "entry_name": "提升钩爪的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7332200",
+        "entry_name": "提升软鞭的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7332300",
+        "entry_name": "提升特大武器的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7332400",
+        "entry_name": "提升弓的攻击力",
+        "entry_type": "攻击力",
+        "explanation": "造成的伤害+9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7340000",
+        "entry_name": "以短剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340100",
+        "entry_name": "以直剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340200",
+        "entry_name": "以大剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340300",
+        "entry_name": "以特大剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340400",
+        "entry_name": "以曲剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340500",
+        "entry_name": "以大曲剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340600",
+        "entry_name": "以刀攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340700",
+        "entry_name": "以双头剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340800",
+        "entry_name": "以刺剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7340900",
+        "entry_name": "以重刺剑攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341000",
+        "entry_name": "以斧攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341100",
+        "entry_name": "以大斧攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341200",
+        "entry_name": "以槌攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341300",
+        "entry_name": "以大槌攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341400",
+        "entry_name": "以连枷攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341500",
+        "entry_name": "以矛攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341700",
+        "entry_name": "以大矛攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341800",
+        "entry_name": "以戟攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7341900",
+        "entry_name": "以镰刀攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7342000",
+        "entry_name": "以拳头攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7342100",
+        "entry_name": "以钩爪攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7342200",
+        "entry_name": "以软鞭攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7342300",
+        "entry_name": "以特大武器攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7342400",
+        "entry_name": "以弓攻击时，恢复血量",
+        "entry_type": "恢复",
+        "explanation": "固定回复15点生命值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350000",
+        "entry_name": "以短剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350100",
+        "entry_name": "以直剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350200",
+        "entry_name": "以大剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350300",
+        "entry_name": "以特大剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350400",
+        "entry_name": "以曲剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350500",
+        "entry_name": "以大曲剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350600",
+        "entry_name": "以刀攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350700",
+        "entry_name": "以双头剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350800",
+        "entry_name": "以刺剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7350900",
+        "entry_name": "以重刺剑攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351000",
+        "entry_name": "以斧攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351100",
+        "entry_name": "以大斧攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351200",
+        "entry_name": "以槌攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351300",
+        "entry_name": "以大槌攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351400",
+        "entry_name": "以连枷攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351500",
+        "entry_name": "以矛攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351700",
+        "entry_name": "以大矛攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351800",
+        "entry_name": "以戟攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7351900",
+        "entry_name": "以镰刀攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7352000",
+        "entry_name": "以拳头攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7352100",
+        "entry_name": "以钩爪攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7352200",
+        "entry_name": "以软鞭攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7352300",
+        "entry_name": "以特大武器攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7352400",
+        "entry_name": "以弓攻击时，恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "固定回复2点专注值",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630000",
+        "entry_name": "通过潜在能力，能比较容易找到短剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630100",
+        "entry_name": "通过潜在能力，能比较容易找到直剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630200",
+        "entry_name": "通过潜在能力，能比较容易找到大剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630300",
+        "entry_name": "通过潜在能力，能比较容易找到特大剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630400",
+        "entry_name": "通过潜在能力，能比较容易找到曲剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630500",
+        "entry_name": "通过潜在能力，能比较容易找到大曲剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630600",
+        "entry_name": "通过潜在能力，能比较容易找到刀",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630700",
+        "entry_name": "通过潜在能力，能比较容易找到双头剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630800",
+        "entry_name": "通过潜在能力，能比较容易找到刺剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6630900",
+        "entry_name": "通过潜在能力，能比较容易找到重刺剑",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631000",
+        "entry_name": "通过潜在能力，能比较容易找到斧",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631100",
+        "entry_name": "通过潜在能力，能比较容易找到大斧",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631200",
+        "entry_name": "通过潜在能力，能比较容易找到槌",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631300",
+        "entry_name": "通过潜在能力，能比较容易找到大槌",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631400",
+        "entry_name": "通过潜在能力，能比较容易找到连枷",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631500",
+        "entry_name": "通过潜在能力，能比较容易找到矛",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631600",
+        "entry_name": "通过潜在能力，能比较容易找到大矛",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631700",
+        "entry_name": "通过潜在能力，能比较容易找到戟",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631800",
+        "entry_name": "通过潜在能力，能比较容易找到镰刀",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6631900",
+        "entry_name": "通过潜在能力，能比较容易找到拳头",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632000",
+        "entry_name": "通过潜在能力，能比较容易找到钩爪",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632100",
+        "entry_name": "通过潜在能力，能比较容易找到软鞭",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632200",
+        "entry_name": "通过潜在能力，能比较容易找到特大武器",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632300",
+        "entry_name": "通过潜在能力，能比较容易找到弓",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632400",
+        "entry_name": "通过潜在能力，能比较容易找到大弓",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632500",
+        "entry_name": "通过潜在能力，能比较容易找到弩",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632600",
+        "entry_name": "通过潜在能力，能比较容易找到弩炮",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632700",
+        "entry_name": "通过潜在能力，能比较容易找到小盾",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632800",
+        "entry_name": "通过潜在能力，能比较容易找到中盾",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6632900",
+        "entry_name": "通过潜在能力，能比较容易找到大盾",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6633000",
+        "entry_name": "通过潜在能力，能比较容易找到手杖",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6633100",
+        "entry_name": "通过潜在能力，能比较容易找到圣印记",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "6633200",
+        "entry_name": "通过潜在能力，能比较容易找到火把",
+        "entry_type": "",
+        "explanation": "",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7006400",
+        "entry_name": "延长魔法、祷告的有效时间",
+        "entry_type": "魔法/祷告",
+        "explanation": "延长魔法、祷告的有效时间(延长50%，向下取整)",
+        "note": "送葬者专属遗物",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7006500",
+        "entry_name": "持续恢复专注值",
+        "entry_type": "恢复",
+        "explanation": "每5秒恢复1点专注值",
+        "note": "安定者们专属遗物",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7006600",
+        "entry_name": "提升近战攻击力",
+        "entry_type": "攻击力",
+        "explanation": "近战攻击造成的伤害+6%",
+        "note": "安定者们专属遗物\n包括近战武器打出的弹道型远程战技，也吃这个效果加成",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7006700",
+        "entry_name": "提升战技攻击力",
+        "entry_type": "攻击力",
+        "explanation": "战技造成的伤害+15%",
+        "note": "安定者们专属遗物",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "7036200",
+        "entry_name": "【学者】减缓技艺进行率的下降幅度",
+        "entry_type": "仅限特定角色",
+        "explanation": "技艺进行率的下降幅度-30",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7036300",
+        "entry_name": "【学者】使用技艺时，提升目标我方人物的攻击力",
+        "entry_type": "仅限特定角色",
+        "explanation": "30秒内，目标友方单位，造成的物理伤害+20%，\n造成的魔力/火/雷/圣属性伤害+15%\n学者自身无法享受这个效果，仅增益队友",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7036400",
+        "entry_name": "【学者】对上已用绝招连结的敌人，持续给予伤害",
+        "entry_type": "仅限特定角色",
+        "explanation": "连接的敌人固定每秒扣除15点生命值，但连接的扣血效果也传递，\n连接敌人越多效果越强，实际的扣血效率远大于每秒15点\n绝招效果持续时间为20秒",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7036500",
+        "entry_name": "【学者】每次使用技艺增加样本，能获得卢恩",
+        "entry_type": "仅限特定角色",
+        "explanation": "每次用技艺观察不同种类的敌人时，+1300点卢恩\n每局游戏，一种敌人只能触发一次增加卢恩",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7036800",
+        "entry_name": "【送葬者】发动绝招时，提升攻击力",
+        "entry_type": "仅限特定角色",
+        "explanation": "发动绝招时，40秒内，造成的伤害+14%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7036900",
+        "entry_name": "【送葬者】连击的最后攻击命中时，提升攻击力",
+        "entry_type": "仅限特定角色",
+        "explanation": "最后攻击命中时，20秒内，造成的伤害+12%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7037000",
+        "entry_name": "【送葬者】使用祷告将辅助效果附加在自己身上时\n提升物理攻击力",
+        "entry_type": "仅限特定角色",
+        "explanation": "60秒内，物理攻击力+15%",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7037300",
+        "entry_name": "【送葬者】发动绝招时，恢复触碰到的我方人物的血量",
+        "entry_type": "仅限特定角色",
+        "explanation": "绝招触碰的友方单位，固定回复(最大生命值的30%+100)",
+        "note": "",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7037600",
+        "entry_name": "连续攻击时，提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "连击累计阈值为17 / 30 / 45；各档增益持续1.5秒、分别计时，可同时生效并相乘。角标0-3表示前N档增益同时生效，合计增伤依次为5.00% / 11.82% / 21.89%；0为未触发。累计值由命中携带的连击计数决定，不等于固定攻击次数。",
+        "note": "玻璃项链专属词条；同名词条不重复叠加，可与带翼剑徽章、米莉森的义手同时生效。",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7037700",
+        "entry_name": "出现异常状态量表时，能缓慢提升攻击力",
+        "entry_type": "攻击力",
+        "explanation": "根据异常值存在的时间，逐步提升增加的伤害，共有10个阶段\n增伤值分别为3.5%/7%/11%/15.5%/20%/25%/30%/35%/40%/45%\n当人物获得任意异常值时，就会直接进入阶段1，增伤3.5%，\n之后每20秒会进行一次判定，如果判定时异常值仍然存在，则会提升到下一个阶段\n和状态触发与否无关，和异常条本身的进度以及长短无关\n在判定间隔之间异常值消失，但随后又生成的话，不会导致效果重置",
+        "note": "废弃物之王专属遗物",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7037800",
+        "entry_name": "减伤率降低时，偶尔会让敌人攻击失效",
+        "entry_type": "能力",
+        "explanation": "携带减伤降低效果时，每次受到直接攻击有20.00%概率免除该次直接伤害。判定逐项检查特殊效果的受伤倍率，任一属性倍率大于1即可；不以最终吸收率是否低于零为条件。",
+        "note": "按单项特殊效果检查受伤倍率：任意一种倍率大于1即满足条件，不要求最终面板减伤率为负。满足条件时，受击以20%概率触发，成功后跳过这次直接损伤的扣血分支。",
+        "superposability": "不可叠加",
+        "descriptionSource": "game-param/native · independent-description-20261027"
+      },
+      {
+        "entry_id": "7170100",
+        "entry_name": "受到损伤时，附加异常状态腐败",
+        "entry_type": "能力",
+        "explanation": "受到敌人攻击时，12秒内，武器附魔25点腐败值\n猩红腐败：40秒内，每1.3秒扣除敌人(最大生命值的0.15%+15)",
+        "note": "废弃物之王专属遗物",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7260900",
+        "entry_name": "周围陷入腐败时，持续恢复血量",
+        "entry_type": "恢复",
+        "explanation": "周围人物陷入异常状态猩红腐败时，\n15秒内，每1.3秒回复(最大生命值的0.15%+15)",
+        "note": "废弃物之王专属遗物",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7360600",
+        "entry_name": "出击时，武器魔法改为“魔法辉剑",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅隐士有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7360900",
+        "entry_name": "出击时，武器魔法改为“卡利亚大剑”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅隐士有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7361200",
+        "entry_name": "出击时，武器魔法改为“黑夜魔砾”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅隐士有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7361300",
+        "entry_name": "出击时，武器魔法改为“熔岩球”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅隐士有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7362100",
+        "entry_name": "出击时，武器魔法改为“责罚荆棘”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅隐士有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7370300",
+        "entry_name": "出击时，武器祷告改为“黄金之怒”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅复仇者有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7370400",
+        "entry_name": "出击时，武器祷告改为“雷电枪”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅复仇者有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7370600",
+        "entry_name": "出击时，武器祷告改为“火焰啊！”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅复仇者有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7370900",
+        "entry_name": "出击时，武器祷告改为“兽爪”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅复仇者有效",
+        "superposability": "不可叠加"
+      },
+      {
+        "entry_id": "7371500",
+        "entry_name": "出击时，武器祷告改为“龙焰”",
+        "entry_type": "出击时的武器(战技)",
+        "explanation": "",
+        "note": "仅复仇者有效",
+        "superposability": "不可叠加"
+      }
+    ],
+    "deep-outside": [
+      {
+        "entry_id": "6001400",
+        "entry_name": "提升物理攻击力+3",
+        "explanation": "物理攻击力+10.5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001401",
+        "entry_name": "提升物理攻击力+4",
+        "explanation": "物理攻击力+12%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001500",
+        "entry_name": "提升魔力属性攻击力+3",
+        "explanation": "魔力属性攻击力+10.5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001501",
+        "entry_name": "提升魔力属性攻击力+4",
+        "explanation": "魔力属性攻击力+12%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001600",
+        "entry_name": "提升火属性攻击力+3",
+        "explanation": "火属性攻击力+10.5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001601",
+        "entry_name": "提升火属性攻击力+4",
+        "explanation": "火属性攻击力+12%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001700",
+        "entry_name": "提升雷属性攻击力+3",
+        "explanation": "雷属性攻击力+10.5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001701",
+        "entry_name": "提升雷属性攻击力+4",
+        "explanation": "雷属性攻击力+12%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001800",
+        "entry_name": "提升圣属性攻击力+3",
+        "explanation": "圣属性攻击力+10.5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6001801",
+        "entry_name": "提升圣属性攻击力+4",
+        "explanation": "圣属性攻击力+12%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002600",
+        "entry_name": "提升魔力属性减伤率+1",
+        "explanation": "减少受到魔力属性伤害-15%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002601",
+        "entry_name": "提升魔力属性减伤率+2",
+        "explanation": "减少受到魔力属性伤害-16%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002700",
+        "entry_name": "提升火属性减伤率+1",
+        "explanation": "减少受到火属性伤害-15%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002701",
+        "entry_name": "提升火属性减伤率+2",
+        "explanation": "减少受到火属性伤害-16%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002800",
+        "entry_name": "提升雷属性减伤率+1",
+        "explanation": "减少受到雷属性伤害-15%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002801",
+        "entry_name": "提升雷属性减伤率+2",
+        "explanation": "减少受到雷属性伤害-16%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002900",
+        "entry_name": "提升圣属性减伤率+1",
+        "explanation": "减少受到圣属性伤害-15%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6002901",
+        "entry_name": "提升圣属性减伤率+2",
+        "explanation": "减少受到圣属性伤害-16%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003000",
+        "entry_name": "提升对中毒的抵抗力+1",
+        "explanation": "+110点中毒异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003001",
+        "entry_name": "提升对中毒的抵抗力+2",
+        "explanation": "+130点中毒异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003100",
+        "entry_name": "提升对出血的抵抗力+1",
+        "explanation": "+110点出血异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003101",
+        "entry_name": "提升对出血的抵抗力+2",
+        "explanation": "+130点出血异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003200",
+        "entry_name": "提升对催眠的抵抗力+1",
+        "explanation": "+110点催眠异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003201",
+        "entry_name": "提升对催眠的抵抗力+2",
+        "explanation": "+130点催眠异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003300",
+        "entry_name": "提升对骤死的抵抗力+1",
+        "explanation": "+110点死亡异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003301",
+        "entry_name": "提升对骤死的抵抗力+2",
+        "explanation": "+130点死亡异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003400",
+        "entry_name": "提升对腐败的抵抗力+1",
+        "explanation": "+110点猩红腐败异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003401",
+        "entry_name": "提升对腐败的抵抗力+2",
+        "explanation": "+130点猩红腐败异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003500",
+        "entry_name": "提升对冻伤的抵抗力+1",
+        "explanation": "+110点冻伤异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003501",
+        "entry_name": "提升对冻伤的抵抗力+2",
+        "explanation": "+130点冻伤异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6003600",
+        "entry_name": "提升对发狂的抵抗力+1",
+        "explanation": "+110点发狂异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6003601",
+        "entry_name": "提升对发狂的抵抗力+2",
+        "explanation": "+130点发狂异常耐受上限",
+        "entry_type": "对异常状态的抵抗力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6005600",
+        "entry_name": "受到损伤的当下能通过攻击恢复部分血量+1",
+        "explanation": "最近一次被攻击的4s内，可通过攻击恢复这部分粉(虚)血\n每次攻击的恢复量=武器基础回血量×动作回血倍率×1.25",
+        "entry_type": "恢复",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6005601",
+        "entry_name": "受到损伤的当下能通过攻击恢复部分血量+2",
+        "explanation": "最近一次被攻击的4s内，可通过攻击恢复这部分粉(虚)血\n每次攻击的恢复量=武器基础回血量×动作回血倍率×1.35",
+        "entry_type": "恢复",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6030200",
+        "entry_name": "食用苔药等等道具时能恢复血量+1",
+        "explanation": "使用对应道具后立即回复80点生命值，\n然后每秒回复最大生命值的0.5%+1，持续20秒",
+        "entry_type": "恢复",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6030600",
+        "entry_name": "防御成功时能累积绝招量表+1",
+        "explanation": "绝招量表+1.5",
+        "entry_type": "技艺/绝招",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6030800",
+        "entry_name": "使出致命一击时加快累积绝招量表+1",
+        "explanation": "绝招量表+6.5",
+        "entry_type": "技艺/绝招",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6030900",
+        "entry_name": "涂抹油脂类道具时能额外提升物理攻击力+1",
+        "explanation": "30秒内，增加物理伤害+17%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6030901",
+        "entry_name": "涂抹油脂类道具时能额外提升物理攻击力+2",
+        "explanation": "30秒内，增加物理伤害+20%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6035100",
+        "entry_name": "使出致命一击时能提升精力的恢复速度+1",
+        "explanation": "15秒内，精力回复速度+17点/秒",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6040100",
+        "entry_name": "强化防御反击+1",
+        "explanation": "防御反击造成的伤害+25%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6040101",
+        "entry_name": "强化防御反击+2",
+        "explanation": "防御反击造成的伤害+29%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6040300",
+        "entry_name": "提升投掷壶的攻击力+1",
+        "explanation": "投掷壶造成的伤害+30%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6040400",
+        "entry_name": "提升投掷小刀的攻击力+1",
+        "explanation": "投掷小刀造成的伤害+30%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6040500",
+        "entry_name": "提升使用辉石、重力石道具的攻击力+1",
+        "explanation": "投掷辉石、重力石造成的伤害+30%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6043100",
+        "entry_name": "强化调香术+1",
+        "explanation": "调香术造成的伤害+30%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6060300",
+        "entry_name": "每次打倒大教堂的强敌能提升血量上限",
+        "explanation": "每次生命值上限+5%",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6060400",
+        "entry_name": "每次打倒小型要塞的强敌能增加获得的卢恩、提升观察力",
+        "explanation": "每次获得的卢恩+5.5%，仅对击杀奖励有效，观察力+16",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6060500",
+        "entry_name": "每次打倒遗迹的强敌能提升感应",
+        "explanation": "每次感应+4",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6060600",
+        "entry_name": "每次打倒大型营地的强敌能提升精力上限",
+        "explanation": "每次精力值上限+7.5%",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6090000",
+        "entry_name": "提升打倒敌人时绝招量表的累积量+1",
+        "explanation": "绝招量表+6.5",
+        "entry_type": "技艺/绝招",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6160000",
+        "entry_name": "突刺反击成功时能恢复血量+1",
+        "explanation": "触发突刺反击时，回复人物最大生命值的3.3%",
+        "entry_type": "恢复",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6260000",
+        "entry_name": "对陷入中毒的敌人能强化攻击+1",
+        "explanation": "对中毒的敌人造成的伤害+16%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6260001",
+        "entry_name": "对陷入中毒的敌人能强化攻击+2",
+        "explanation": "对中毒的敌人造成的伤害+20%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6260300",
+        "entry_name": "对陷入猩红腐败的敌人能强化攻击+1",
+        "explanation": "对猩红腐败的敌人造成的伤害+16%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6260301",
+        "entry_name": "对陷入猩红腐败的敌人能强化攻击+2",
+        "explanation": "对猩红腐败的敌人造成的伤害+20%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6260400",
+        "entry_name": "对陷入冻伤的敌人能强化攻击+1",
+        "explanation": "对冻伤的敌人造成的伤害+16%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6260401",
+        "entry_name": "对陷入冻伤的敌人能强化攻击+2",
+        "explanation": "对冻伤的敌人造成的伤害+20%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6500000",
+        "entry_name": "【追踪者】技艺会附加引发异常状态出血的效果",
+        "explanation": "钩出附带60点出血值，钩回附带55点出血值",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500100",
+        "entry_name": "【守护者】发动技艺时能提升周围我方人物的减伤率",
+        "explanation": "30秒内，受到的伤害-18%",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500200",
+        "entry_name": "【铁之眼】技艺会附加引发异常状态中毒的效果，对上陷入中毒的敌人能给予大伤害",
+        "explanation": "附带70点中毒值，如果目标已经中毒，扣除敌人最大生命值的0.25%+250\n中毒：40秒内，每秒扣除敌人最大生命值的0.1%+10",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500300",
+        "entry_name": "【女爵】发动技艺时能进入短暂无敌状态",
+        "explanation": "产生12帧(0.4秒)无敌帧",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500400",
+        "entry_name": "【无赖】技艺命中敌人时能降低对方的攻击力",
+        "explanation": "13秒内，敌人造成的伤害-13%",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500500",
+        "entry_name": "【复仇者】发动能力时能提升专注值上限",
+        "explanation": "每次发动能力【死灵术】，提升专注值上限，局内无限成长\n最多可成长60次，封顶+51%专注值上限\n第1~20次：每次成长+0.75%专注值上限\n第21~40次：每次成长+0.85%专注值上限\n第41~60次：每次成长+0.95%专注值上限",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500600",
+        "entry_name": "【隐士】收集属性痕时能提升该属性的减伤率",
+        "explanation": "30秒内，受到对应属性的伤害-20%",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500700",
+        "entry_name": "【执行者】发动能力时能缓慢恢复血量",
+        "explanation": "每次发动能力【不屈】，25秒内，每秒回复最大生命值的0.27%+3",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6600000",
+        "entry_name": "周围陷入催眠时提升攻击力",
+        "explanation": "周围有任意角色催眠后，造成伤害+12%，持续20秒",
+        "entry_type": "行动",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6600001",
+        "entry_name": "周围陷入催眠时提升攻击力+1",
+        "explanation": "周围有任意角色催眠后，造成伤害+22%，持续20秒",
+        "entry_type": "行动",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6600100",
+        "entry_name": "周围陷入发狂时提升攻击力",
+        "explanation": "周围有任意角色发狂后，造成伤害+12%，持续20秒",
+        "entry_type": "行动",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6600101",
+        "entry_name": "周围陷入发狂时提升攻击力+1",
+        "explanation": "周围有任意角色发狂后，造成伤害+22%，持续20秒",
+        "entry_type": "行动",
+        "note": "",
+        "superposability": "不同级别可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6610400",
+        "entry_name": "提升血量上限",
+        "explanation": "生命值上限+10%",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6610500",
+        "entry_name": "提升专注值上限",
+        "explanation": "专注值上限+15%",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6610600",
+        "entry_name": "提升精力上限",
+        "explanation": "精力值上限+12%",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6610700",
+        "entry_name": "减少专注值消耗",
+        "explanation": "专注值消耗-8%",
+        "entry_type": "能力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6610800",
+        "entry_name": "提升属性攻击力",
+        "explanation": "魔力/火/雷/圣属性伤害+5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6610801",
+        "entry_name": "提升属性攻击力+1",
+        "explanation": "魔力/火/雷/圣属性伤害+8%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6610802",
+        "entry_name": "提升属性攻击力+2",
+        "explanation": "魔力/火/雷/圣属性伤害+10%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611001",
+        "entry_name": "提升物理减伤率+1",
+        "explanation": "受到的物理属性伤害-10.5%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611002",
+        "entry_name": "提升物理减伤率+2",
+        "explanation": "受到的物理属性伤害-12%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611100",
+        "entry_name": "提升属性减伤率",
+        "explanation": "受到的魔力/火/雷/圣属性伤害-6%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6611101",
+        "entry_name": "提升属性减伤率+1",
+        "explanation": "受到的魔力/火/雷/圣属性伤害-10.5%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611102",
+        "entry_name": "提升属性减伤率+2",
+        "explanation": "受到的魔力/火/雷/圣属性伤害-12%",
+        "entry_type": "减伤率",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611200",
+        "entry_name": "强化魔法",
+        "explanation": "魔法造成的伤害+5% (只要用魔法杖打出的都算)",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6611201",
+        "entry_name": "强化魔法+1",
+        "explanation": "魔法造成的伤害+8.5% (只要用魔法杖打出的都算)",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611202",
+        "entry_name": "强化魔法+2",
+        "explanation": "魔法造成的伤害+10% (只要用魔法杖打出的都算)",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611300",
+        "entry_name": "强化祷告",
+        "explanation": "祷告造成的伤害+5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6611301",
+        "entry_name": "强化祷告+1",
+        "explanation": "祷告造成的伤害+8.5%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611302",
+        "entry_name": "强化祷告+2",
+        "explanation": "祷告造成的伤害+10%",
+        "entry_type": "攻击力",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "1"
+      },
+      {
+        "entry_id": "6611400",
+        "entry_name": "提升圣杯瓶恢复量",
+        "explanation": "增加红露滴圣杯瓶10%恢复量",
+        "entry_type": "恢复",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621000",
+        "entry_name": "出击时，会持有“漫红结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621100",
+        "entry_name": "出击时，会持有“红结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621200",
+        "entry_name": "出击时，会持有“蓝结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621300",
+        "entry_name": "出击时，会持有“斑斓硬露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621400",
+        "entry_name": "出击时，会持有“红泡状露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621500",
+        "entry_name": "出击时，会持有“珍珠泡状露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621600",
+        "entry_name": "出击时，会持有“涌红结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621700",
+        "entry_name": "出击时，会持有“涌绿结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621800",
+        "entry_name": "出击时，会持有“珍珠硬露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6621900",
+        "entry_name": "出击时，会持有“连刺破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622000",
+        "entry_name": "出击时，会持有“大刺破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622100",
+        "entry_name": "出击时，会持有“风结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622200",
+        "entry_name": "出击时，会持有“爆裂结晶露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622300",
+        "entry_name": "出击时，会持有“铅化硬露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622400",
+        "entry_name": "出击时，会持有“细枝破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622500",
+        "entry_name": "出击时，会持有“红漩泡状露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622600",
+        "entry_name": "出击时，会持有“蓝秘密露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622700",
+        "entry_name": "出击时，会持有“岩刺破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622800",
+        "entry_name": "出击时，会持有“带火破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6622900",
+        "entry_name": "出击时，会持有“带魔力破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6623000",
+        "entry_name": "出击时，会持有“带雷破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6623100",
+        "entry_name": "出击时，会持有“带圣破露滴”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6624000",
+        "entry_name": "出击时，会持有“振奋香”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6624100",
+        "entry_name": "出击时，会持有“火花香”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6624200",
+        "entry_name": "出击时，会持有“铁壶香药”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6624300",
+        "entry_name": "出击时，会持有“狂热香药”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6624400",
+        "entry_name": "出击时，会持有“毒发喷雾”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6624500",
+        "entry_name": "出击时，会持有“酸蚀喷雾”",
+        "explanation": "-",
+        "entry_type": "出击时的道具",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630000",
+        "entry_name": "通过潜在能力能比较容易找到短剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630100",
+        "entry_name": "通过潜在能力能比较容易找到直剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630200",
+        "entry_name": "通过潜在能力能比较容易找到大剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630300",
+        "entry_name": "通过潜在能力能比较容易找到特大剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630400",
+        "entry_name": "通过潜在能力能比较容易找到曲剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630500",
+        "entry_name": "通过潜在能力能比较容易找到大曲剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630600",
+        "entry_name": "通过潜在能力能比较容易找到刀",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630700",
+        "entry_name": "通过潜在能力能比较容易找到双头剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630800",
+        "entry_name": "通过潜在能力能比较容易找到刺剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6630900",
+        "entry_name": "通过潜在能力能比较容易找到重刺剑",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631000",
+        "entry_name": "通过潜在能力能比较容易找到斧",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631100",
+        "entry_name": "通过潜在能力能比较容易找到大斧",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631200",
+        "entry_name": "通过潜在能力能比较容易找到槌",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631300",
+        "entry_name": "通过潜在能力能比较容易找到大槌",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631400",
+        "entry_name": "通过潜在能力能比较容易找到连枷",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631500",
+        "entry_name": "通过潜在能力能比较容易找到矛",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631600",
+        "entry_name": "通过潜在能力能比较容易找到大矛",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631700",
+        "entry_name": "通过潜在能力能比较容易找到戟",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631800",
+        "entry_name": "通过潜在能力能比较容易找到镰刀",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6631900",
+        "entry_name": "通过潜在能力能比较容易找到拳头",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632000",
+        "entry_name": "通过潜在能力能比较容易找到钩爪",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632100",
+        "entry_name": "通过潜在能力能比较容易找到软鞭",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632200",
+        "entry_name": "通过潜在能力能比较容易找到特大武器",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632300",
+        "entry_name": "通过潜在能力能比较容易找到弓",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632400",
+        "entry_name": "通过潜在能力能比较容易找到大弓",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632500",
+        "entry_name": "通过潜在能力能比较容易找到弩",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632600",
+        "entry_name": "通过潜在能力能比较容易找到弩炮",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632700",
+        "entry_name": "通过潜在能力能比较容易找到小盾",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632800",
+        "entry_name": "通过潜在能力能比较容易找到中盾",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6632900",
+        "entry_name": "通过潜在能力能比较容易找到大盾",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6633000",
+        "entry_name": "通过潜在能力能比较容易找到手杖",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6633100",
+        "entry_name": "通过潜在能力能比较容易找到圣印记",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6633200",
+        "entry_name": "通过潜在能力能比较容易找到火把",
+        "explanation": "-",
+        "entry_type": "武器池",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6640000",
+        "entry_name": "【追踪者】提升集中力但降低生命力",
+        "explanation": "等级1时，集中力+1，生命力-1\n等级12时达到变化最大值，集中力+10，生命力-5",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6640100",
+        "entry_name": "【追踪者】提升智力、信仰但降低力气、灵巧",
+        "explanation": "等级1时，智力+1，信仰+1，力气-1，灵巧-1\n等级12时达到变化最大值，智力+15，信仰+15，力气-7、灵巧-5",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6641000",
+        "entry_name": "【守护者】提升力气、灵巧但降低生命力",
+        "explanation": "等级1时，力气+1，灵巧+2，生命力-1\n等级12时达到变化最大值，力气+9，灵巧+19，生命力-8",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6641100",
+        "entry_name": "【守护者】提升集中力、信仰但降低生命力",
+        "explanation": "等级1时，集中力+1，信仰+2，生命力-1\n等级12时达到变化最大值，集中力+8，信仰+17，生命力-6",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6642000",
+        "entry_name": "【铁之眼】提升感应但降低灵巧",
+        "explanation": "等级1时，感应+2，灵巧-1\n等级12时达到变化最大值，感应+15，灵巧-9",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6642100",
+        "entry_name": "【铁之眼】提升生命力、力气但降低灵巧",
+        "explanation": "等级1时，生命力+1，力气+2，灵巧-2\n等级12时达到变化最大值，生命力+5，力气+20，灵巧-13",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6643000",
+        "entry_name": "【女爵】提升生命力、力气但降低集中力",
+        "explanation": "等级1时，生命力+1，力气+2，集中力-2\n等级12时达到变化最大值，生命力+3，力气+24，集中力-14",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6643100",
+        "entry_name": "【女爵】提升集中力、信仰但降低智力",
+        "explanation": "等级1时，集中力+1，信仰+2，智力-1\n等级12时达到变化最大值，集中力+3，信仰+13，智力-5",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6644000",
+        "entry_name": "【无赖】提升集中力、智力但降低生命力、耐力",
+        "explanation": "1级属性变化：生命力-1、集中力+1、耐力-1、智力+2；12级属性变化：生命力-8、集中力+9、耐力-4、智力+35。中间等级随角色成长变化。",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0",
+        "descriptionSource": "game-param/native · independent-description-20261027"
+      },
+      {
+        "entry_id": "6644100",
+        "entry_name": "【无赖】提升感应但降低生命力",
+        "explanation": "等级1时，感应+2，生命力-1\n等级12时达到变化最大值，感应+17，生命力-4",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6645000",
+        "entry_name": "【复仇者】提升生命力、耐力但降低集中力",
+        "explanation": "等级1时，生命力+1，耐力+1，集中力-1\n等级12时达到变化最大值，生命力+5，耐力+5，集中力-11",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6645100",
+        "entry_name": "【复仇者】提升力气但降低信仰",
+        "explanation": "等级1时，力气+2，信仰-1\n等级12时达到变化最大值，力气+25，信仰-6",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6646000",
+        "entry_name": "【隐士】提升生命力、耐力、灵巧但降低智力、信仰",
+        "explanation": "1级属性变化：生命力+1、耐力+1、灵巧+2、智力-1、信仰-1；12级属性变化：生命力+4、耐力+5、灵巧+20、智力-10、信仰-10。中间等级随角色成长变化。",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0",
+        "descriptionSource": "game-param/native · independent-description-20261027"
+      },
+      {
+        "entry_id": "6646100",
+        "entry_name": "【隐士】提升智力、信仰但降低集中力",
+        "explanation": "等级1时，智力+2，信仰+2，集中力-2\n等级12时达到变化最大值，智力+12，信仰+12，集中力-13",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6647000",
+        "entry_name": "【执行者】提升生命力、耐力但降低感应",
+        "explanation": "等级1时，生命力+1，耐力+1，感应-2\n等级12时达到变化最大值，生命力+5，耐力+6，感应-13",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6647100",
+        "entry_name": "【执行者】提升灵巧、感应但降低生命力",
+        "explanation": "等级1时，灵巧+1，感应+1，生命力-1\n等级12时达到变化最大值，灵巧+12，感应+9，生命力-7",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "同角色不同改属性词条可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6820000",
+        "entry_name": "受到损伤时会累积中毒量表",
+        "explanation": "受到伤害时，累积65点中毒值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6820100",
+        "entry_name": "受到损伤时会累积猩红腐败量表",
+        "explanation": "受到伤害时，累积55点腐败值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6820200",
+        "entry_name": "受到损伤时会累积冻伤量表",
+        "explanation": "受到伤害时，累积55点冻伤值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6820300",
+        "entry_name": "受到损伤时会累积出血量表",
+        "explanation": "受到伤害时，累积55点出血值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6820400",
+        "entry_name": "受到损伤时会累积发狂量表",
+        "explanation": "受到伤害时，累积50点发狂值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6820500",
+        "entry_name": "受到损伤时会累积催眠量表",
+        "explanation": "受到伤害时，累积50点睡眠值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6820600",
+        "entry_name": "受到损伤时会累积死亡量表",
+        "explanation": "受到伤害时，累积40点骤死值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6830000",
+        "entry_name": "降低力气、智力",
+        "explanation": "力气-3，智力-3",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6830100",
+        "entry_name": "降低灵巧、信仰",
+        "explanation": "灵巧-3，信仰-3",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6830200",
+        "entry_name": "降低智力、灵巧",
+        "explanation": "智力-3，灵巧-3",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6830300",
+        "entry_name": "降低信仰、力气",
+        "explanation": "信仰-3，力气-3",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6830400",
+        "entry_name": "降低生命力、感应",
+        "explanation": "生命力-3，感应-3",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6840000",
+        "entry_name": "减少获得的卢恩",
+        "explanation": "获得的卢恩-10%，仅对击杀奖励有效",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6840100",
+        "entry_name": "降低圣杯瓶恢复量",
+        "explanation": "红露滴圣杯瓶-15%恢复量",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6840200",
+        "entry_name": "降低绝招量表累积量",
+        "explanation": "绝招量表累积速率-15%",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6850200",
+        "entry_name": "降低对所有异常状态的抵抗力",
+        "explanation": "中毒/猩红腐败/出血/冻伤/催眠/发狂/骤死异常耐受上限-80",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6850500",
+        "entry_name": "持续减少血量",
+        "explanation": "每秒减少2点生命值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6850700",
+        "entry_name": "闪避后的当下受伤时损伤加剧",
+        "explanation": "闪避后无敌帧结束的后摇，受到的伤害+45%",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6850800",
+        "entry_name": "连续闪避时降低减伤率",
+        "explanation": "连续闪避时，受到的伤害+35%，效果持续15秒",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6850900",
+        "entry_name": "使用圣杯瓶时降低减伤率",
+        "explanation": "使用圣杯瓶的动作中，受到的伤害+45%",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6851200",
+        "entry_name": "血量没有全满时降低攻击力",
+        "explanation": "血不满85%时，造成的伤害-8.5%",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6851300",
+        "entry_name": "血量没有全满时累积中毒量表",
+        "explanation": "血不满85%时，每1.3秒增加3点中毒值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6851400",
+        "entry_name": "血量没有全满时累积猩红腐败量表",
+        "explanation": "血不满85%时，每1.3秒增加2点腐败值",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6851700",
+        "entry_name": "濒死时降低血量上限",
+        "explanation": "濒死救活后，60秒内，生命值上限-25%",
+        "entry_type": "debuff",
+        "note": "",
+        "superposability": "可叠加",
+        "withDebuff": ""
+      },
+      {
+        "entry_id": "6500800",
+        "entry_name": "【学者】对自己使用技艺时，能减少消耗的专注值",
+        "explanation": "40秒内，自身消耗的专注值-15%/-30%/-45%，和技艺进行率挂钩",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6500900",
+        "entry_name": "【送葬者】发动绝招后，能再次使用技艺",
+        "explanation": "",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6647200",
+        "entry_name": "【学者】提升集中力，但降低生命力",
+        "explanation": "等级1时，集中力+1，生命力-1\n等级12时达到变化最大值，集中力+9，生命力-3",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6647300",
+        "entry_name": "【学者】提升耐力、灵巧，但降低智力、感应",
+        "explanation": "等级1时，耐力+1，灵巧+6，智力-1，感应-5\n等级12时达到变化最大值，耐力+6，灵巧+40，智力-4，感应-20",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6647400",
+        "entry_name": "【送葬者】提升灵巧，但降低生命力、信仰",
+        "explanation": "等级1时，灵巧+2，生命力-1，信仰-2\n等级12时达到变化最大值，灵巧+19，生命力-5，信仰-13",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6647500",
+        "entry_name": "【送葬者】提升集中力、信仰，但降低力气",
+        "explanation": "等级1时，集中力+1，信仰+1，力气-2\n等级12时达到变化最大值，集中力+9，信仰+12，力气-15",
+        "entry_type": "仅限特定角色",
+        "note": "",
+        "superposability": "相同词条不可叠加",
+        "withDebuff": "0"
+      },
+      {
+        "entry_id": "6623200",
+        "entry_name": "出击时，会持有“涌绿结晶露滴”",
+        "entry_type": "未分类",
+        "explanation": "游戏参数中存在，数值说明待验证",
+        "note": "遗物词条参数补充",
+        "superposability": "未知",
+        "hiddenReason": "尚未验证出击时持有涌绿结晶露滴的实际效果；按要求隐藏深夜局外末条。"
+      }
+    ],
+    "deep-inside": [
+      {
+        "entry_id": "6610400",
+        "entry_name": "提升血量上限",
+        "entry_type": "能力",
+        "explanation": "生命值上限+10%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6610500",
+        "entry_name": "提升专注值上限",
+        "entry_type": "能力",
+        "explanation": "专注值上限+15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6610600",
+        "entry_name": "提升精力上限",
+        "entry_type": "能力",
+        "explanation": "精力值上限+12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6610700",
+        "entry_name": "减少专注值消耗",
+        "entry_type": "能力",
+        "explanation": "专注值消耗-8%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6610800",
+        "entry_name": "提升属性攻击力",
+        "entry_type": "攻击力",
+        "explanation": "魔力/火/雷/圣属性伤害+5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6610801",
+        "entry_name": "提升属性攻击力+1",
+        "entry_type": "攻击力",
+        "explanation": "魔力/火/雷/圣属性伤害+8%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6610802",
+        "entry_name": "提升属性攻击力+2",
+        "entry_type": "攻击力",
+        "explanation": "魔力/火/雷/圣属性伤害+11%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611001",
+        "entry_name": "提升物理减伤率+1",
+        "entry_type": "减伤率",
+        "explanation": "受到的物理属性伤害-10.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611002",
+        "entry_name": "提升物理减伤率+2",
+        "entry_type": "减伤率",
+        "explanation": "受到的物理属性伤害-12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611100",
+        "entry_name": "提升属性减伤率",
+        "entry_type": "减伤率",
+        "explanation": "受到的魔力/火/雷/圣属性伤害-6%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611101",
+        "entry_name": "提升属性减伤率+1",
+        "entry_type": "减伤率",
+        "explanation": "受到的魔力/火/雷/圣属性伤害-10.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611102",
+        "entry_name": "提升属性减伤率+2",
+        "entry_type": "减伤率",
+        "explanation": "受到的魔力/火/雷/圣属性伤害-12%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611200",
+        "entry_name": "强化魔法",
+        "entry_type": "攻击力",
+        "explanation": "魔法造成的伤害+5% (只要用魔法杖打出的都算)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611201",
+        "entry_name": "强化魔法+1",
+        "entry_type": "攻击力",
+        "explanation": "魔法造成的伤害+8.5% (只要用魔法杖打出的都算)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611202",
+        "entry_name": "强化魔法+2",
+        "entry_type": "攻击力",
+        "explanation": "魔法造成的伤害+11% (只要用魔法杖打出的都算)",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611300",
+        "entry_name": "强化祷告",
+        "entry_type": "攻击力",
+        "explanation": "祷告造成的伤害+5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611301",
+        "entry_name": "强化祷告+1",
+        "entry_type": "攻击力",
+        "explanation": "祷告造成的伤害+8.5%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611302",
+        "entry_name": "强化祷告+2",
+        "entry_type": "攻击力",
+        "explanation": "祷告造成的伤害+11%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "6611400",
+        "entry_name": "提升圣杯瓶恢复量",
+        "entry_type": "恢复",
+        "explanation": "增加红露滴圣杯瓶10%恢复量",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8760000",
+        "entry_name": "降低血量上限",
+        "entry_type": "debuff",
+        "explanation": "生命值上限-4% / -6%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8760100",
+        "entry_name": "降低专注值上限",
+        "entry_type": "debuff",
+        "explanation": "专注值上限-6% / -9%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8760200",
+        "entry_name": "降低精力上限",
+        "entry_type": "debuff",
+        "explanation": "精力值上限-5% / -8%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8761000",
+        "entry_name": "降低物理减伤率",
+        "entry_type": "debuff",
+        "explanation": "受到的物理属性伤害+6% / +8%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8761100",
+        "entry_name": "降低属性减伤率",
+        "entry_type": "debuff",
+        "explanation": "受到的魔力/火/雷/圣属性伤害+6% / +8%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8762000",
+        "entry_name": "降低对所有异常状态的抵抗力",
+        "entry_type": "debuff",
+        "explanation": "中毒/猩红腐败/出血/冻伤/催眠/发狂/骤死异常耐受上限-30 / -45",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8763000",
+        "entry_name": "降低圣杯瓶恢复量",
+        "entry_type": "debuff",
+        "explanation": "减少红露滴圣杯瓶6% / 9%恢复量",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8766000",
+        "entry_name": "持续减少血量",
+        "entry_type": "debuff",
+        "explanation": "每秒减少1点生命值",
+        "note": "持续扣血按参数间隔结算：普通每1秒扣1点，+1每0.67秒扣1点。",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8770000",
+        "entry_name": "被黑夜雨淋到的损伤加剧",
+        "entry_type": "debuff",
+        "explanation": "黑夜雨伤害变为2倍 / 2.5倍",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8771000",
+        "entry_name": "时间越接近夜晚，受到的损伤加剧",
+        "entry_type": "debuff",
+        "explanation": "按局内昼夜时钟提高受到伤害，普通与+1分别计算。",
+        "note": "按局内昼夜时钟连续变化。普通 / +1的基础受伤倍率为1.01 / 1.025，再乘时间系数：12:00前为1，20:00为1.03，23:30起为1.06，锚点间线性变化。单条效果最高增加7.06% / 8.65%受到伤害。多条同时生效时，各自的基础倍率和时间系数相乘。",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8800100",
+        "entry_name": "闪避后的当下，受伤时损伤加剧",
+        "entry_type": "debuff",
+        "explanation": "闪避后无敌帧结束的后摇，受到的伤害+15% / +20%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8800200",
+        "entry_name": "连续闪避时，降低减伤率",
+        "entry_type": "debuff",
+        "explanation": "连续闪避触发后，受到的伤害+23% / +30%，效果持续15秒",
+        "note": "有效闪避动作每次计数+3，每1秒衰减1，阈值为7。触发后受到伤害提高23% / 30%，持续15秒。",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8801000",
+        "entry_name": "使用圣杯瓶时，降低减伤率",
+        "entry_type": "debuff",
+        "explanation": "使用圣杯瓶的动作中，受到的伤害+33%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8810000",
+        "entry_name": "血量没有全满时，降低攻击力",
+        "entry_type": "debuff",
+        "explanation": "血不满85%时，造成的伤害-5% / -7%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8810200",
+        "entry_name": "血量没有全满时，降低绝招量表累积",
+        "entry_type": "debuff",
+        "explanation": "血不满85%时，绝招量表累积速率-10% / -15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8810300",
+        "entry_name": "血量没有全满时，累积中毒量表",
+        "entry_type": "debuff",
+        "explanation": "血不满85%时，每1.3秒增加2点中毒值",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8810400",
+        "entry_name": "血量没有全满时，累积猩红腐败量表",
+        "entry_type": "debuff",
+        "explanation": "血不满85%时，每1.3秒增加2点腐败值",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8813100",
+        "entry_name": "精力偏少时，降低减伤率",
+        "entry_type": "debuff",
+        "explanation": "精力值小于50%时，受到的伤害+10% / +15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8821000",
+        "entry_name": "攻击时，攻击偶尔会掠过目标",
+        "entry_type": "debuff",
+        "explanation": "每次攻击有3% / 5%，造成的伤害变为1%",
+        "note": "仅降低伤害，依旧可以打出削韧值/异常值/冲击力",
+        "superposability": "相同词条不可叠加"
+      },
+      {
+        "entry_id": "8830000",
+        "entry_name": "增加因异常状态受到的损伤",
+        "entry_type": "debuff",
+        "explanation": "玩家触发异常后，异常状态扣除的血量增加+25% / +35%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8831000",
+        "entry_name": "濒死时，减少绝招量表",
+        "entry_type": "debuff",
+        "explanation": "陷入濒死后，绝招量表-30% / -45%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8831200",
+        "entry_name": "濒死时，降低血量上限",
+        "entry_type": "debuff",
+        "explanation": "陷入濒死后，30秒内，生命值上限-15%",
+        "note": "",
+        "superposability": "可叠加"
+      },
+      {
+        "entry_id": "8880000",
+        "entry_name": "蓄力攻击时，刮起冰风暴",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能刮起冰风暴",
+        "note": "冰风暴：造成120点基础魔力属性伤害，4点削韧，1号冲击力，50点冻伤值\n冰风暴持续存在1.2秒，半径1.7m，但仅进行一次伤害判定\n附魔效果：20秒内，武器附带20点冻伤值",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8880200",
+        "entry_name": "蓄力攻击时，喷洒黑焰",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能喷洒黑焰",
+        "note": "黑焰：造成5点基础火属性伤害，1点削韧，0号冲击力\n持续存在3.5秒，半径1m，附带黑焰特效\n黑焰特效：1.2秒内，每0.1秒扣除敌人(最大生命值的0.010%+3)\n附魔效果：7秒内，武器附带12点火属性伤害\n黑焰效果可以多层无限叠加，每层的持续时间单独计算",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8880300",
+        "entry_name": "蓄力攻击时，形成幻影进行攻击",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能形成幻影进行攻击",
+        "note": "幻影：造成165点基础物理伤害，8点削韧，6号冲击力",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8881000",
+        "entry_name": "蓄力攻击时，释放圣属性冲击波",
+        "entry_type": "行动",
+        "explanation": "蓄力使出打击攻击时，能释放黄金冲击波",
+        "note": "黄金冲击波：造成150点基础圣属性伤害，4点削韧，1号冲击力\n黄金冲击波会向前扩散12m\n附魔效果：20秒内，武器附带12点圣属性伤害",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8881200",
+        "entry_name": "蓄力攻击时，将敌人拉近自己",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能将敌人拉近自己",
+        "note": "拉拽：造成45点基础魔力属性伤害，3点削韧，3号冲击力\n共有3层不同的球状攻击判定，半径3.2m / 半径5.2m / 半径7m\n根据敌人的远近最多可以让3个攻击判定都命中",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8881500",
+        "entry_name": "蓄力攻击时，形成熔岩",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能形成熔岩",
+        "note": "熔岩：造成50点基础火属性伤害，5点削韧，3号冲击力\n熔岩持续存在3秒，半径2m\n每0.5秒可持续造成25点基础火属性伤害，1点削韧，0号冲击力\n附魔效果：20秒内，武器附带12点火属性伤害",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8882100",
+        "entry_name": "蓄力攻击时，释放雷电",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能释放雷电",
+        "note": "雷电：造成120点基础雷属性伤害，5点削韧，3号冲击力\n附魔效果：20秒内，武器附带12点雷属性伤害",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8882500",
+        "entry_name": "蓄力攻击时，形成催眠烟雾",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能形成催眠烟雾",
+        "note": "催眠烟雾：持续存在3秒，半径1m扩散至3m，每0.5秒可造成20点睡眠值\n附魔效果：20秒内，武器附带20点催眠值\n(实际的存在时间解包看到就是3秒，比视觉上的动画特效更长)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8883000",
+        "entry_name": "蓄力攻击时，形成追击魔力球",
+        "entry_type": "行动",
+        "explanation": "使出蓄力攻击时，能形成魔力球，进行追击",
+        "note": "魔力球：3个魔力球，每个造成20点基础魔力属性伤害，1点削韧，3号冲击力\n(弓专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8883100",
+        "entry_name": "精密射击时，在命中点降下落雷",
+        "entry_type": "行动",
+        "explanation": "精密射击时，能在命中点降下落雷",
+        "note": "落雷：造成33%武器面板攻击力+30点基础雷属性伤害，不造成削韧，0号冲击力\n在水域可以额外形成扩散雷，造成60点基础雷属性伤害，不造成削韧，1号冲击力\n(弓弩专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8883200",
+        "entry_name": "精密射击时，在命中点形成毒性烟雾",
+        "entry_type": "行动",
+        "explanation": "精密射击时，能在命中点形成毒性烟雾",
+        "note": "毒性烟雾：持续存在1.8秒，半径1m扩散至3m，每0.5秒可造成11点中毒值\n(弓弩专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8883300",
+        "entry_name": "精密射击时，在命中点形成腐败烟雾",
+        "entry_type": "行动",
+        "explanation": "精密射击时，能在命中点形成腐败烟雾",
+        "note": "腐败烟雾：持续存在1.8秒，半径1m扩散至3m，每0.5秒可造成9点腐败值\n(弓弩专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8883400",
+        "entry_name": "精密射击时，在命中点招来血蝇",
+        "entry_type": "行动",
+        "explanation": "精密射击时，能在命中点招来血蝇",
+        "note": "血蝇：造成3%武器面板攻击力+1点基础物理伤害，不造成削韧，0号冲击力\n持续存在1.8秒，半径1m扩散至3m，每0.5秒可造成7点出血值\n(弓弩专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8884200",
+        "entry_name": "持盾维持防御时，发动圣域",
+        "entry_type": "行动",
+        "explanation": "持盾维持防御时，能缓慢恢复血量\n并展开圣域，提升减伤率",
+        "note": "持盾维持防御超过2.5秒后展开圣域，内置3秒冷却时间\n圣域：附近的友方单位，受到的伤害-15%，\n每1.5秒回复7点生命值，持续35秒\n弱化版圣域，和战技/其他词条引发的圣域数值不同\n(盾牌专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8884300",
+        "entry_name": "失去平衡时，发动忍耐",
+        "entry_type": "行动",
+        "explanation": "防御时失去平衡，或是被敌人格挡时\n能发动忍耐，提升强韧度与减伤率",
+        "note": "被破盾或者被弹反后，3.5秒内，受到的伤害-30%，免疫冲击力\n(盾牌专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8885000",
+        "entry_name": "使用圣杯瓶时，也恢复专注值",
+        "entry_type": "行动",
+        "explanation": "使用圣杯瓶时，也会恢复专注值",
+        "note": "使用圣杯瓶时，可以额外回复20%专注值",
+        "superposability": "相同词条不可叠加"
+      },
+      {
+        "entry_id": "8885100",
+        "entry_name": "专注值不够时，施展魔法、祈祷恢复专注值",
+        "entry_type": "行动",
+        "explanation": "专注值不够时，咏唱失败动作会转为恢复专注值",
+        "note": "咏唱失败的动作会被替换，并恢复13%专注值\n(法术触媒专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      },
+      {
+        "entry_id": "8885200",
+        "entry_name": "维持防御时，强化魔法、祷告",
+        "entry_type": "行动",
+        "explanation": "维持防御时，能提升魔法、祷告的\n攻击力与缩短咏唱时间",
+        "note": "双手共持法术触媒时，按照维持防御的时间触发增益buff，最多3层，\n3层buff可互相叠加，但buff结束时间独立计算\n每2.5秒触发一层持续时间为25秒的增益\n法术伤害+10%，获得相当于30点灵巧所带来的施法速度\n(法术触媒专属词条)",
+        "superposability": "相同词条不可叠加",
+        "requiresHeld": true
+      }
+    ]
+  },
+  "supplementSource": "current regulation.bin · SpEffectParam / AttachEffectParam · zhocn PermanentBuffName / PermanentBuffInfo FMG",
+  "supplementProvenance": {
+    "gameVersion": "1.3.3.0",
+    "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+    "spEffectDumpSha256": "6525882349D150D9ED5A63D4A4F857C14FB339802745D27D1FAAFB4BC4462505",
+    "attachEffectDumpSha256": "EDF50F154FE89F3545211B6D7343BBCF122358D813EE5432D510620427533107",
+    "textExtractSha256": "F83A0D52E99B8A27D59154EF517B136146864CC7CD262612EF5BDA11AC7B582A"
+  },
+  "textDetailProvenance": {
+    "gameVersion": "1.3.3.0",
+    "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+    "sourceFiles": {
+      "research/text-detail-20261014/AtkParam_Pc-followup.json": "06A60FBB331A559AAB645D2A01F1CF3BD75CF78FBC9D402B97582CE2F64F4B30",
+      "research/text-detail-20261014/AtkParam_Pc-smoke.json": "1C15BD939FD2F9524DA14869CEA574C2E8EDA4D289A685A8086C5F0BA944163A",
+      "research/text-detail-20261014/BehaviorParam_PC-chain.json": "DD1C3CA396325ACE4407C905514410C0BF80E69DB337171D3BB180F8B750FEE2",
+      "research/text-detail-20261014/NpcParam-chain.json": "0F9EB24764B306C0B695A22C61CEF5B74FC20446FC287E56D0979C7C189B63F6",
+      "research/text-detail-20261014/NpcParam.json": "87F7631D03977E0D7987D0429C179F23DE3073686BB0EA424FDBAA44D539D5F5",
+      "research/text-detail-20261014/SpEffectParam-chain.json": "54122E764F0495CA920DB085924701B416B1815AA7AF127B20010CB1BDEDFE69",
+      "research/text-detail-20261014/SpEffectParam-demerits.json": "3415723AB71D844FE77FA7E28048220B32F16995A03DEB9D26912D4C01A19F2F",
+      "research/text-detail-20261014/SpEffectParam-roll-chain.json": "4AD2B4C41DE6089C85E65777957016A4B510FEE802726BCA448CE6FB6D60AF02",
+      "research/text-detail-20261014/SpEffectParam-straghess-state.json": "163810CFCFB6D4DFB802048086D516C7F21AB8A37CAB4638655DDE8CC7535661",
+      "research/text-detail-20261014/SpEffectParam-straghess.json": "85DC6482C1B6C2CC624D445E2281F85B00D0C94F528877652E925EFD05A59297",
+      "research/text-detail-20261014/SpEffectParam.json": "8B74AA0E970113E43AEA5D6D6537D4E7DE62F8DD09F6B09403BA384128465595",
+      "research/text-detail-20261014/Bullet-chain.json": "FDEB1FC7D707ECF609F451F9D1E482F02DC03B95CF8622F4E00444DDC9A5E9EB",
+      "research/text-detail-20261014/Bullet-smoke-followup.json": "EB2F756E0E996589771C95D2CF22E1DACCD0A8532634E1AC9396C15582DE3587",
+      "research/text-detail-20261014/Bullet-smoke.json": "D798EB6ADDFBA6E9B1C6A37190EEFEF2F1C86E39EB9A162262CCA17791D5FA26",
+      "research/text-detail-20261014/CalcCorrectGraph-followup.json": "1996D98B73F7BA71FC8393CDFF849780936101AC24A0D88F31C1D1C324B46BD6",
+      "research/enemy-source-20260911/decompiled/common.emevd.dcx.js": "EBDA958E88182D2A82E43722184D1084B19D88AE51BA08D292FD296D6405D295"
+    }
+  },
+  "verifiedAffixProvenance": {
+    "gameVersion": "1.3.3.0",
+    "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+    "exeSha256": "9545E8732919BB6A63904CB73223641B3C4F9A67869BE5722612ACCA413E8B3A",
+    "sourceFiles": {
+      "research/affix-verification-20261014/events.json": "A92E48309AAAB1B7807CA2D8875F5BCFBDEB00D864C22B670C3F8136CAE91BAB",
+      "research/affix-verification-20261014/fmg.json": "11BC781E5D964ADDE61384E9806EE3EA0EAB9F774DA46B1971AEEDC7C1910048",
+      "research/affix-verification-20261014/hks-functions.json": "E447749CCF8FA88C015110BCE1C5CA869916A02E01CD0892E34AE1552A2C560D",
+      "research/affix-verification-20261014/hks-source.json": "42DBAF90DA509ACBC83BCED19EB49CCDB1A67A781E07603A036E5D17F2C29B9D",
+      "research/affix-verification-20261014/native-code.json": "CCB1D447542D67E5DA4011209CF189E61569F31AB6967C6A34E92428F1FBD5D3",
+      "research/affix-verification-20261014/native-disassembly.json": "DCE322DF73CF3EB53CF904BF698D2C894450842A970A90F9BFF5E112DF8073DE",
+      "research/affix-verification-20261014/params.json": "2A5E6C25AF829C74C64B43ECE666D94560EB05B0EC7E27A5E4B7B7A50C416056",
+      "research/affix-verification-20261014/sources.json": "5799236CF3E86EA4DA6F4017CD572B122FE2863E7112115A8DC233573C4EFAB2",
+      "research/affix-verification-20261014/tae-events.json": "381FB058843995017346BAB00FB209220E8FB950EEE21BBF69A12F82F12A31FB"
+    }
+  },
+  "displayDetailProvenance": {
+    "research/effects-20261015/AttachEffectTableParam.json": "617C564E9A8ED7CD81AA8F1B2BE9D3919F0C9386D2A4D30490A3D93D85487480",
+    "research/effects-20261015/native-code.json": "5109F38E908247E8AD62127E6D218A03225397EAAF86E233AD06E627E49F2768",
+    "research/effects-20261015/native-disassembly.json": "58FA9D6E9624836C358BFEA38FDD90C13352B8E9D05EA4DBBBF134685CB13BDE",
+    "research/effects-20261015/npc-death-markers.json": "1D8E17ADD0862F9B04E9B870DB46F3E24992392C27C6008EFE88371644D757A3",
+    "research/effects-20261015/PlayerCommonParam.json": "2FE6F2819521631238D5C6EB6070117FCDEC128CF3664250441B6665655843FE",
+    "research/effects-20261015/sources.json": "E7D83D3ED6928519F8D279D24367D553E9C53AA4828D2C7D8D31B9B75337F2E0",
+    "research/effects-20261015/SpEffectParam.json": "5B9D9CC443321F90852E867A501C5FC76C7BC018065C254CD5AC873B119F39A3",
+    "research/effects-20261015/status-effects.json": "93AEB008652A1765172B62937945240AC4D242AAFDB59856BF27A461BAF06498",
+    "research/detail-20261016/params.json": "8D7462122164ECFB83C95CB533AEB2BA9114C049866A8EBDEAF13C7923141E81",
+    "research/detail-20261016/death-mechanism.json": "9F8D6EE1BBB2AF4A3D9D032178F48CED75D64B06F116C620FCB3F3E7CC5ADF1E"
+  },
+  "comboEffectProvenance": {
+    "research/combo-effects-20261026/equipment.json": "091BCD035F613B9E16363CB41EB539ABBCC27B6BD52186DF96D01671C647DCF7",
+    "research/combo-effects-20261026/native.json": "21BA359D8B2D394C9814C16E954231A022938ADAF68BADAC0F8B8E0C5210F75F",
+    "research/combo-effects-20261026/sources.json": "ED42F1C0F8378AAD51C305B029885148A5EB5488DE2D552AC9B48A35D11AC8CE",
+    "research/combo-effects-20261026/SpEffectParam.json": "BDBD7357CCCB3F973C93E2691FC68124E9BD4D984C79CB858174406F63F1B874"
+  }
+}

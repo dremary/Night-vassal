@@ -1,0 +1,8971 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.3.3.0",
+  "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+  "category": "weapons",
+  "paramRows": 1792,
+  "uniqueIcons": 391,
+  "missingIconIds": [],
+  "items": [
+    {
+      "paramId": 1000000,
+      "name": "匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1000500,
+      "name": "火焰匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1000600,
+      "name": "雷电匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1000700,
+      "name": "神圣匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1000800,
+      "name": "魔力匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1000900,
+      "name": "寒冷匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1001000,
+      "name": "毒匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1001100,
+      "name": "血匕首",
+      "iconId": 10000
+    },
+    {
+      "paramId": 1010000,
+      "name": "黑刀",
+      "iconId": 10001
+    },
+    {
+      "paramId": 1020000,
+      "name": "格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1020500,
+      "name": "火焰格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1020600,
+      "name": "雷电格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1020700,
+      "name": "神圣格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1020800,
+      "name": "魔力格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1020900,
+      "name": "寒冷格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1021000,
+      "name": "毒格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1021100,
+      "name": "血格挡匕首",
+      "iconId": 10002
+    },
+    {
+      "paramId": 1030000,
+      "name": "慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1030500,
+      "name": "火焰慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1030600,
+      "name": "雷电慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1030700,
+      "name": "神圣慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1030800,
+      "name": "魔力慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1030900,
+      "name": "寒冷慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1031000,
+      "name": "毒慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1031100,
+      "name": "血慈悲短剑",
+      "iconId": 10003
+    },
+    {
+      "paramId": 1040000,
+      "name": "逆刺",
+      "iconId": 10004
+    },
+    {
+      "paramId": 1050000,
+      "name": "结晶小刀",
+      "iconId": 10005
+    },
+    {
+      "paramId": 1060000,
+      "name": "庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1060500,
+      "name": "火焰庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1060600,
+      "name": "雷电庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1060700,
+      "name": "神圣庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1060800,
+      "name": "魔力庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1060900,
+      "name": "寒冷庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1061000,
+      "name": "毒庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1061100,
+      "name": "血庆典小镰刀",
+      "iconId": 10006
+    },
+    {
+      "paramId": 1070000,
+      "name": "辉石克力士",
+      "iconId": 10007
+    },
+    {
+      "paramId": 1080000,
+      "name": "蝎尾针",
+      "iconId": 10008
+    },
+    {
+      "paramId": 1090000,
+      "name": "单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1090500,
+      "name": "火焰单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1090600,
+      "name": "雷电单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1090700,
+      "name": "神圣单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1090800,
+      "name": "魔力单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1090900,
+      "name": "寒冷单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1091000,
+      "name": "毒单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1091100,
+      "name": "血单刃小刀",
+      "iconId": 10009
+    },
+    {
+      "paramId": 1100000,
+      "name": "胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1100500,
+      "name": "火焰胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1100600,
+      "name": "雷电胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1100700,
+      "name": "神圣胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1100800,
+      "name": "魔力胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1100900,
+      "name": "寒冷胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1101000,
+      "name": "毒胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1101100,
+      "name": "血胁差",
+      "iconId": 10010
+    },
+    {
+      "paramId": 1110000,
+      "name": "五指剑",
+      "iconId": 10011
+    },
+    {
+      "paramId": 1130000,
+      "name": "象牙小镰刀",
+      "iconId": 10013
+    },
+    {
+      "paramId": 1140000,
+      "name": "染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1140500,
+      "name": "火焰染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1140600,
+      "name": "雷电染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1140700,
+      "name": "神圣染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1140800,
+      "name": "魔力染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1140900,
+      "name": "寒冷染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1141000,
+      "name": "毒染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1141100,
+      "name": "血染血短刀",
+      "iconId": 10014
+    },
+    {
+      "paramId": 1150000,
+      "name": "黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1150500,
+      "name": "火焰黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1150600,
+      "name": "雷电黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1150700,
+      "name": "神圣黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1150800,
+      "name": "魔力黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1150900,
+      "name": "寒冷黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1151000,
+      "name": "毒黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1151100,
+      "name": "血黄铜短刀",
+      "iconId": 10015
+    },
+    {
+      "paramId": 1160000,
+      "name": "使命短刀",
+      "iconId": 10016
+    },
+    {
+      "paramId": 1750000,
+      "name": "女爵的短剑",
+      "iconId": 10017
+    },
+    {
+      "paramId": 2000000,
+      "name": "长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2000500,
+      "name": "火焰长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2000600,
+      "name": "雷电长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2000700,
+      "name": "神圣长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2000800,
+      "name": "魔力长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2000900,
+      "name": "寒冷长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2001000,
+      "name": "毒长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2001100,
+      "name": "血长剑",
+      "iconId": 10040
+    },
+    {
+      "paramId": 2010000,
+      "name": "短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2010500,
+      "name": "火焰短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2010600,
+      "name": "雷电短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2010700,
+      "name": "神圣短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2010800,
+      "name": "魔力短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2010900,
+      "name": "寒冷短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2011000,
+      "name": "毒短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2011100,
+      "name": "血短剑",
+      "iconId": 10041
+    },
+    {
+      "paramId": 2020000,
+      "name": "阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2020500,
+      "name": "火焰阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2020600,
+      "name": "雷电阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2020700,
+      "name": "神圣阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2020800,
+      "name": "魔力阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2020900,
+      "name": "寒冷阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2021000,
+      "name": "毒阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2021100,
+      "name": "血阔剑",
+      "iconId": 10042
+    },
+    {
+      "paramId": 2040000,
+      "name": "君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2040500,
+      "name": "火焰君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2040600,
+      "name": "雷电君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2040700,
+      "name": "神圣君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2040800,
+      "name": "魔力君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2040900,
+      "name": "寒冷君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2041000,
+      "name": "毒君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2041100,
+      "name": "血君王军直剑",
+      "iconId": 10044
+    },
+    {
+      "paramId": 2050000,
+      "name": "老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2050500,
+      "name": "火焰老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2050600,
+      "name": "雷电老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2050700,
+      "name": "神圣老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2050800,
+      "name": "魔力老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2050900,
+      "name": "寒冷老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2051000,
+      "name": "毒老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2051100,
+      "name": "血老旧直剑",
+      "iconId": 10045
+    },
+    {
+      "paramId": 2060000,
+      "name": "仪式直剑",
+      "iconId": 10046
+    },
+    {
+      "paramId": 2070000,
+      "name": "黄金墓碑",
+      "iconId": 10047
+    },
+    {
+      "paramId": 2080000,
+      "name": "诺克斯流体剑",
+      "iconId": 10048
+    },
+    {
+      "paramId": 2090000,
+      "name": "紧密孪生剑",
+      "iconId": 10049
+    },
+    {
+      "paramId": 2090700,
+      "name": "神圣紧密孪生剑",
+      "iconId": 10049
+    },
+    {
+      "paramId": 2110000,
+      "name": "秘文剑",
+      "iconId": 10051
+    },
+    {
+      "paramId": 2140000,
+      "name": "夜与火之剑",
+      "iconId": 10053
+    },
+    {
+      "paramId": 2150000,
+      "name": "结晶剑",
+      "iconId": 10054
+    },
+    {
+      "paramId": 2150800,
+      "name": "魔力结晶剑",
+      "iconId": 10054
+    },
+    {
+      "paramId": 2180000,
+      "name": "卡利亚骑士剑",
+      "iconId": 10057
+    },
+    {
+      "paramId": 2180800,
+      "name": "魔力卡利亚骑士剑",
+      "iconId": 10057
+    },
+    {
+      "paramId": 2190000,
+      "name": "托莉娜剑",
+      "iconId": 10058
+    },
+    {
+      "paramId": 2200000,
+      "name": "米凯拉骑士剑",
+      "iconId": 10059
+    },
+    {
+      "paramId": 2210000,
+      "name": "手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2210500,
+      "name": "火焰手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2210600,
+      "name": "雷电手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2210700,
+      "name": "神圣手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2210800,
+      "name": "魔力手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2210900,
+      "name": "寒冷手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2211000,
+      "name": "毒手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2211100,
+      "name": "血手杖剑",
+      "iconId": 10060
+    },
+    {
+      "paramId": 2220000,
+      "name": "欧赫宝剑",
+      "iconId": 10061
+    },
+    {
+      "paramId": 2230000,
+      "name": "权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2230500,
+      "name": "火焰权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2230600,
+      "name": "雷电权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2230700,
+      "name": "神圣权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2230800,
+      "name": "魔力权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2230900,
+      "name": "寒冷权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2231000,
+      "name": "毒权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2231100,
+      "name": "血权贵细身剑",
+      "iconId": 10062
+    },
+    {
+      "paramId": 2240000,
+      "name": "战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2240500,
+      "name": "火焰战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2240600,
+      "name": "雷电战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2240700,
+      "name": "神圣战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2240800,
+      "name": "魔力战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2240900,
+      "name": "寒冷战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2241000,
+      "name": "毒战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2241100,
+      "name": "血战鹰爪形剑",
+      "iconId": 10063
+    },
+    {
+      "paramId": 2250000,
+      "name": "拉兹利辉石剑",
+      "iconId": 10064
+    },
+    {
+      "paramId": 2250800,
+      "name": "魔力拉兹利辉石剑",
+      "iconId": 10064
+    },
+    {
+      "paramId": 2260000,
+      "name": "腐败结晶剑",
+      "iconId": 10065
+    },
+    {
+      "paramId": 2260800,
+      "name": "魔力腐败结晶剑",
+      "iconId": 10065
+    },
+    {
+      "paramId": 3000000,
+      "name": "混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3000500,
+      "name": "火焰混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3000600,
+      "name": "雷电混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3000700,
+      "name": "神圣混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3000800,
+      "name": "魔力混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3000900,
+      "name": "寒冷混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3001000,
+      "name": "毒混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3001100,
+      "name": "血混种大剑",
+      "iconId": 10080
+    },
+    {
+      "paramId": 3010000,
+      "name": "分岔大剑",
+      "iconId": 10081
+    },
+    {
+      "paramId": 3011100,
+      "name": "血分岔大剑",
+      "iconId": 10081
+    },
+    {
+      "paramId": 3020000,
+      "name": "铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3020500,
+      "name": "火焰铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3020600,
+      "name": "雷电铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3020700,
+      "name": "神圣铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3020800,
+      "name": "魔力铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3020900,
+      "name": "寒冷铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3021000,
+      "name": "毒铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3021100,
+      "name": "血铁制大剑",
+      "iconId": 10082
+    },
+    {
+      "paramId": 3030000,
+      "name": "君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3030500,
+      "name": "火焰君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3030600,
+      "name": "雷电君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3030700,
+      "name": "神圣君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3030800,
+      "name": "魔力君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3030900,
+      "name": "寒冷君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3031000,
+      "name": "毒君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3031100,
+      "name": "血君王军大剑",
+      "iconId": 10083
+    },
+    {
+      "paramId": 3040000,
+      "name": "骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3040500,
+      "name": "火焰骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3040600,
+      "name": "雷电骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3040700,
+      "name": "神圣骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3040800,
+      "name": "魔力骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3040900,
+      "name": "寒冷骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3041000,
+      "name": "毒骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3041100,
+      "name": "血骑士大剑",
+      "iconId": 10084
+    },
+    {
+      "paramId": 3050000,
+      "name": "焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3050500,
+      "name": "火焰焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3050600,
+      "name": "雷电焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3050700,
+      "name": "神圣焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3050800,
+      "name": "魔力焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3050900,
+      "name": "寒冷焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3051000,
+      "name": "毒焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3051100,
+      "name": "血焰形大剑",
+      "iconId": 10085
+    },
+    {
+      "paramId": 3060000,
+      "name": "奥陶琵斯的大剑",
+      "iconId": 10086
+    },
+    {
+      "paramId": 3070000,
+      "name": "白王剑",
+      "iconId": 10087
+    },
+    {
+      "paramId": 3080000,
+      "name": "失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3080500,
+      "name": "火焰失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3080600,
+      "name": "雷电失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3080700,
+      "name": "神圣失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3080800,
+      "name": "魔力失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3080900,
+      "name": "寒冷失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3081000,
+      "name": "毒失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3081100,
+      "name": "血失乡骑士大剑",
+      "iconId": 10088
+    },
+    {
+      "paramId": 3090000,
+      "name": "暗月大剑",
+      "iconId": 10089
+    },
+    {
+      "paramId": 3100000,
+      "name": "神躯化剑",
+      "iconId": 10090
+    },
+    {
+      "paramId": 3130000,
+      "name": "赫芬尖塔剑",
+      "iconId": 10093
+    },
+    {
+      "paramId": 3140000,
+      "name": "亵渎圣剑",
+      "iconId": 10094
+    },
+    {
+      "paramId": 3150000,
+      "name": "玛雷家行刑剑",
+      "iconId": 10095
+    },
+    {
+      "paramId": 3160000,
+      "name": "灭洛斯剑",
+      "iconId": 10096
+    },
+    {
+      "paramId": 3170000,
+      "name": "黄金律法大剑",
+      "iconId": 10097
+    },
+    {
+      "paramId": 3180000,
+      "name": "大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3180500,
+      "name": "火焰大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3180600,
+      "name": "雷电大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3180700,
+      "name": "神圣大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3180800,
+      "name": "魔力大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3180900,
+      "name": "寒冷大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3181000,
+      "name": "毒大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3181100,
+      "name": "血大剑",
+      "iconId": 10098
+    },
+    {
+      "paramId": 3190000,
+      "name": "石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3190500,
+      "name": "火焰石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3190600,
+      "name": "雷电石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3190700,
+      "name": "神圣石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3190800,
+      "name": "魔力石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3190900,
+      "name": "寒冷石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3191000,
+      "name": "毒石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3191100,
+      "name": "血石像鬼大剑",
+      "iconId": 10099
+    },
+    {
+      "paramId": 3200000,
+      "name": "死亡钩棒",
+      "iconId": 10100
+    },
+    {
+      "paramId": 3210000,
+      "name": "石像鬼黑剑",
+      "iconId": 10101
+    },
+    {
+      "paramId": 3750000,
+      "name": "追踪者的大剑",
+      "iconId": 10102
+    },
+    {
+      "paramId": 4000000,
+      "name": "巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4000500,
+      "name": "火焰巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4000600,
+      "name": "雷电巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4000700,
+      "name": "神圣巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4000800,
+      "name": "魔力巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4000900,
+      "name": "寒冷巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4001000,
+      "name": "毒巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4001100,
+      "name": "血巨剑",
+      "iconId": 10120
+    },
+    {
+      "paramId": 4010000,
+      "name": "看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4010500,
+      "name": "火焰看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4010600,
+      "name": "雷电看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4010700,
+      "name": "神圣看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4010800,
+      "name": "魔力看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4010900,
+      "name": "寒冷看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4011000,
+      "name": "毒看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4011100,
+      "name": "血看门犬大剑",
+      "iconId": 10121
+    },
+    {
+      "paramId": 4020000,
+      "name": "玛利喀斯的黑剑",
+      "iconId": 10122
+    },
+    {
+      "paramId": 4030000,
+      "name": "山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4030500,
+      "name": "火焰山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4030600,
+      "name": "雷电山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4030700,
+      "name": "神圣山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4030800,
+      "name": "魔力山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4030900,
+      "name": "寒冷山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4031000,
+      "name": "毒山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4031100,
+      "name": "血山妖黄金剑",
+      "iconId": 10123
+    },
+    {
+      "paramId": 4040000,
+      "name": "双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4040500,
+      "name": "火焰双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4040600,
+      "name": "雷电双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4040700,
+      "name": "神圣双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4040800,
+      "name": "魔力双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4040900,
+      "name": "寒冷双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4041000,
+      "name": "毒双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4041100,
+      "name": "血双手巨剑",
+      "iconId": 10124
+    },
+    {
+      "paramId": 4050000,
+      "name": "碎星大剑",
+      "iconId": 10125
+    },
+    {
+      "paramId": 4060000,
+      "name": "王室巨剑",
+      "iconId": 10126
+    },
+    {
+      "paramId": 4070000,
+      "name": "狩猎神祇大剑",
+      "iconId": 10127
+    },
+    {
+      "paramId": 4080000,
+      "name": "遗迹大剑",
+      "iconId": 10128
+    },
+    {
+      "paramId": 4100000,
+      "name": "剑骸大剑",
+      "iconId": 10130
+    },
+    {
+      "paramId": 4110000,
+      "name": "山妖骑士剑",
+      "iconId": 10132
+    },
+    {
+      "paramId": 4110800,
+      "name": "魔力山妖骑士剑",
+      "iconId": 10132
+    },
+    {
+      "paramId": 5000000,
+      "name": "刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5000500,
+      "name": "火焰刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5000600,
+      "name": "雷电刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5000700,
+      "name": "神圣刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5000800,
+      "name": "魔力刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5000900,
+      "name": "寒冷刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5001000,
+      "name": "毒刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5001100,
+      "name": "血刺剑",
+      "iconId": 10160
+    },
+    {
+      "paramId": 5010000,
+      "name": "尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5010500,
+      "name": "火焰尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5010600,
+      "name": "雷电尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5010700,
+      "name": "神圣尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5010800,
+      "name": "魔力尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5010900,
+      "name": "寒冷尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5011000,
+      "name": "毒尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5011100,
+      "name": "血尊腐骑士剑",
+      "iconId": 10161
+    },
+    {
+      "paramId": 5020000,
+      "name": "细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5020500,
+      "name": "火焰细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5020600,
+      "name": "雷电细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5020700,
+      "name": "神圣细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5020800,
+      "name": "魔力细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5020900,
+      "name": "寒冷细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5021000,
+      "name": "毒细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5021100,
+      "name": "血细剑",
+      "iconId": 10162
+    },
+    {
+      "paramId": 5030000,
+      "name": "罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5030500,
+      "name": "火焰罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5030600,
+      "name": "雷电罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5030700,
+      "name": "神圣罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5030800,
+      "name": "魔力罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5030900,
+      "name": "寒冷罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5031000,
+      "name": "毒罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5031100,
+      "name": "血罗杰尔的刺剑",
+      "iconId": 10163
+    },
+    {
+      "paramId": 5040000,
+      "name": "蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5040500,
+      "name": "火焰蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5040600,
+      "name": "雷电蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5040700,
+      "name": "神圣蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5040800,
+      "name": "魔力蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5040900,
+      "name": "寒冷蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5041000,
+      "name": "毒蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5041100,
+      "name": "血蚁刺细剑",
+      "iconId": 10164
+    },
+    {
+      "paramId": 5050000,
+      "name": "结冰针",
+      "iconId": 10165
+    },
+    {
+      "paramId": 5050900,
+      "name": "寒冷结冰针",
+      "iconId": 10165
+    },
+    {
+      "paramId": 5060000,
+      "name": "权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5060500,
+      "name": "火焰权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5060600,
+      "name": "雷电权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5060700,
+      "name": "神圣权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5060800,
+      "name": "魔力权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5060900,
+      "name": "寒冷权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5061000,
+      "name": "毒权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5061100,
+      "name": "血权贵刺剑",
+      "iconId": 10166
+    },
+    {
+      "paramId": 5750000,
+      "name": "学者的刺剑",
+      "iconId": 10167
+    },
+    {
+      "paramId": 5760000,
+      "name": "学者的刺剑",
+      "iconId": 10168
+    },
+    {
+      "paramId": 5770000,
+      "name": "学者的刺剑",
+      "iconId": 10169
+    },
+    {
+      "paramId": 5780000,
+      "name": "学者的刺剑",
+      "iconId": 10167
+    },
+    {
+      "paramId": 6000000,
+      "name": "鲜血旋流",
+      "iconId": 10200
+    },
+    {
+      "paramId": 6010000,
+      "name": "神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6010500,
+      "name": "火焰神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6010600,
+      "name": "雷电神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6010700,
+      "name": "神圣神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6010800,
+      "name": "魔力神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6010900,
+      "name": "寒冷神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6011000,
+      "name": "毒神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6011100,
+      "name": "血神皮缝针",
+      "iconId": 10201
+    },
+    {
+      "paramId": 6020000,
+      "name": "大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6020500,
+      "name": "火焰大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6020600,
+      "name": "雷电大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6020700,
+      "name": "神圣大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6020800,
+      "name": "魔力大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6020900,
+      "name": "寒冷大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6021000,
+      "name": "毒大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6021100,
+      "name": "血大重剑",
+      "iconId": 10202
+    },
+    {
+      "paramId": 6040000,
+      "name": "龙王岩剑",
+      "iconId": 10204
+    },
+    {
+      "paramId": 7000000,
+      "name": "弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7000500,
+      "name": "火焰弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7000600,
+      "name": "雷电弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7000700,
+      "name": "神圣弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7000800,
+      "name": "魔力弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7000900,
+      "name": "寒冷弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7001000,
+      "name": "毒弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7001100,
+      "name": "血弯刃大刀",
+      "iconId": 10240
+    },
+    {
+      "paramId": 7010000,
+      "name": "兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7010500,
+      "name": "火焰兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7010600,
+      "name": "雷电兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7010700,
+      "name": "神圣兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7010800,
+      "name": "魔力兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7010900,
+      "name": "寒冷兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7011000,
+      "name": "毒兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7011100,
+      "name": "血兽人弯刀",
+      "iconId": 10241
+    },
+    {
+      "paramId": 7020000,
+      "name": "钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7020500,
+      "name": "火焰钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7020600,
+      "name": "雷电钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7020700,
+      "name": "神圣钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7020800,
+      "name": "魔力钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7020900,
+      "name": "寒冷钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7021000,
+      "name": "毒钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7021100,
+      "name": "血钩剑",
+      "iconId": 10242
+    },
+    {
+      "paramId": 7030000,
+      "name": "赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7030500,
+      "name": "火焰赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7030600,
+      "name": "雷电赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7030700,
+      "name": "神圣赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7030800,
+      "name": "魔力赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7030900,
+      "name": "寒冷赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7031000,
+      "name": "毒赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7031100,
+      "name": "血赛施尔长刀",
+      "iconId": 10243
+    },
+    {
+      "paramId": 7040000,
+      "name": "山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7040500,
+      "name": "火焰山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7040600,
+      "name": "雷电山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7040700,
+      "name": "神圣山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7040800,
+      "name": "魔力山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7040900,
+      "name": "寒冷山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7041000,
+      "name": "毒山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7041100,
+      "name": "血山贼弯刀",
+      "iconId": 10244
+    },
+    {
+      "paramId": 7050000,
+      "name": "熔岩刀",
+      "iconId": 10245
+    },
+    {
+      "paramId": 7060000,
+      "name": "流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7060500,
+      "name": "火焰流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7060600,
+      "name": "雷电流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7060700,
+      "name": "神圣流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7060800,
+      "name": "魔力流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7060900,
+      "name": "寒冷流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7061000,
+      "name": "毒流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7061100,
+      "name": "血流水曲剑",
+      "iconId": 10246
+    },
+    {
+      "paramId": 7070000,
+      "name": "艾丝缇薄翼",
+      "iconId": 10247
+    },
+    {
+      "paramId": 7080000,
+      "name": "剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7080500,
+      "name": "火焰剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7080600,
+      "name": "雷电剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7080700,
+      "name": "神圣剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7080800,
+      "name": "魔力剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7080900,
+      "name": "寒冷剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7081000,
+      "name": "毒剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7081100,
+      "name": "血剥尸曲剑",
+      "iconId": 10248
+    },
+    {
+      "paramId": 7100000,
+      "name": "日蚀钩剑",
+      "iconId": 10250
+    },
+    {
+      "paramId": 7110000,
+      "name": "蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7110500,
+      "name": "火焰蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7110600,
+      "name": "雷电蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7110700,
+      "name": "神圣蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7110800,
+      "name": "魔力蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7110900,
+      "name": "寒冷蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7111000,
+      "name": "毒蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7111100,
+      "name": "血蛇神弯刀",
+      "iconId": 10251
+    },
+    {
+      "paramId": 7120000,
+      "name": "螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7120500,
+      "name": "火焰螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7120600,
+      "name": "雷电螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7120700,
+      "name": "神圣螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7120800,
+      "name": "魔力螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7120900,
+      "name": "寒冷螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7121000,
+      "name": "毒螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7121100,
+      "name": "血螳臂刀",
+      "iconId": 10252
+    },
+    {
+      "paramId": 7140000,
+      "name": "短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7140500,
+      "name": "火焰短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7140600,
+      "name": "雷电短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7140700,
+      "name": "神圣短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7140800,
+      "name": "魔力短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7140900,
+      "name": "寒冷短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7141000,
+      "name": "毒短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7141100,
+      "name": "血短弯刀",
+      "iconId": 10254
+    },
+    {
+      "paramId": 7150000,
+      "name": "巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7150500,
+      "name": "火焰巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7150600,
+      "name": "雷电巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7150700,
+      "name": "神圣巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7150800,
+      "name": "魔力巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7150900,
+      "name": "寒冷巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7151000,
+      "name": "毒巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 7151100,
+      "name": "血巨型刀",
+      "iconId": 10255
+    },
+    {
+      "paramId": 8010000,
+      "name": "黑王大剑",
+      "iconId": 10280
+    },
+    {
+      "paramId": 8020000,
+      "name": "骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8020500,
+      "name": "火焰骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8020600,
+      "name": "雷电骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8020700,
+      "name": "神圣骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8020800,
+      "name": "魔力骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8020900,
+      "name": "寒冷骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8021000,
+      "name": "毒骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8021100,
+      "name": "血骑兵马刀",
+      "iconId": 10281
+    },
+    {
+      "paramId": 8030000,
+      "name": "猎犬长牙",
+      "iconId": 10282
+    },
+    {
+      "paramId": 8040000,
+      "name": "土龙鳞剑",
+      "iconId": 10283
+    },
+    {
+      "paramId": 8050000,
+      "name": "萨米尔弯刀",
+      "iconId": 10289
+    },
+    {
+      "paramId": 8060000,
+      "name": "恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8060500,
+      "name": "火焰恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8060600,
+      "name": "雷电恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8060700,
+      "name": "神圣恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8060800,
+      "name": "魔力恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8060900,
+      "name": "寒冷恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8061000,
+      "name": "毒恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8061100,
+      "name": "血恶兆之子大刀",
+      "iconId": 10284
+    },
+    {
+      "paramId": 8070000,
+      "name": "习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8070500,
+      "name": "火焰习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8070600,
+      "name": "雷电习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8070700,
+      "name": "神圣习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8070800,
+      "name": "魔力习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8070900,
+      "name": "寒冷习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8071000,
+      "name": "毒习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8071100,
+      "name": "血习武修士火纹刀",
+      "iconId": 10285
+    },
+    {
+      "paramId": 8080000,
+      "name": "兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8080500,
+      "name": "火焰兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8080600,
+      "name": "雷电兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8080700,
+      "name": "神圣兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8080800,
+      "name": "魔力兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8080900,
+      "name": "寒冷兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8081000,
+      "name": "毒兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8081100,
+      "name": "血兽人大弯刀",
+      "iconId": 10286
+    },
+    {
+      "paramId": 8100000,
+      "name": "蒙葛特的咒剑",
+      "iconId": 10288
+    },
+    {
+      "paramId": 9000000,
+      "name": "打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9000500,
+      "name": "火焰打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9000600,
+      "name": "雷电打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9000700,
+      "name": "神圣打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9000800,
+      "name": "魔力打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9000900,
+      "name": "寒冷打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9001000,
+      "name": "毒打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9001100,
+      "name": "血打刀",
+      "iconId": 10320
+    },
+    {
+      "paramId": 9010000,
+      "name": "长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9010500,
+      "name": "火焰长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9010600,
+      "name": "雷电长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9010700,
+      "name": "神圣长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9010800,
+      "name": "魔力长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9010900,
+      "name": "寒冷长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9011000,
+      "name": "毒长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9011100,
+      "name": "血长牙",
+      "iconId": 10321
+    },
+    {
+      "paramId": 9020000,
+      "name": "玛莲妮亚的义手刀",
+      "iconId": 10322
+    },
+    {
+      "paramId": 9030000,
+      "name": "铁陨石刀",
+      "iconId": 10323
+    },
+    {
+      "paramId": 9030800,
+      "name": "魔力铁陨石刀",
+      "iconId": 10323
+    },
+    {
+      "paramId": 9031100,
+      "name": "血铁陨石刀",
+      "iconId": 10323
+    },
+    {
+      "paramId": 9040000,
+      "name": "尸山血海",
+      "iconId": 10324
+    },
+    {
+      "paramId": 9060000,
+      "name": "名刀月隐",
+      "iconId": 10326
+    },
+    {
+      "paramId": 9070000,
+      "name": "龙鳞刀",
+      "iconId": 10327
+    },
+    {
+      "paramId": 9080000,
+      "name": "蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9080500,
+      "name": "火焰蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9080600,
+      "name": "雷电蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9080700,
+      "name": "神圣蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9080800,
+      "name": "魔力蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9080900,
+      "name": "寒冷蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9081000,
+      "name": "毒蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9081100,
+      "name": "血蛇骨刀",
+      "iconId": 10328
+    },
+    {
+      "paramId": 9750000,
+      "name": "执行者的刀",
+      "iconId": 10329
+    },
+    {
+      "paramId": 10000000,
+      "name": "双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10000500,
+      "name": "火焰双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10000600,
+      "name": "雷电双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10000700,
+      "name": "神圣双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10000800,
+      "name": "魔力双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10000900,
+      "name": "寒冷双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10001000,
+      "name": "毒双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10001100,
+      "name": "血双头剑",
+      "iconId": 10360
+    },
+    {
+      "paramId": 10010000,
+      "name": "神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10010500,
+      "name": "火焰神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10010600,
+      "name": "雷电神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10010700,
+      "name": "神圣神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10010800,
+      "name": "魔力神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10010900,
+      "name": "寒冷神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10011000,
+      "name": "毒神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10011100,
+      "name": "血神皮剥制剑",
+      "iconId": 10361
+    },
+    {
+      "paramId": 10030000,
+      "name": "骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10030500,
+      "name": "火焰骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10030600,
+      "name": "雷电骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10030700,
+      "name": "神圣骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10030800,
+      "name": "魔力骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10030900,
+      "name": "寒冷骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10031000,
+      "name": "毒骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10031100,
+      "name": "血骑士双头剑",
+      "iconId": 10362
+    },
+    {
+      "paramId": 10050000,
+      "name": "艾琉诺拉的双头剃刀",
+      "iconId": 10364
+    },
+    {
+      "paramId": 10080000,
+      "name": "石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10080500,
+      "name": "火焰石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10080600,
+      "name": "雷电石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10080700,
+      "name": "神圣石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10080800,
+      "name": "魔力石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10080900,
+      "name": "寒冷石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10081000,
+      "name": "毒石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10081100,
+      "name": "血石像鬼双头剑",
+      "iconId": 10367
+    },
+    {
+      "paramId": 10090000,
+      "name": "石像鬼黑双头剑",
+      "iconId": 10368
+    },
+    {
+      "paramId": 10090700,
+      "name": "神圣石像鬼黑双头剑",
+      "iconId": 10368
+    },
+    {
+      "paramId": 11000000,
+      "name": "锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11000500,
+      "name": "火焰锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11000600,
+      "name": "雷电锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11000700,
+      "name": "神圣锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11000800,
+      "name": "魔力锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11000900,
+      "name": "寒冷锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11001000,
+      "name": "毒锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11001100,
+      "name": "血锤矛",
+      "iconId": 10400
+    },
+    {
+      "paramId": 11010000,
+      "name": "棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11010500,
+      "name": "火焰棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11010600,
+      "name": "雷电棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11010700,
+      "name": "神圣棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11010800,
+      "name": "魔力棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11010900,
+      "name": "寒冷棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11011000,
+      "name": "毒棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11011100,
+      "name": "血棍棒",
+      "iconId": 10401
+    },
+    {
+      "paramId": 11030000,
+      "name": "弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11030500,
+      "name": "火焰弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11030600,
+      "name": "雷电弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11030700,
+      "name": "神圣弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11030800,
+      "name": "魔力弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11030900,
+      "name": "寒冷弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11031000,
+      "name": "毒弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11031100,
+      "name": "血弯曲棍棒",
+      "iconId": 10402
+    },
+    {
+      "paramId": 11040000,
+      "name": "战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11040500,
+      "name": "火焰战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11040600,
+      "name": "雷电战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11040700,
+      "name": "神圣战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11040800,
+      "name": "魔力战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11040900,
+      "name": "寒冷战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11041000,
+      "name": "毒战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11041100,
+      "name": "血战镐",
+      "iconId": 10403
+    },
+    {
+      "paramId": 11050000,
+      "name": "晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11050500,
+      "name": "火焰晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11050600,
+      "name": "雷电晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11050700,
+      "name": "神圣晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11050800,
+      "name": "魔力晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11050900,
+      "name": "寒冷晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11051000,
+      "name": "毒晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11051100,
+      "name": "血晨星锤",
+      "iconId": 10404
+    },
+    {
+      "paramId": 11060000,
+      "name": "梵雷的花束",
+      "iconId": 10405
+    },
+    {
+      "paramId": 11070000,
+      "name": "兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11070500,
+      "name": "火焰兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11070600,
+      "name": "雷电兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11070700,
+      "name": "神圣兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11070800,
+      "name": "魔力兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11070900,
+      "name": "寒冷兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11071000,
+      "name": "毒兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11071100,
+      "name": "血兽牙棒",
+      "iconId": 10406
+    },
+    {
+      "paramId": 11080000,
+      "name": "石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11080500,
+      "name": "火焰石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11080600,
+      "name": "雷电石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11080700,
+      "name": "神圣石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11080800,
+      "name": "魔力石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11080900,
+      "name": "寒冷石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11081000,
+      "name": "毒石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11081100,
+      "name": "血石槌",
+      "iconId": 10407
+    },
+    {
+      "paramId": 11090000,
+      "name": "习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11090500,
+      "name": "火焰习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11090600,
+      "name": "雷电习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11090700,
+      "name": "神圣习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11090800,
+      "name": "魔力习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11090900,
+      "name": "寒冷习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11091000,
+      "name": "毒习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11091100,
+      "name": "血习武修士火纹锤",
+      "iconId": 10408
+    },
+    {
+      "paramId": 11100000,
+      "name": "众使者的笛子",
+      "iconId": 10409
+    },
+    {
+      "paramId": 11110000,
+      "name": "百智权杖",
+      "iconId": 10410
+    },
+    {
+      "paramId": 11120000,
+      "name": "诺克斯流体锤",
+      "iconId": 10411
+    },
+    {
+      "paramId": 11130000,
+      "name": "戒指指头",
+      "iconId": 10412
+    },
+    {
+      "paramId": 11140000,
+      "name": "石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11140500,
+      "name": "火焰石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11140600,
+      "name": "雷电石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11140700,
+      "name": "神圣石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11140800,
+      "name": "魔力石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11140900,
+      "name": "寒冷石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11141000,
+      "name": "毒石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11141100,
+      "name": "血石棍棒",
+      "iconId": 10413
+    },
+    {
+      "paramId": 11150000,
+      "name": "玛莉卡的石槌",
+      "iconId": 10414
+    },
+    {
+      "paramId": 11750000,
+      "name": "送葬者的铁锤",
+      "iconId": 10415
+    },
+    {
+      "paramId": 12000000,
+      "name": "大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12000500,
+      "name": "火焰大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12000600,
+      "name": "雷电大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12000700,
+      "name": "神圣大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12000800,
+      "name": "魔力大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12000900,
+      "name": "寒冷大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12001000,
+      "name": "毒大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12001100,
+      "name": "血大棍棒",
+      "iconId": 10440
+    },
+    {
+      "paramId": 12010000,
+      "name": "大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12010500,
+      "name": "火焰大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12010600,
+      "name": "雷电大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12010700,
+      "name": "神圣大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12010800,
+      "name": "魔力大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12010900,
+      "name": "寒冷大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12011000,
+      "name": "毒大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12011100,
+      "name": "血大角槌",
+      "iconId": 10441
+    },
+    {
+      "paramId": 12020000,
+      "name": "斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12020500,
+      "name": "火焰斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12020600,
+      "name": "雷电斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12020700,
+      "name": "神圣斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12020800,
+      "name": "魔力斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12020900,
+      "name": "寒冷斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12021000,
+      "name": "毒斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12021100,
+      "name": "血斗技锤",
+      "iconId": 10442
+    },
+    {
+      "paramId": 12060000,
+      "name": "巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12060500,
+      "name": "火焰巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12060600,
+      "name": "雷电巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12060700,
+      "name": "神圣巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12060800,
+      "name": "魔力巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12060900,
+      "name": "寒冷巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12061000,
+      "name": "毒巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12061100,
+      "name": "血巨型锤矛",
+      "iconId": 10443
+    },
+    {
+      "paramId": 12080000,
+      "name": "弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12080500,
+      "name": "火焰弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12080600,
+      "name": "雷电弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12080700,
+      "name": "神圣弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12080800,
+      "name": "魔力弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12080900,
+      "name": "寒冷弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12081000,
+      "name": "毒弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12081100,
+      "name": "血弯曲大棍棒",
+      "iconId": 10444
+    },
+    {
+      "paramId": 12130000,
+      "name": "庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12130500,
+      "name": "火焰庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12130600,
+      "name": "雷电庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12130700,
+      "name": "神圣庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12130800,
+      "name": "魔力庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12130900,
+      "name": "寒冷庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12131000,
+      "name": "毒庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12131100,
+      "name": "血庆典大头盖骨",
+      "iconId": 10445
+    },
+    {
+      "paramId": 12140000,
+      "name": "十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12140500,
+      "name": "火焰十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12140600,
+      "name": "雷电十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12140700,
+      "name": "神圣十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12140800,
+      "name": "魔力十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12140900,
+      "name": "寒冷十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12141000,
+      "name": "毒十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12141100,
+      "name": "血十字镐",
+      "iconId": 10446
+    },
+    {
+      "paramId": 12150000,
+      "name": "兽爪大锤",
+      "iconId": 10447
+    },
+    {
+      "paramId": 12160000,
+      "name": "众使者的长笛子",
+      "iconId": 10448
+    },
+    {
+      "paramId": 12170000,
+      "name": "尊容烛台",
+      "iconId": 10449
+    },
+    {
+      "paramId": 12180000,
+      "name": "巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12180500,
+      "name": "火焰巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12180600,
+      "name": "雷电巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12180700,
+      "name": "神圣巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12180800,
+      "name": "魔力巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12180900,
+      "name": "寒冷巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12181000,
+      "name": "毒巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12181100,
+      "name": "血巨星锤",
+      "iconId": 10450
+    },
+    {
+      "paramId": 12190000,
+      "name": "砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12190500,
+      "name": "火焰砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12190600,
+      "name": "雷电砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12190700,
+      "name": "神圣砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12190800,
+      "name": "魔力砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12190900,
+      "name": "寒冷砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12191000,
+      "name": "毒砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12191100,
+      "name": "血砌石槌",
+      "iconId": 10451
+    },
+    {
+      "paramId": 12200000,
+      "name": "吞世权杖",
+      "iconId": 10452
+    },
+    {
+      "paramId": 12210000,
+      "name": "腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12210500,
+      "name": "火焰腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12210600,
+      "name": "雷电腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12210700,
+      "name": "神圣腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12210800,
+      "name": "魔力腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12210900,
+      "name": "寒冷腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12211000,
+      "name": "毒腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 12211100,
+      "name": "血腐败斗技锤",
+      "iconId": 10453
+    },
+    {
+      "paramId": 13000000,
+      "name": "黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13000500,
+      "name": "火焰黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13000600,
+      "name": "雷电黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13000700,
+      "name": "神圣黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13000800,
+      "name": "魔力黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13000900,
+      "name": "寒冷黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13001000,
+      "name": "毒黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13001100,
+      "name": "血黑夜骑兵连枷",
+      "iconId": 10480
+    },
+    {
+      "paramId": 13010000,
+      "name": "连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13010500,
+      "name": "火焰连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13010600,
+      "name": "雷电连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13010700,
+      "name": "神圣连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13010800,
+      "name": "魔力连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13010900,
+      "name": "寒冷连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13011000,
+      "name": "毒连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13011100,
+      "name": "血连枷",
+      "iconId": 10481
+    },
+    {
+      "paramId": 13020000,
+      "name": "家族头连枷",
+      "iconId": 10482
+    },
+    {
+      "paramId": 13030000,
+      "name": "弃子的繁星",
+      "iconId": 10483
+    },
+    {
+      "paramId": 13040000,
+      "name": "铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13040500,
+      "name": "火焰铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13040600,
+      "name": "雷电铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13040700,
+      "name": "神圣铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13040800,
+      "name": "魔力铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13040900,
+      "name": "寒冷铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13041000,
+      "name": "毒铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 13041100,
+      "name": "血铁块连枷",
+      "iconId": 10484
+    },
+    {
+      "paramId": 14000000,
+      "name": "战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14000500,
+      "name": "火焰战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14000600,
+      "name": "雷电战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14000700,
+      "name": "神圣战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14000800,
+      "name": "魔力战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14000900,
+      "name": "寒冷战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14001000,
+      "name": "毒战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14001100,
+      "name": "血战斧",
+      "iconId": 10520
+    },
+    {
+      "paramId": 14010000,
+      "name": "分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14010500,
+      "name": "火焰分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14010600,
+      "name": "雷电分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14010700,
+      "name": "神圣分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14010800,
+      "name": "魔力分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14010900,
+      "name": "寒冷分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14011000,
+      "name": "毒分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14011100,
+      "name": "血分岔手斧",
+      "iconId": 10521
+    },
+    {
+      "paramId": 14020000,
+      "name": "手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14020500,
+      "name": "火焰手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14020600,
+      "name": "雷电手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14020700,
+      "name": "神圣手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14020800,
+      "name": "魔力手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14020900,
+      "name": "寒冷手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14021000,
+      "name": "毒手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14021100,
+      "name": "血手斧",
+      "iconId": 10522
+    },
+    {
+      "paramId": 14030000,
+      "name": "颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14030500,
+      "name": "火焰颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14030600,
+      "name": "雷电颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14030700,
+      "name": "神圣颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14030800,
+      "name": "魔力颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14030900,
+      "name": "寒冷颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14031000,
+      "name": "毒颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14031100,
+      "name": "血颚齿斧",
+      "iconId": 10523
+    },
+    {
+      "paramId": 14040000,
+      "name": "铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14040500,
+      "name": "火焰铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14040600,
+      "name": "雷电铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14040700,
+      "name": "神圣铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14040800,
+      "name": "魔力铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14040900,
+      "name": "寒冷铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14041000,
+      "name": "毒铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14041100,
+      "name": "血铁柴刀",
+      "iconId": 10524
+    },
+    {
+      "paramId": 14050000,
+      "name": "波纹剑",
+      "iconId": 10525
+    },
+    {
+      "paramId": 14060000,
+      "name": "庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14060500,
+      "name": "火焰庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14060600,
+      "name": "雷电庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14060700,
+      "name": "神圣庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14060800,
+      "name": "魔力庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14060900,
+      "name": "寒冷庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14061000,
+      "name": "毒庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14061100,
+      "name": "血庆典柴刀",
+      "iconId": 10526
+    },
+    {
+      "paramId": 14080000,
+      "name": "冻壳斧",
+      "iconId": 10527
+    },
+    {
+      "paramId": 14080900,
+      "name": "寒冷冻壳斧",
+      "iconId": 10527
+    },
+    {
+      "paramId": 14100000,
+      "name": "高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14100500,
+      "name": "火焰高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14100600,
+      "name": "雷电高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14100700,
+      "name": "神圣高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14100800,
+      "name": "魔力高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14100900,
+      "name": "寒冷高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14101000,
+      "name": "毒高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14101100,
+      "name": "血高地斧",
+      "iconId": 10529
+    },
+    {
+      "paramId": 14110000,
+      "name": "活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14110500,
+      "name": "火焰活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14110600,
+      "name": "雷电活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14110700,
+      "name": "神圣活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14110800,
+      "name": "魔力活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14110900,
+      "name": "寒冷活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14111000,
+      "name": "毒活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14111100,
+      "name": "血活祭品斧",
+      "iconId": 10530
+    },
+    {
+      "paramId": 14120000,
+      "name": "罗泽司的斧",
+      "iconId": 10531
+    },
+    {
+      "paramId": 14140000,
+      "name": "风暴鹰斧",
+      "iconId": 10533
+    },
+    {
+      "paramId": 15000000,
+      "name": "巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15000500,
+      "name": "火焰巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15000600,
+      "name": "雷电巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15000700,
+      "name": "神圣巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15000800,
+      "name": "魔力巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15000900,
+      "name": "寒冷巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15001000,
+      "name": "毒巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15001100,
+      "name": "血巨斧",
+      "iconId": 10560
+    },
+    {
+      "paramId": 15010000,
+      "name": "歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15010500,
+      "name": "火焰歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15010600,
+      "name": "雷电歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15010700,
+      "name": "神圣歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15010800,
+      "name": "魔力歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15010900,
+      "name": "寒冷歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15011000,
+      "name": "毒歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15011100,
+      "name": "血歪柄斧",
+      "iconId": 10561
+    },
+    {
+      "paramId": 15020000,
+      "name": "恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15020500,
+      "name": "火焰恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15020600,
+      "name": "雷电恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15020700,
+      "name": "神圣恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15020800,
+      "name": "魔力恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15020900,
+      "name": "寒冷恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15021000,
+      "name": "毒恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15021100,
+      "name": "血恶兆猎人大柴刀",
+      "iconId": 10562
+    },
+    {
+      "paramId": 15030000,
+      "name": "弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15030500,
+      "name": "火焰弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15030600,
+      "name": "雷电弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15030700,
+      "name": "神圣弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15030800,
+      "name": "魔力弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15030900,
+      "name": "寒冷弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15031000,
+      "name": "毒弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15031100,
+      "name": "血弦月斧",
+      "iconId": 10563
+    },
+    {
+      "paramId": 15040000,
+      "name": "葛瑞克的王斧",
+      "iconId": 10564
+    },
+    {
+      "paramId": 15050000,
+      "name": "长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15050500,
+      "name": "火焰长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15050600,
+      "name": "雷电长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15050700,
+      "name": "神圣长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15050800,
+      "name": "魔力长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15050900,
+      "name": "寒冷长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15051000,
+      "name": "毒长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15051100,
+      "name": "血长柄柴刀",
+      "iconId": 10565
+    },
+    {
+      "paramId": 15060000,
+      "name": "锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15060500,
+      "name": "火焰锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15060600,
+      "name": "雷电锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15060700,
+      "name": "神圣锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15060800,
+      "name": "魔力锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15060900,
+      "name": "寒冷锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15061000,
+      "name": "毒锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15061100,
+      "name": "血锈蚀船锚",
+      "iconId": 10566
+    },
+    {
+      "paramId": 15080000,
+      "name": "斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15080500,
+      "name": "火焰斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15080600,
+      "name": "雷电斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15080700,
+      "name": "神圣斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15080800,
+      "name": "魔力斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15080900,
+      "name": "寒冷斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15081000,
+      "name": "毒斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15081100,
+      "name": "血斩身大柴刀",
+      "iconId": 10568
+    },
+    {
+      "paramId": 15110000,
+      "name": "展翼大角",
+      "iconId": 10571
+    },
+    {
+      "paramId": 15120000,
+      "name": "肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15120500,
+      "name": "火焰肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15120600,
+      "name": "雷电肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15120700,
+      "name": "神圣肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15120800,
+      "name": "魔力肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15120900,
+      "name": "寒冷肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15121000,
+      "name": "毒肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15121100,
+      "name": "血肢解菜刀",
+      "iconId": 10572
+    },
+    {
+      "paramId": 15130000,
+      "name": "石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15130500,
+      "name": "火焰石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15130600,
+      "name": "雷电石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15130700,
+      "name": "神圣石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15130800,
+      "name": "魔力石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15130900,
+      "name": "寒冷石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15131000,
+      "name": "毒石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15131100,
+      "name": "血石像鬼大斧",
+      "iconId": 10573
+    },
+    {
+      "paramId": 15140000,
+      "name": "石像鬼黑斧",
+      "iconId": 10574
+    },
+    {
+      "paramId": 15140700,
+      "name": "神圣石像鬼黑斧",
+      "iconId": 10574
+    },
+    {
+      "paramId": 16000000,
+      "name": "短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16000500,
+      "name": "火焰短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16000600,
+      "name": "雷电短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16000700,
+      "name": "神圣短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16000800,
+      "name": "魔力短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16000900,
+      "name": "寒冷短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16001000,
+      "name": "毒短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16001100,
+      "name": "血短矛",
+      "iconId": 10600
+    },
+    {
+      "paramId": 16010000,
+      "name": "矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16010500,
+      "name": "火焰矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16010600,
+      "name": "雷电矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16010700,
+      "name": "神圣矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16010800,
+      "name": "魔力矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16010900,
+      "name": "寒冷矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16011000,
+      "name": "毒矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16011100,
+      "name": "血矛",
+      "iconId": 10601
+    },
+    {
+      "paramId": 16020000,
+      "name": "结晶矛",
+      "iconId": 10602
+    },
+    {
+      "paramId": 16020800,
+      "name": "魔力结晶矛",
+      "iconId": 10602
+    },
+    {
+      "paramId": 16030000,
+      "name": "泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16030500,
+      "name": "火焰泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16030600,
+      "name": "雷电泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16030700,
+      "name": "神圣泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16030800,
+      "name": "魔力泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16030900,
+      "name": "寒冷泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16031000,
+      "name": "毒泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16031100,
+      "name": "血泥人鱼叉",
+      "iconId": 10603
+    },
+    {
+      "paramId": 16040000,
+      "name": "尊腐骑士矛",
+      "iconId": 10604
+    },
+    {
+      "paramId": 16050000,
+      "name": "阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16050500,
+      "name": "火焰阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16050600,
+      "name": "雷电阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16050700,
+      "name": "神圣阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16050800,
+      "name": "魔力阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16050900,
+      "name": "寒冷阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16051000,
+      "name": "毒阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16051100,
+      "name": "血阔头枪",
+      "iconId": 10605
+    },
+    {
+      "paramId": 16060000,
+      "name": "庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16060500,
+      "name": "火焰庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16060600,
+      "name": "雷电庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16060700,
+      "name": "神圣庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16060800,
+      "name": "魔力庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16060900,
+      "name": "寒冷庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16061000,
+      "name": "毒庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16061100,
+      "name": "血庆典肋骨钉耙",
+      "iconId": 10606
+    },
+    {
+      "paramId": 16070000,
+      "name": "长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16070500,
+      "name": "火焰长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16070600,
+      "name": "雷电长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16070700,
+      "name": "神圣长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16070800,
+      "name": "魔力长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16070900,
+      "name": "寒冷长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16071000,
+      "name": "毒长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16071100,
+      "name": "血长矛",
+      "iconId": 10607
+    },
+    {
+      "paramId": 16080000,
+      "name": "烛台棒",
+      "iconId": 10608
+    },
+    {
+      "paramId": 16080500,
+      "name": "火焰烛台棒",
+      "iconId": 10608
+    },
+    {
+      "paramId": 16090000,
+      "name": "古兰桑克斯的雷电",
+      "iconId": 10609
+    },
+    {
+      "paramId": 16110000,
+      "name": "十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16110500,
+      "name": "火焰十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16110600,
+      "name": "雷电十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16110700,
+      "name": "神圣十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16110800,
+      "name": "魔力十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16110900,
+      "name": "寒冷十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16111000,
+      "name": "毒十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16111100,
+      "name": "血十字剃刀",
+      "iconId": 10611
+    },
+    {
+      "paramId": 16120000,
+      "name": "死亡仪式矛",
+      "iconId": 10612
+    },
+    {
+      "paramId": 16130000,
+      "name": "拷问烛台",
+      "iconId": 10613
+    },
+    {
+      "paramId": 16130500,
+      "name": "火焰拷问烛台",
+      "iconId": 10613
+    },
+    {
+      "paramId": 16140000,
+      "name": "棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16140500,
+      "name": "火焰棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16140600,
+      "name": "雷电棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16140700,
+      "name": "神圣棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16140800,
+      "name": "魔力棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16140900,
+      "name": "寒冷棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16141000,
+      "name": "毒棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16141100,
+      "name": "血棘刺棍",
+      "iconId": 10614
+    },
+    {
+      "paramId": 16150000,
+      "name": "铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16150500,
+      "name": "火焰铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16150600,
+      "name": "雷电铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16150700,
+      "name": "神圣铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16150800,
+      "name": "魔力铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16150900,
+      "name": "寒冷铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16151000,
+      "name": "毒铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16151100,
+      "name": "血铁制矛",
+      "iconId": 10615
+    },
+    {
+      "paramId": 16160000,
+      "name": "腐败结晶矛",
+      "iconId": 10616
+    },
+    {
+      "paramId": 17010000,
+      "name": "蒙格温圣矛",
+      "iconId": 10641
+    },
+    {
+      "paramId": 17020000,
+      "name": "志留亚的树矛",
+      "iconId": 10642
+    },
+    {
+      "paramId": 17030000,
+      "name": "大蛇狩猎矛",
+      "iconId": 10643
+    },
+    {
+      "paramId": 17050000,
+      "name": "维克的战矛",
+      "iconId": 10645
+    },
+    {
+      "paramId": 17060000,
+      "name": "骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17060500,
+      "name": "火焰骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17060600,
+      "name": "雷电骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17060700,
+      "name": "神圣骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17060800,
+      "name": "魔力骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17060900,
+      "name": "寒冷骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17061000,
+      "name": "毒骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17061100,
+      "name": "血骑兵长矛",
+      "iconId": 10646
+    },
+    {
+      "paramId": 17070000,
+      "name": "大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17070500,
+      "name": "火焰大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17070600,
+      "name": "雷电大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17070700,
+      "name": "神圣大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17070800,
+      "name": "魔力大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17070900,
+      "name": "寒冷大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17071000,
+      "name": "毒大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 17071100,
+      "name": "血大树矛",
+      "iconId": 10647
+    },
+    {
+      "paramId": 18000000,
+      "name": "戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18000500,
+      "name": "火焰戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18000600,
+      "name": "雷电戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18000700,
+      "name": "神圣戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18000800,
+      "name": "魔力戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18000900,
+      "name": "寒冷戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18001000,
+      "name": "毒戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18001100,
+      "name": "血戟",
+      "iconId": 10680
+    },
+    {
+      "paramId": 18010000,
+      "name": "昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18010500,
+      "name": "火焰昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18010600,
+      "name": "雷电昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18010700,
+      "name": "神圣昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18010800,
+      "name": "魔力昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18010900,
+      "name": "寒冷昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18011000,
+      "name": "毒昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18011100,
+      "name": "血昆虫剑刃戟",
+      "iconId": 10681
+    },
+    {
+      "paramId": 18020000,
+      "name": "琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18020500,
+      "name": "火焰琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18020600,
+      "name": "雷电琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18020700,
+      "name": "神圣琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18020800,
+      "name": "魔力琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18020900,
+      "name": "寒冷琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18021000,
+      "name": "毒琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18021100,
+      "name": "血琉森戟",
+      "iconId": 10682
+    },
+    {
+      "paramId": 18030000,
+      "name": "失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18030500,
+      "name": "火焰失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18030600,
+      "name": "雷电失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18030700,
+      "name": "神圣失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18030800,
+      "name": "魔力失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18030900,
+      "name": "寒冷失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18031000,
+      "name": "毒失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18031100,
+      "name": "血失乡骑士戟",
+      "iconId": 10683
+    },
+    {
+      "paramId": 18040000,
+      "name": "老将的军旗",
+      "iconId": 10684
+    },
+    {
+      "paramId": 18050000,
+      "name": "黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18050500,
+      "name": "火焰黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18050600,
+      "name": "雷电黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18050700,
+      "name": "神圣黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18050800,
+      "name": "魔力黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18050900,
+      "name": "寒冷黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18051000,
+      "name": "毒黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18051100,
+      "name": "血黑夜骑兵剑刃戟",
+      "iconId": 10685
+    },
+    {
+      "paramId": 18060000,
+      "name": "残缺波纹戟",
+      "iconId": 10686
+    },
+    {
+      "paramId": 18070000,
+      "name": "恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18070500,
+      "name": "火焰恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18070600,
+      "name": "雷电恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18070700,
+      "name": "神圣恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18070800,
+      "name": "魔力恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18070900,
+      "name": "寒冷恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18071000,
+      "name": "毒恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18071100,
+      "name": "血恶兵锯齿刀",
+      "iconId": 10687
+    },
+    {
+      "paramId": 18080000,
+      "name": "黄金戟",
+      "iconId": 10688
+    },
+    {
+      "paramId": 18090000,
+      "name": "剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18090500,
+      "name": "火焰剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18090600,
+      "name": "雷电剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18090700,
+      "name": "神圣剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18090800,
+      "name": "魔力剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18090900,
+      "name": "寒冷剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18091000,
+      "name": "毒剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18091100,
+      "name": "血剑刃戟",
+      "iconId": 10689
+    },
+    {
+      "paramId": 18100000,
+      "name": "罗蕾塔的战镰",
+      "iconId": 10690
+    },
+    {
+      "paramId": 18100800,
+      "name": "魔力罗蕾塔的战镰",
+      "iconId": 10690
+    },
+    {
+      "paramId": 18110000,
+      "name": "守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18110500,
+      "name": "火焰守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18110600,
+      "name": "雷电守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18110700,
+      "name": "神圣守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18110800,
+      "name": "魔力守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18110900,
+      "name": "寒冷守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18111000,
+      "name": "毒守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18111100,
+      "name": "血守卫剑枪",
+      "iconId": 10691
+    },
+    {
+      "paramId": 18130000,
+      "name": "恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18130500,
+      "name": "火焰恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18130600,
+      "name": "雷电恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18130700,
+      "name": "神圣恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18130800,
+      "name": "魔力恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18130900,
+      "name": "寒冷恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18131000,
+      "name": "毒恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18131100,
+      "name": "血恶兵钩剑",
+      "iconId": 10693
+    },
+    {
+      "paramId": 18140000,
+      "name": "龙戟",
+      "iconId": 10694
+    },
+    {
+      "paramId": 18150000,
+      "name": "石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18150500,
+      "name": "火焰石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18150600,
+      "name": "雷电石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18150700,
+      "name": "神圣石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18150800,
+      "name": "魔力石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18150900,
+      "name": "寒冷石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18151000,
+      "name": "毒石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18151100,
+      "name": "血石像鬼戟",
+      "iconId": 10695
+    },
+    {
+      "paramId": 18160000,
+      "name": "石像鬼黑戟",
+      "iconId": 10696
+    },
+    {
+      "paramId": 18160700,
+      "name": "神圣石像鬼黑戟",
+      "iconId": 10696
+    },
+    {
+      "paramId": 18750000,
+      "name": "守护者的戟",
+      "iconId": 10697
+    },
+    {
+      "paramId": 19000000,
+      "name": "大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19000500,
+      "name": "火焰大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19000600,
+      "name": "雷电大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19000700,
+      "name": "神圣大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19000800,
+      "name": "魔力大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19000900,
+      "name": "寒冷大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19001000,
+      "name": "毒大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19001100,
+      "name": "血大镰刀",
+      "iconId": 10720
+    },
+    {
+      "paramId": 19010000,
+      "name": "墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19010500,
+      "name": "火焰墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19010600,
+      "name": "雷电墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19010700,
+      "name": "神圣墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19010800,
+      "name": "魔力墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19010900,
+      "name": "寒冷墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19011000,
+      "name": "毒墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19011100,
+      "name": "血墓地大镰刀",
+      "iconId": 10721
+    },
+    {
+      "paramId": 19020000,
+      "name": "光环镰刀",
+      "iconId": 10722
+    },
+    {
+      "paramId": 19060000,
+      "name": "展翼镰刀",
+      "iconId": 10726
+    },
+    {
+      "paramId": 20000000,
+      "name": "软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20000500,
+      "name": "火焰软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20000600,
+      "name": "雷电软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20000700,
+      "name": "神圣软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20000800,
+      "name": "魔力软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20000900,
+      "name": "寒冷软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20001000,
+      "name": "毒软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20001100,
+      "name": "血软鞭",
+      "iconId": 10760
+    },
+    {
+      "paramId": 20020000,
+      "name": "荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20020500,
+      "name": "火焰荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20020600,
+      "name": "雷电荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20020700,
+      "name": "神圣荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20020800,
+      "name": "魔力荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20020900,
+      "name": "寒冷荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20021000,
+      "name": "毒荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20021100,
+      "name": "血荆棘鞭",
+      "iconId": 10762
+    },
+    {
+      "paramId": 20030000,
+      "name": "熔岩烛台鞭",
+      "iconId": 10763
+    },
+    {
+      "paramId": 20050000,
+      "name": "霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20050500,
+      "name": "火焰霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20050600,
+      "name": "雷电霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20050700,
+      "name": "神圣霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20050800,
+      "name": "魔力霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20050900,
+      "name": "寒冷霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20051000,
+      "name": "毒霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20051100,
+      "name": "血霍斯劳花瓣鞭",
+      "iconId": 10765
+    },
+    {
+      "paramId": 20060000,
+      "name": "巨人红发鞭",
+      "iconId": 10766
+    },
+    {
+      "paramId": 20070000,
+      "name": "软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20070500,
+      "name": "火焰软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20070600,
+      "name": "雷电软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20070700,
+      "name": "神圣软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20070800,
+      "name": "魔力软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20070900,
+      "name": "寒冷软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20071000,
+      "name": "毒软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 20071100,
+      "name": "血软鞭剑",
+      "iconId": 10767
+    },
+    {
+      "paramId": 21000000,
+      "name": "搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21000500,
+      "name": "火焰搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21000600,
+      "name": "雷电搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21000700,
+      "name": "神圣搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21000800,
+      "name": "魔力搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21000900,
+      "name": "寒冷搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21001000,
+      "name": "毒搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21001100,
+      "name": "血搏击手套",
+      "iconId": 10800
+    },
+    {
+      "paramId": 21010000,
+      "name": "棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21010500,
+      "name": "火焰棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21010600,
+      "name": "雷电棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21010700,
+      "name": "神圣棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21010800,
+      "name": "魔力棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21010900,
+      "name": "寒冷棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21011000,
+      "name": "毒棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21011100,
+      "name": "血棘刺搏击手套",
+      "iconId": 10801
+    },
+    {
+      "paramId": 21060000,
+      "name": "接肢飞龙",
+      "iconId": 10806
+    },
+    {
+      "paramId": 21070000,
+      "name": "铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21070500,
+      "name": "火焰铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21070600,
+      "name": "雷电铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21070700,
+      "name": "神圣铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21070800,
+      "name": "魔力铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21070900,
+      "name": "寒冷铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21071000,
+      "name": "毒铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21071100,
+      "name": "血铁球拳套",
+      "iconId": 10807
+    },
+    {
+      "paramId": 21080000,
+      "name": "晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21080500,
+      "name": "火焰晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21080600,
+      "name": "雷电晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21080700,
+      "name": "神圣晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21080800,
+      "name": "魔力晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21080900,
+      "name": "寒冷晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21081000,
+      "name": "毒晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21081100,
+      "name": "血晨星拳套",
+      "iconId": 10808
+    },
+    {
+      "paramId": 21100000,
+      "name": "拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21100500,
+      "name": "火焰拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21100600,
+      "name": "雷电拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21100700,
+      "name": "神圣拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21100800,
+      "name": "魔力拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21100900,
+      "name": "寒冷拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21101000,
+      "name": "毒拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21101100,
+      "name": "血拳剑",
+      "iconId": 10809
+    },
+    {
+      "paramId": 21110000,
+      "name": "攀附手骨",
+      "iconId": 10810
+    },
+    {
+      "paramId": 21120000,
+      "name": "老将的义足",
+      "iconId": 10811
+    },
+    {
+      "paramId": 21130000,
+      "name": "秘文帕塔剑",
+      "iconId": 10812
+    },
+    {
+      "paramId": 21750000,
+      "name": "复仇者的咒爪",
+      "iconId": 10813
+    },
+    {
+      "paramId": 22000000,
+      "name": "钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22000500,
+      "name": "火焰钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22000600,
+      "name": "雷电钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22000700,
+      "name": "神圣钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22000800,
+      "name": "魔力钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22000900,
+      "name": "寒冷钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22001000,
+      "name": "毒钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22001100,
+      "name": "血钩爪",
+      "iconId": 10840
+    },
+    {
+      "paramId": 22010000,
+      "name": "毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22010500,
+      "name": "火焰毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22010600,
+      "name": "雷电毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22010700,
+      "name": "神圣毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22010800,
+      "name": "魔力毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22010900,
+      "name": "寒冷毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22011000,
+      "name": "毒毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22011100,
+      "name": "血毒蛇牙",
+      "iconId": 10841
+    },
+    {
+      "paramId": 22020000,
+      "name": "猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22020500,
+      "name": "火焰猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22020600,
+      "name": "雷电猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22020700,
+      "name": "神圣猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22020800,
+      "name": "魔力猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22020900,
+      "name": "寒冷猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22021000,
+      "name": "毒猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22021100,
+      "name": "血猎犬弯爪",
+      "iconId": 10842
+    },
+    {
+      "paramId": 22030000,
+      "name": "猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22030500,
+      "name": "火焰猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22030600,
+      "name": "雷电猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22030700,
+      "name": "神圣猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22030800,
+      "name": "魔力猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22030900,
+      "name": "寒冷猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22031000,
+      "name": "毒猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 22031100,
+      "name": "血猛禽钩爪",
+      "iconId": 10843
+    },
+    {
+      "paramId": 23000000,
+      "name": "主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23000500,
+      "name": "火焰主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23000600,
+      "name": "雷电主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23000700,
+      "name": "神圣主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23000800,
+      "name": "魔力主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23000900,
+      "name": "寒冷主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23001000,
+      "name": "毒主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23001100,
+      "name": "血主教大火槌",
+      "iconId": 10880
+    },
+    {
+      "paramId": 23010000,
+      "name": "看门犬锡杖",
+      "iconId": 10881
+    },
+    {
+      "paramId": 23020000,
+      "name": "巨型棍棒",
+      "iconId": 10882
+    },
+    {
+      "paramId": 23030000,
+      "name": "众使者的扇形笛子",
+      "iconId": 10883
+    },
+    {
+      "paramId": 23040000,
+      "name": "斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23040500,
+      "name": "火焰斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23040600,
+      "name": "雷电斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23040700,
+      "name": "神圣斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23040800,
+      "name": "魔力斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23040900,
+      "name": "寒冷斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23041000,
+      "name": "毒斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23041100,
+      "name": "血斗士大斧",
+      "iconId": 10884
+    },
+    {
+      "paramId": 23050000,
+      "name": "葛孚雷的王斧",
+      "iconId": 10885
+    },
+    {
+      "paramId": 23060000,
+      "name": "大龙爪",
+      "iconId": 10886
+    },
+    {
+      "paramId": 23060600,
+      "name": "雷电大龙爪",
+      "iconId": 10886
+    },
+    {
+      "paramId": 23070000,
+      "name": "化身仪式杖",
+      "iconId": 10887
+    },
+    {
+      "paramId": 23080000,
+      "name": "星兽半颚",
+      "iconId": 10888
+    },
+    {
+      "paramId": 23100000,
+      "name": "基萨的刺轮",
+      "iconId": 10890
+    },
+    {
+      "paramId": 23110000,
+      "name": "粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23110500,
+      "name": "火焰粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23110600,
+      "name": "雷电粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23110700,
+      "name": "神圣粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23110800,
+      "name": "魔力粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23110900,
+      "name": "寒冷粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23111000,
+      "name": "毒粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23111100,
+      "name": "血粉碎巨人槌",
+      "iconId": 10891
+    },
+    {
+      "paramId": 23120000,
+      "name": "魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23120500,
+      "name": "火焰魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23120600,
+      "name": "雷电魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23120700,
+      "name": "神圣魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23120800,
+      "name": "魔力魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23120900,
+      "name": "寒冷魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23121000,
+      "name": "毒魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23121100,
+      "name": "血魔像戟",
+      "iconId": 10892
+    },
+    {
+      "paramId": 23130000,
+      "name": "山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23130500,
+      "name": "火焰山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23130600,
+      "name": "雷电山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23130700,
+      "name": "神圣山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23130800,
+      "name": "魔力山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23130900,
+      "name": "寒冷山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23131000,
+      "name": "毒山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23131100,
+      "name": "血山妖大槌",
+      "iconId": 10893
+    },
+    {
+      "paramId": 23140000,
+      "name": "腐败仪式杖",
+      "iconId": 10894
+    },
+    {
+      "paramId": 23150000,
+      "name": "腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23150500,
+      "name": "火焰腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23150600,
+      "name": "雷电腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23150700,
+      "name": "神圣腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23150800,
+      "name": "魔力腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23150900,
+      "name": "寒冷腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23151000,
+      "name": "毒腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23151100,
+      "name": "血腐败大斧",
+      "iconId": 10895
+    },
+    {
+      "paramId": 23750000,
+      "name": "无赖的大斧",
+      "iconId": 10896
+    },
+    {
+      "paramId": 24000000,
+      "name": "火把",
+      "iconId": 10920
+    },
+    {
+      "paramId": 24020000,
+      "name": "钢丝火把",
+      "iconId": 10922
+    },
+    {
+      "paramId": 24040000,
+      "name": "托莉娜烛火",
+      "iconId": 10924
+    },
+    {
+      "paramId": 24050000,
+      "name": "灵火火把",
+      "iconId": 10926
+    },
+    {
+      "paramId": 24060000,
+      "name": "驱兽火把",
+      "iconId": 10927
+    },
+    {
+      "paramId": 24070000,
+      "name": "哨兵火把",
+      "iconId": 10928
+    },
+    {
+      "paramId": 30000000,
+      "name": "小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30000500,
+      "name": "火焰小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30000600,
+      "name": "雷电小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30000700,
+      "name": "神圣小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30000800,
+      "name": "魔力小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30000900,
+      "name": "寒冷小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30001000,
+      "name": "毒小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30001100,
+      "name": "血小圆盾",
+      "iconId": 12000
+    },
+    {
+      "paramId": 30010000,
+      "name": "调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30010500,
+      "name": "火焰调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30010600,
+      "name": "雷电调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30010700,
+      "name": "神圣调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30010800,
+      "name": "魔力调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30010900,
+      "name": "寒冷调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30011000,
+      "name": "毒调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30011100,
+      "name": "血调香师盾",
+      "iconId": 12001
+    },
+    {
+      "paramId": 30020000,
+      "name": "蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30020500,
+      "name": "火焰蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30020600,
+      "name": "雷电蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30020700,
+      "name": "神圣蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30020800,
+      "name": "魔力蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30020900,
+      "name": "寒冷蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30021000,
+      "name": "毒蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30021100,
+      "name": "血蛇人盾",
+      "iconId": 12002
+    },
+    {
+      "paramId": 30030000,
+      "name": "半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30030500,
+      "name": "火焰半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30030600,
+      "name": "雷电半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30030700,
+      "name": "神圣半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30030800,
+      "name": "魔力半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30030900,
+      "name": "寒冷半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30031000,
+      "name": "毒半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30031100,
+      "name": "血半坏木盾",
+      "iconId": 12003
+    },
+    {
+      "paramId": 30040000,
+      "name": "枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30040500,
+      "name": "火焰枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30040600,
+      "name": "雷电枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30040700,
+      "name": "神圣枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30040800,
+      "name": "魔力枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30040900,
+      "name": "寒冷枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30041000,
+      "name": "毒枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30041100,
+      "name": "血枷锁盾",
+      "iconId": 12004
+    },
+    {
+      "paramId": 30060000,
+      "name": "兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30060500,
+      "name": "火焰兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30060600,
+      "name": "雷电兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30060700,
+      "name": "神圣兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30060800,
+      "name": "魔力兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30060900,
+      "name": "寒冷兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30061000,
+      "name": "毒兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30061100,
+      "name": "血兽人壶盾",
+      "iconId": 12006
+    },
+    {
+      "paramId": 30070000,
+      "name": "红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30070500,
+      "name": "火焰红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30070600,
+      "name": "雷电红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30070700,
+      "name": "神圣红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30070800,
+      "name": "魔力红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30070900,
+      "name": "寒冷红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30071000,
+      "name": "毒红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30071100,
+      "name": "血红棘木盾",
+      "iconId": 12007
+    },
+    {
+      "paramId": 30080000,
+      "name": "圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30080500,
+      "name": "火焰圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30080600,
+      "name": "雷电圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30080700,
+      "name": "神圣圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30080800,
+      "name": "魔力圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30080900,
+      "name": "寒冷圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30081000,
+      "name": "毒圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30081100,
+      "name": "血圣句木盾",
+      "iconId": 12008
+    },
+    {
+      "paramId": 30090000,
+      "name": "铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30090500,
+      "name": "火焰铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30090600,
+      "name": "雷电铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30090700,
+      "name": "神圣铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30090800,
+      "name": "魔力铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30090900,
+      "name": "寒冷铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30091000,
+      "name": "毒铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30091100,
+      "name": "血铁铆钉木盾",
+      "iconId": 12009
+    },
+    {
+      "paramId": 30100000,
+      "name": "蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30100500,
+      "name": "火焰蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30100600,
+      "name": "雷电蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30100700,
+      "name": "神圣蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30100800,
+      "name": "魔力蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30100900,
+      "name": "寒冷蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30101000,
+      "name": "毒蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30101100,
+      "name": "血蓝白木盾",
+      "iconId": 12010
+    },
+    {
+      "paramId": 30110000,
+      "name": "裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30110500,
+      "name": "火焰裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30110600,
+      "name": "雷电裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30110700,
+      "name": "神圣裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30110800,
+      "name": "魔力裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30110900,
+      "name": "寒冷裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30111000,
+      "name": "毒裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30111100,
+      "name": "血裂缝盾",
+      "iconId": 12011
+    },
+    {
+      "paramId": 30120000,
+      "name": "铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30120500,
+      "name": "火焰铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30120600,
+      "name": "雷电铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30120700,
+      "name": "神圣铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30120800,
+      "name": "魔力铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30120900,
+      "name": "寒冷铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30121000,
+      "name": "毒铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30121100,
+      "name": "血铁圆盾",
+      "iconId": 12012
+    },
+    {
+      "paramId": 30130000,
+      "name": "金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30130500,
+      "name": "火焰金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30130600,
+      "name": "雷电金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30130700,
+      "name": "神圣金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30130800,
+      "name": "魔力金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30130900,
+      "name": "寒冷金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30131000,
+      "name": "毒金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30131100,
+      "name": "血金黄铁盾",
+      "iconId": 12013
+    },
+    {
+      "paramId": 30140000,
+      "name": "冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30140500,
+      "name": "火焰冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30140600,
+      "name": "雷电冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30140700,
+      "name": "神圣冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30140800,
+      "name": "魔力冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30140900,
+      "name": "寒冷冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30141000,
+      "name": "毒冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30141100,
+      "name": "血冰纹铁盾",
+      "iconId": 12014
+    },
+    {
+      "paramId": 30150000,
+      "name": "熏烧盾",
+      "iconId": 12015
+    },
+    {
+      "paramId": 30190000,
+      "name": "旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30190500,
+      "name": "火焰旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30190600,
+      "name": "雷电旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30190700,
+      "name": "神圣旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30190800,
+      "name": "魔力旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30190900,
+      "name": "寒冷旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30191000,
+      "name": "毒旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30191100,
+      "name": "血旋角盾",
+      "iconId": 12019
+    },
+    {
+      "paramId": 30200000,
+      "name": "盘蛇盾",
+      "iconId": 12020
+    },
+    {
+      "paramId": 30750000,
+      "name": "追踪者的小盾",
+      "iconId": 12021
+    },
+    {
+      "paramId": 31000000,
+      "name": "鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31000500,
+      "name": "火焰鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31000600,
+      "name": "雷电鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31000700,
+      "name": "神圣鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31000800,
+      "name": "魔力鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31000900,
+      "name": "寒冷鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31001000,
+      "name": "毒鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31001100,
+      "name": "血鸢形盾",
+      "iconId": 12040
+    },
+    {
+      "paramId": 31010000,
+      "name": "侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31010500,
+      "name": "火焰侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31010600,
+      "name": "雷电侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31010700,
+      "name": "神圣侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31010800,
+      "name": "魔力侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31010900,
+      "name": "寒冷侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31011000,
+      "name": "毒侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31011100,
+      "name": "血侵蚀皮盾",
+      "iconId": 12041
+    },
+    {
+      "paramId": 31020000,
+      "name": "侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31020500,
+      "name": "火焰侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31020600,
+      "name": "雷电侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31020700,
+      "name": "神圣侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31020800,
+      "name": "魔力侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31020900,
+      "name": "寒冷侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31021000,
+      "name": "毒侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31021100,
+      "name": "血侵蚀木盾",
+      "iconId": 12042
+    },
+    {
+      "paramId": 31030000,
+      "name": "失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31030500,
+      "name": "火焰失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31030600,
+      "name": "雷电失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31030700,
+      "name": "神圣失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31030800,
+      "name": "魔力失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31030900,
+      "name": "寒冷失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31031000,
+      "name": "毒失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31031100,
+      "name": "血失乡骑士盾",
+      "iconId": 12043
+    },
+    {
+      "paramId": 31040000,
+      "name": "白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31040500,
+      "name": "火焰白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31040600,
+      "name": "雷电白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31040700,
+      "name": "神圣白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31040800,
+      "name": "魔力白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31040900,
+      "name": "寒冷白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31041000,
+      "name": "毒白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31041100,
+      "name": "血白金盾",
+      "iconId": 12044
+    },
+    {
+      "paramId": 31050000,
+      "name": "太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31050500,
+      "name": "火焰太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31050600,
+      "name": "雷电太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31050700,
+      "name": "神圣太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31050800,
+      "name": "魔力太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31050900,
+      "name": "寒冷太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31051000,
+      "name": "毒太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31051100,
+      "name": "血太阳城盾",
+      "iconId": 12045
+    },
+    {
+      "paramId": 31060000,
+      "name": "白银盾",
+      "iconId": 12046
+    },
+    {
+      "paramId": 31070000,
+      "name": "圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31070500,
+      "name": "火焰圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31070600,
+      "name": "雷电圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31070700,
+      "name": "神圣圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31070800,
+      "name": "魔力圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31070900,
+      "name": "寒冷圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31071000,
+      "name": "毒圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31071100,
+      "name": "血圆盾",
+      "iconId": 12047
+    },
+    {
+      "paramId": 31080000,
+      "name": "蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31080500,
+      "name": "火焰蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31080600,
+      "name": "雷电蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31080700,
+      "name": "神圣蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31080800,
+      "name": "魔力蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31080900,
+      "name": "寒冷蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31081000,
+      "name": "毒蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31081100,
+      "name": "血蝎纹鸢形盾",
+      "iconId": 12048
+    },
+    {
+      "paramId": 31090000,
+      "name": "双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31090500,
+      "name": "火焰双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31090600,
+      "name": "雷电双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31090700,
+      "name": "神圣双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31090800,
+      "name": "魔力双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31090900,
+      "name": "寒冷双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31091000,
+      "name": "毒双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31091100,
+      "name": "血双鸟鸢形盾",
+      "iconId": 12049
+    },
+    {
+      "paramId": 31100000,
+      "name": "蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31100500,
+      "name": "火焰蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31100600,
+      "name": "雷电蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31100700,
+      "name": "神圣蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31100800,
+      "name": "魔力蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31100900,
+      "name": "寒冷蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31101000,
+      "name": "毒蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31101100,
+      "name": "血蓝金鸢形盾",
+      "iconId": 12050
+    },
+    {
+      "paramId": 31130000,
+      "name": "黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31130500,
+      "name": "火焰黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31130600,
+      "name": "雷电黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31130700,
+      "name": "神圣黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31130800,
+      "name": "魔力黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31130900,
+      "name": "寒冷黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31131000,
+      "name": "毒黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31131100,
+      "name": "血黄铜盾",
+      "iconId": 12051
+    },
+    {
+      "paramId": 31140000,
+      "name": "大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31140500,
+      "name": "火焰大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31140600,
+      "name": "雷电大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31140700,
+      "name": "神圣大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31140800,
+      "name": "魔力大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31140900,
+      "name": "寒冷大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31141000,
+      "name": "毒大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31141100,
+      "name": "血大乌龟壳",
+      "iconId": 12052
+    },
+    {
+      "paramId": 31170000,
+      "name": "罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31170500,
+      "name": "火焰罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31170600,
+      "name": "雷电罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31170700,
+      "name": "神圣罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31170800,
+      "name": "魔力罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31170900,
+      "name": "寒冷罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31171000,
+      "name": "毒罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31171100,
+      "name": "血罪人盾",
+      "iconId": 12053
+    },
+    {
+      "paramId": 31190000,
+      "name": "卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31190500,
+      "name": "火焰卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31190600,
+      "name": "雷电卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31190700,
+      "name": "神圣卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31190800,
+      "name": "魔力卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31190900,
+      "name": "寒冷卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31191000,
+      "name": "毒卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31191100,
+      "name": "血卡利亚骑士盾",
+      "iconId": 12055
+    },
+    {
+      "paramId": 31230000,
+      "name": "大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31230500,
+      "name": "火焰大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31230600,
+      "name": "雷电大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31230700,
+      "name": "神圣大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31230800,
+      "name": "魔力大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31230900,
+      "name": "寒冷大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31231000,
+      "name": "毒大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31231100,
+      "name": "血大皮盾",
+      "iconId": 12059
+    },
+    {
+      "paramId": 31240000,
+      "name": "马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31240500,
+      "name": "火焰马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31240600,
+      "name": "雷电马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31240700,
+      "name": "神圣马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31240800,
+      "name": "魔力马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31240900,
+      "name": "寒冷马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31241000,
+      "name": "毒马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31241100,
+      "name": "血马纹木盾",
+      "iconId": 12060
+    },
+    {
+      "paramId": 31250000,
+      "name": "烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31250500,
+      "name": "火焰烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31250600,
+      "name": "雷电烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31250700,
+      "name": "神圣烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31250800,
+      "name": "魔力烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31250900,
+      "name": "寒冷烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31251000,
+      "name": "毒烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31251100,
+      "name": "血烛树纹木盾",
+      "iconId": 12061
+    },
+    {
+      "paramId": 31260000,
+      "name": "火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31260500,
+      "name": "火焰火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31260600,
+      "name": "雷电火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31260700,
+      "name": "神圣火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31260800,
+      "name": "魔力火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31260900,
+      "name": "寒冷火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31261000,
+      "name": "毒火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31261100,
+      "name": "血火纹木盾",
+      "iconId": 12062
+    },
+    {
+      "paramId": 31270000,
+      "name": "鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31270500,
+      "name": "火焰鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31270600,
+      "name": "雷电鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31270700,
+      "name": "神圣鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31270800,
+      "name": "魔力鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31270900,
+      "name": "寒冷鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31271000,
+      "name": "毒鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31271100,
+      "name": "血鹰纹木盾",
+      "iconId": 12063
+    },
+    {
+      "paramId": 31280000,
+      "name": "兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31280500,
+      "name": "火焰兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31280600,
+      "name": "雷电兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31280700,
+      "name": "神圣兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31280800,
+      "name": "魔力兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31280900,
+      "name": "寒冷兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31281000,
+      "name": "毒兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31281100,
+      "name": "血兽纹熨斗形盾",
+      "iconId": 12064
+    },
+    {
+      "paramId": 31290000,
+      "name": "红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31290500,
+      "name": "火焰红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31290600,
+      "name": "雷电红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31290700,
+      "name": "神圣红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31290800,
+      "name": "魔力红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31290900,
+      "name": "寒冷红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31291000,
+      "name": "毒红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31291100,
+      "name": "血红纹熨斗形盾",
+      "iconId": 12065
+    },
+    {
+      "paramId": 31300000,
+      "name": "蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31300500,
+      "name": "火焰蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31300600,
+      "name": "雷电蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31300700,
+      "name": "神圣蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31300800,
+      "name": "魔力蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31300900,
+      "name": "寒冷蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31301000,
+      "name": "毒蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31301100,
+      "name": "血蓝纹熨斗形盾",
+      "iconId": 12066
+    },
+    {
+      "paramId": 31310000,
+      "name": "日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31310500,
+      "name": "火焰日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31310600,
+      "name": "雷电日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31310700,
+      "name": "神圣日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31310800,
+      "name": "魔力日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31310900,
+      "name": "寒冷日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31311000,
+      "name": "毒日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31311100,
+      "name": "血日蚀纹熨斗形盾",
+      "iconId": 12067
+    },
+    {
+      "paramId": 31320000,
+      "name": "逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31320500,
+      "name": "火焰逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31320600,
+      "name": "雷电逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31320700,
+      "name": "神圣逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31320800,
+      "name": "魔力逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31320900,
+      "name": "寒冷逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31321000,
+      "name": "毒逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31321100,
+      "name": "血逆鹰纹熨斗形盾",
+      "iconId": 12068
+    },
+    {
+      "paramId": 31330000,
+      "name": "熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31330500,
+      "name": "火焰熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31330600,
+      "name": "雷电熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31330700,
+      "name": "神圣熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31330800,
+      "name": "魔力熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31330900,
+      "name": "寒冷熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31331000,
+      "name": "毒熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31331100,
+      "name": "血熨斗形盾",
+      "iconId": 12069
+    },
+    {
+      "paramId": 31340000,
+      "name": "黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31340500,
+      "name": "火焰黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31340600,
+      "name": "雷电黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31340700,
+      "name": "神圣黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31340800,
+      "name": "魔力黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31340900,
+      "name": "寒冷黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31341000,
+      "name": "毒黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 31341100,
+      "name": "血黑皮盾",
+      "iconId": 12070
+    },
+    {
+      "paramId": 32000000,
+      "name": "龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32000500,
+      "name": "火焰龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32000600,
+      "name": "雷电龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32000700,
+      "name": "神圣龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32000800,
+      "name": "魔力龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32000900,
+      "name": "寒冷龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32001000,
+      "name": "毒龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32001100,
+      "name": "血龙塔盾",
+      "iconId": 12080
+    },
+    {
+      "paramId": 32020000,
+      "name": "名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32020500,
+      "name": "火焰名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32020600,
+      "name": "雷电名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32020700,
+      "name": "神圣名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32020800,
+      "name": "魔力名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32020900,
+      "name": "寒冷名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32021000,
+      "name": "毒名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32021100,
+      "name": "血名门大盾",
+      "iconId": 12081
+    },
+    {
+      "paramId": 32030000,
+      "name": "熔炉角盾",
+      "iconId": 12082
+    },
+    {
+      "paramId": 32040000,
+      "name": "龙爪盾",
+      "iconId": 12083
+    },
+    {
+      "paramId": 32050000,
+      "name": "铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32050500,
+      "name": "火焰铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32050600,
+      "name": "雷电铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32050700,
+      "name": "神圣铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32050800,
+      "name": "魔力铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32050900,
+      "name": "寒冷铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32051000,
+      "name": "毒铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32051100,
+      "name": "血铁棘大盾",
+      "iconId": 12084
+    },
+    {
+      "paramId": 32080000,
+      "name": "黄金树大盾",
+      "iconId": 12086
+    },
+    {
+      "paramId": 32090000,
+      "name": "兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32090500,
+      "name": "火焰兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32090600,
+      "name": "雷电兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32090700,
+      "name": "神圣兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32090800,
+      "name": "魔力兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32090900,
+      "name": "寒冷兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32091000,
+      "name": "毒兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32091100,
+      "name": "血兽纹黄金盾",
+      "iconId": 12087
+    },
+    {
+      "paramId": 32120000,
+      "name": "水母盾",
+      "iconId": 12090
+    },
+    {
+      "paramId": 32130000,
+      "name": "指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32130500,
+      "name": "火焰指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32130600,
+      "name": "雷电指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32130700,
+      "name": "神圣指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32130800,
+      "name": "魔力指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32130900,
+      "name": "寒冷指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32131000,
+      "name": "毒指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32131100,
+      "name": "血指纹石盾",
+      "iconId": 12091
+    },
+    {
+      "paramId": 32140000,
+      "name": "神圣绘画盾",
+      "iconId": 12092
+    },
+    {
+      "paramId": 32150000,
+      "name": "独眼盾",
+      "iconId": 12093
+    },
+    {
+      "paramId": 32160000,
+      "name": "颜面盾",
+      "iconId": 12094
+    },
+    {
+      "paramId": 32170000,
+      "name": "钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32170500,
+      "name": "火焰钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32170600,
+      "name": "雷电钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32170700,
+      "name": "神圣钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32170800,
+      "name": "魔力钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32170900,
+      "name": "寒冷钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32171000,
+      "name": "毒钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32171100,
+      "name": "血钉墙盾",
+      "iconId": 12095
+    },
+    {
+      "paramId": 32190000,
+      "name": "城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32190500,
+      "name": "火焰城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32190600,
+      "name": "雷电城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32190700,
+      "name": "神圣城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32190800,
+      "name": "魔力城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32190900,
+      "name": "寒冷城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32191000,
+      "name": "毒城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32191100,
+      "name": "血城寨塔盾",
+      "iconId": 12097
+    },
+    {
+      "paramId": 32200000,
+      "name": "交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32200500,
+      "name": "火焰交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32200600,
+      "name": "雷电交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32200700,
+      "name": "神圣交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32200800,
+      "name": "魔力交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32200900,
+      "name": "寒冷交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32201000,
+      "name": "毒交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32201100,
+      "name": "血交错树塔盾",
+      "iconId": 12098
+    },
+    {
+      "paramId": 32210000,
+      "name": "逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32210500,
+      "name": "火焰逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32210600,
+      "name": "雷电逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32210700,
+      "name": "神圣逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32210800,
+      "name": "魔力逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32210900,
+      "name": "寒冷逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32211000,
+      "name": "毒逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32211100,
+      "name": "血逆鹰塔盾",
+      "iconId": 12099
+    },
+    {
+      "paramId": 32220000,
+      "name": "蚂蚁头盾",
+      "iconId": 12100
+    },
+    {
+      "paramId": 32230000,
+      "name": "红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32230500,
+      "name": "火焰红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32230600,
+      "name": "雷电红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32230700,
+      "name": "神圣红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32230800,
+      "name": "魔力红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32230900,
+      "name": "寒冷红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32231000,
+      "name": "毒红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32231100,
+      "name": "血红狮子大盾",
+      "iconId": 12101
+    },
+    {
+      "paramId": 32240000,
+      "name": "日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32240500,
+      "name": "火焰日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32240600,
+      "name": "雷电日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32240700,
+      "name": "神圣日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32240800,
+      "name": "魔力日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32240900,
+      "name": "寒冷日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32241000,
+      "name": "毒日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32241100,
+      "name": "血日蚀纹大盾",
+      "iconId": 12102
+    },
+    {
+      "paramId": 32250000,
+      "name": "杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32250500,
+      "name": "火焰杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32250600,
+      "name": "雷电杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32250700,
+      "name": "神圣杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32250800,
+      "name": "魔力杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32250900,
+      "name": "寒冷杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32251000,
+      "name": "毒杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32251100,
+      "name": "血杜鹃大盾",
+      "iconId": 12103
+    },
+    {
+      "paramId": 32260000,
+      "name": "黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32260500,
+      "name": "火焰黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32260600,
+      "name": "雷电黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32260700,
+      "name": "神圣黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32260800,
+      "name": "魔力黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32260900,
+      "name": "寒冷黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32261000,
+      "name": "毒黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32261100,
+      "name": "血黄金大盾",
+      "iconId": 12104
+    },
+    {
+      "paramId": 32270000,
+      "name": "金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32270500,
+      "name": "火焰金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32270600,
+      "name": "雷电金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32270700,
+      "name": "神圣金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32270800,
+      "name": "魔力金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32270900,
+      "name": "寒冷金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32271000,
+      "name": "毒金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32271100,
+      "name": "血金黄大盾",
+      "iconId": 12105
+    },
+    {
+      "paramId": 32280000,
+      "name": "圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32280500,
+      "name": "火焰圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32280600,
+      "name": "雷电圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32280700,
+      "name": "神圣圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32280800,
+      "name": "魔力圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32280900,
+      "name": "寒冷圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32281000,
+      "name": "毒圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32281100,
+      "name": "血圣树纹大盾",
+      "iconId": 12106
+    },
+    {
+      "paramId": 32290000,
+      "name": "木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32290500,
+      "name": "火焰木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32290600,
+      "name": "雷电木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32290700,
+      "name": "神圣木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32290800,
+      "name": "魔力木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32290900,
+      "name": "寒冷木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32291000,
+      "name": "毒木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32291100,
+      "name": "血木制大盾",
+      "iconId": 12107
+    },
+    {
+      "paramId": 32300000,
+      "name": "君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32300500,
+      "name": "火焰君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32300600,
+      "name": "雷电君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32300700,
+      "name": "神圣君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32300800,
+      "name": "魔力君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32300900,
+      "name": "寒冷君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32301000,
+      "name": "毒君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32301100,
+      "name": "血君王军大盾",
+      "iconId": 12108
+    },
+    {
+      "paramId": 32750000,
+      "name": "守护者的大盾",
+      "iconId": 12109
+    },
+    {
+      "paramId": 33000000,
+      "name": "辉石杖",
+      "iconId": 11200
+    },
+    {
+      "paramId": 33040000,
+      "name": "结晶杖",
+      "iconId": 11201
+    },
+    {
+      "paramId": 33050000,
+      "name": "格密尔辉石杖",
+      "iconId": 11202
+    },
+    {
+      "paramId": 33060000,
+      "name": "亚人女王杖",
+      "iconId": 11203
+    },
+    {
+      "paramId": 33090000,
+      "name": "卡利亚权杖",
+      "iconId": 11204
+    },
+    {
+      "paramId": 33120000,
+      "name": "挖石杖",
+      "iconId": 11205
+    },
+    {
+      "paramId": 33130000,
+      "name": "观星杖",
+      "iconId": 11206
+    },
+    {
+      "paramId": 33170000,
+      "name": "卡利亚辉剑杖",
+      "iconId": 11208
+    },
+    {
+      "paramId": 33180000,
+      "name": "死王子杖",
+      "iconId": 11209
+    },
+    {
+      "paramId": 33190000,
+      "name": "白金杖",
+      "iconId": 11210
+    },
+    {
+      "paramId": 33200000,
+      "name": "学院辉石杖",
+      "iconId": 11212
+    },
+    {
+      "paramId": 33210000,
+      "name": "卡利亚辉石杖",
+      "iconId": 11211
+    },
+    {
+      "paramId": 33230000,
+      "name": "亚兹勒的辉石杖",
+      "iconId": 11214
+    },
+    {
+      "paramId": 33240000,
+      "name": "卢瑟特的辉石杖",
+      "iconId": 11215
+    },
+    {
+      "paramId": 33250000,
+      "name": "陨石杖",
+      "iconId": 11216
+    },
+    {
+      "paramId": 33260000,
+      "name": "罪人杖",
+      "iconId": 11217
+    },
+    {
+      "paramId": 33270000,
+      "name": "腐败结晶杖",
+      "iconId": 11218
+    },
+    {
+      "paramId": 33280000,
+      "name": "丧失杖",
+      "iconId": 11219
+    },
+    {
+      "paramId": 33750000,
+      "name": "隐士的手杖",
+      "iconId": 11220
+    },
+    {
+      "paramId": 33770000,
+      "name": "隐士的手杖",
+      "iconId": 11220
+    },
+    {
+      "paramId": 34000000,
+      "name": "指头圣印记",
+      "iconId": 11240
+    },
+    {
+      "paramId": 34010000,
+      "name": "狩猎神祇圣印记",
+      "iconId": 11241
+    },
+    {
+      "paramId": 34020000,
+      "name": "巨人圣印记",
+      "iconId": 11242
+    },
+    {
+      "paramId": 34030000,
+      "name": "碎石圣印记",
+      "iconId": 11243
+    },
+    {
+      "paramId": 34040000,
+      "name": "爪痕圣印记",
+      "iconId": 11244
+    },
+    {
+      "paramId": 34060000,
+      "name": "黄金律法圣印记",
+      "iconId": 11247
+    },
+    {
+      "paramId": 34070000,
+      "name": "黄金树圣印记",
+      "iconId": 11246
+    },
+    {
+      "paramId": 34080000,
+      "name": "龙飨印记",
+      "iconId": 11248
+    },
+    {
+      "paramId": 34090000,
+      "name": "癫火圣印记",
+      "iconId": 11249
+    },
+    {
+      "paramId": 34750000,
+      "name": "指头圣印记",
+      "iconId": 11240
+    },
+    {
+      "paramId": 40000000,
+      "name": "短弓",
+      "iconId": 11000
+    },
+    {
+      "paramId": 40010000,
+      "name": "混种小弓",
+      "iconId": 11001
+    },
+    {
+      "paramId": 40020000,
+      "name": "红木短弓",
+      "iconId": 11002
+    },
+    {
+      "paramId": 40030000,
+      "name": "竖琴弓",
+      "iconId": 11003
+    },
+    {
+      "paramId": 40050000,
+      "name": "复合弓",
+      "iconId": 11005
+    },
+    {
+      "paramId": 41000000,
+      "name": "长弓",
+      "iconId": 11040
+    },
+    {
+      "paramId": 41010000,
+      "name": "白金弓",
+      "iconId": 11041
+    },
+    {
+      "paramId": 41020000,
+      "name": "角弓",
+      "iconId": 11042
+    },
+    {
+      "paramId": 41030000,
+      "name": "黄金树弓",
+      "iconId": 11043
+    },
+    {
+      "paramId": 41040000,
+      "name": "蛇弓",
+      "iconId": 11044
+    },
+    {
+      "paramId": 41060000,
+      "name": "滑轮弓",
+      "iconId": 11046
+    },
+    {
+      "paramId": 41070000,
+      "name": "黑弓",
+      "iconId": 11047
+    },
+    {
+      "paramId": 41750000,
+      "name": "铁之眼的弓",
+      "iconId": 11048
+    },
+    {
+      "paramId": 42000000,
+      "name": "狮子大弓",
+      "iconId": 11080
+    },
+    {
+      "paramId": 42010000,
+      "name": "魔像大弓",
+      "iconId": 11081
+    },
+    {
+      "paramId": 42030000,
+      "name": "黄金树大弓",
+      "iconId": 11083
+    },
+    {
+      "paramId": 42040000,
+      "name": "大弓",
+      "iconId": 11084
+    },
+    {
+      "paramId": 43000000,
+      "name": "士兵弩",
+      "iconId": 11120
+    },
+    {
+      "paramId": 43020000,
+      "name": "轻弩",
+      "iconId": 11121
+    },
+    {
+      "paramId": 43030000,
+      "name": "重弩",
+      "iconId": 11122
+    },
+    {
+      "paramId": 43050000,
+      "name": "滑轮弩",
+      "iconId": 11123
+    },
+    {
+      "paramId": 43060000,
+      "name": "圆月弩",
+      "iconId": 11124
+    },
+    {
+      "paramId": 43080000,
+      "name": "钢弩",
+      "iconId": 11125
+    },
+    {
+      "paramId": 43110000,
+      "name": "克雷普的黑键",
+      "iconId": 11128
+    },
+    {
+      "paramId": 44000000,
+      "name": "携带型弩炮",
+      "iconId": 11160
+    },
+    {
+      "paramId": 44010000,
+      "name": "壶大炮",
+      "iconId": 11161
+    }
+  ]
+}

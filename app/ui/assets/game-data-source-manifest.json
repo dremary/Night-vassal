@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-09-16",
+  "gameVersion": "1.3.3.0",
+  "gameExecutable": {
+    "path": "Game/nightreign.exe",
+    "sha256": "9545E8732919BB6A63904CB73223641B3C4F9A67869BE5722612ACCA413E8B3A"
+  },
+  "regulation": {
+    "path": "Game/regulation.bin",
+    "sha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268"
+  },
+  "uiSources": [
+    {
+      "path": "Game/menu/01_common_h.tpf.dcx",
+      "sha256": "82AFF526B06FC708F97E4A14D8CD3D5DD2772A33D11BD72485669F3A62E6EB64"
+    },
+    {
+      "path": "Game/menu/01_common_h.sblytbnd.dcx",
+      "sha256": "39992EED1678EF40B88210E20C8241F4B5CB187D966203CDC3A79C8C6F9A7D7C"
+    },
+    {
+      "path": "Game/menu/01_000_fe.gfx",
+      "sha256": "FD05BBDC6B36BEB31049FDA7B6540F2B851123ABA2F7C252D72F9807D9F001C5"
+    },
+    {
+      "path": "Game/menu/02_013_equip.gfx",
+      "sha256": "BA99560370F171B23225093724D1D36FA85F2AF3347A5D22BADAB23982C3C562"
+    }
+  ],
+  "assets": [
+    {
+      "path": "game/map/MENU_MAP_204.png",
+      "menuId": "MENU_MAP_204",
+      "archive": "01_common_h",
+      "atlas": "SB_MapCursor_02_0",
+      "purpose": "大空洞无水晶状态的叉号叠层"
+    },
+    {
+      "path": "game/status/MENU_MenuIcon_40100.png",
+      "menuId": "MENU_MenuIcon_40100",
+      "archive": "01_common_h",
+      "atlas": "SB_MenuIcon_0",
+      "purpose": "武器持有时生效词条的白色手形叠层"
+    },
+    {
+      "path": "affix-icons/20720.png",
+      "iconId": 20720,
+      "atlas": "SB_StatusIcon_0",
+      "spEffectId": 8970000
+    },
+    {
+      "path": "affix-icons/20721.png",
+      "iconId": 20721,
+      "atlas": "SB_StatusIcon_0",
+      "spEffectId": 8970010
+    },
+    {
+      "path": "affix-icons/20722.png",
+      "iconId": 20722,
+      "atlas": "SB_StatusIcon_0",
+      "spEffectId": 8970020
+    },
+    {
+      "path": "affix-icons/20723.png",
+      "iconId": 20723,
+      "atlas": "SB_StatusIcon_0",
+      "spEffectId": 8970030
+    },
+    {
+      "path": "affix-icons/20724.png",
+      "iconId": 20724,
+      "atlas": "SB_StatusIcon_DLC01_0",
+      "spEffectId": 8970040
+    },
+    {
+      "path": "affix-icons/20725.png",
+      "iconId": 20725,
+      "atlas": "SB_StatusIcon_DLC01_0",
+      "spEffectId": 8970050,
+      "name": "野兽的“猎捕”"
+    },
+    {
+      "path": "affix-icons/20726.png",
+      "iconId": 20726,
+      "atlas": "SB_StatusIcon_DLC01_0",
+      "spEffectId": 8970060
+    },
+    {
+      "path": "game/simulator/MENU_FE_GaugeBG_00.png",
+      "menuId": "MENU_FE_GaugeBG_00",
+      "archive": "01_common_h",
+      "atlas": "SB_FE_0",
+      "rect": [0, 3560, 2890, 22],
+      "purpose": "三围条背景"
+    },
+    {
+      "path": "game/simulator/MENU_FE_Gauge_08.png",
+      "menuId": "MENU_FE_Gauge_08",
+      "archive": "01_common_h",
+      "atlas": "SB_FE_0",
+      "rect": [0, 3528, 2892, 26],
+      "purpose": "白色计量条素材，保留用于后续 HUD 状态复现"
+    },
+    {
+      "path": "game/simulator/MENU_FE_Gauge_01.png",
+      "menuId": "MENU_FE_Gauge_01",
+      "archive": "01_common_h",
+      "atlas": "SB_FE_0",
+      "rect": [0, 3588, 2890, 22],
+      "purpose": "专注条"
+    },
+    {
+      "path": "game/simulator/MENU_FE_Gauge_02.png",
+      "menuId": "MENU_FE_Gauge_02",
+      "archive": "01_common_h",
+      "atlas": "SB_FE_0",
+      "rect": [0, 3616, 2890, 22],
+      "purpose": "精力条"
+    },
+    {
+      "path": "game/simulator/MENU_FE_Gauge_03.png",
+      "menuId": "MENU_FE_Gauge_03",
+      "archive": "01_common_h",
+      "atlas": "SB_FE_0",
+      "rect": [0, 3644, 2890, 22],
+      "purpose": "血量条"
+    },
+    {
+      "path": "game/simulator/MENU_In_bg_09.png",
+      "menuId": "MENU_In_bg_09",
+      "archive": "01_common_h",
+      "atlas": "SB_In_Game_0",
+      "rect": [3908, 1336, 184, 208],
+      "purpose": "装备列表武器槽暗色底板"
+    },
+    {
+      "path": "game/simulator/MENU_In_Motif_02.png",
+      "menuId": "MENU_In_Motif_02",
+      "archive": "01_common_h",
+      "atlas": "SB_In_Game_1",
+      "rect": [2896, 1200, 184, 208],
+      "purpose": "装备列表品质框的流纹；装备界面 GFX 按品质变色"
+    },
+    {
+      "path": "game/simulator/MENU_In_Motif_03.png",
+      "menuId": "MENU_In_Motif_03",
+      "archive": "01_common_h",
+      "atlas": "SB_In_Game_1",
+      "rect": [2716, 1636, 184, 208],
+      "purpose": "装备列表品质框的细边；装备界面 GFX 按品质变色"
+    },
+    {
+      "path": "game/simulator/MENU_In_Cursor_01.png",
+      "menuId": "MENU_In_Cursor_01",
+      "archive": "01_common_h",
+      "atlas": "SB_In_Game_0",
+      "rect": [2732, 3676, 222, 246],
+      "purpose": "装备列表选中槽位的独立光效"
+    },
+    {
+      "path": "relic-icons/19200.png",
+      "iconId": 19200,
+      "param": "EquipParamAntique",
+      "rowIds": [20, 30],
+      "names": ["情景原石", "大颗情景原石"],
+      "note": "两个商品行在当前参数中共用同一图标ID"
+    },
+    {
+      "path": "relic-icons/19201.png",
+      "iconId": 19201,
+      "param": "ShopLineupParam",
+      "rowIds": [10111, 10113],
+      "names": ["暗淡情景原石"],
+      "atlas": "SB_ItemIcon_2",
+      "subTexture": "MENU_ItemIcon_19201",
+      "rect": [2788, 1476, 160, 160],
+      "note": "由 01_common_h.sblytbnd.dcx 布局与 01_common_h.tpf.dcx 像素精确裁切"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"""Nightvassal desktop application."""
+

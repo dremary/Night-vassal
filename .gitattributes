@@ -1,0 +1,7 @@
+* text=auto
+
+# Keep vendored licenses byte-identical to their recorded checksums.
+/third_party/licenses/PyInstaller-COPYING.txt -text whitespace=-blank-at-eol,-blank-at-eof
+/third_party/licenses/pyinstaller-hooks-contrib-LICENSE.txt -text whitespace=-blank-at-eol,-blank-at-eof
+/third_party/licenses/cffi-LICENSE.txt -text whitespace=-blank-at-eol,-blank-at-eof
+/third_party/licenses/source-han-serif-OFL-1.1.txt -text whitespace=-blank-at-eol,-blank-at-eof

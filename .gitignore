@@ -1,0 +1,41 @@
+# Python and editor state
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+/.coverage
+/htmlcov/
+/.vscode/
+/.idea/
+/.tmp/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Build output
+/build/
+/dist/
+/[Pp]ublish/
+/Nightvassal-*.zip
+
+# Application state and downloaded components
+/runtime/
+/merchant_container/generated/
+/merchant_container/logs/
+/merchant_container/profiles/
+/merchant_container/state/
+/merchant_container/me3/bin/
+/merchant_container/me3/release.json
+/merchant_container/me3/CHANGELOG.md
+*.sl2
+*.co2
+*.bak
+*.log
+.env
+.env.*
+*.pem
+*.pfx
+*.key

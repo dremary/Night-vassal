@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "file": "MENU_MenuIcon_40220.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/menuicon0-reference/MENU_MenuIcon_40220.png",
+      "sha256": "b82db14b4232c4e4e0e23b11cc14afe8bfb1b07392cbbbff313c77e4878215d7"
+    },
+    {
+      "file": "MENU_MenuIcon_40221.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/menuicon0-reference/MENU_MenuIcon_40221.png",
+      "sha256": "d75498e498984f216d3828d66694c29efce9668557490fb0d65ba9d0a05164a1"
+    },
+    {
+      "file": "MENU_MenuIcon_40223.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/menuicon0-reference/MENU_MenuIcon_40223.png",
+      "sha256": "2d5ce00a56767bdd95b58ebb3b091131bfeeb4964ecafab9e7a752d8216667cb"
+    },
+    {
+      "file": "MENU_MenuIcon_40222.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/menuicon0-reference/MENU_MenuIcon_40222.png",
+      "sha256": "b2a9acbac37e328ec79fe5625e3ec2477de74406ccae7c07afcdbbe03df9e8c2"
+    },
+    {
+      "file": "MENU_MAP_171.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-mapcursor/MENU_MAP_171.png",
+      "sha256": "abfd05d631925a3db51e688a493b6238278d8529f125a41dd23ded624341e7a1"
+    },
+    {
+      "file": "MENU_MAP_172.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-mapcursor/MENU_MAP_172.png",
+      "sha256": "b5ffbe1ed792050864690edbf44537f39db615f75db4c21f84728189c1d2e4c3"
+    },
+    {
+      "file": "MENU_MAP_174.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-mapcursor/MENU_MAP_174.png",
+      "sha256": "5946750d79aa734e9d465fed136557e3a8b9ff600a61dc89213994763c07636d"
+    },
+    {
+      "file": "MENU_MAP_175.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-mapcursor/MENU_MAP_175.png",
+      "sha256": "bf2b3edae4c844046f91119d5c25c95c3a769f4758adfce0039e3e2d8b324b6b"
+    },
+    {
+      "file": "MENU_MAP_177.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-mapcursor/MENU_MAP_177.png",
+      "sha256": "a514f1955b6cdfef1dad471787f0816d793f43bd241b3d145bd18364b983ff75"
+    },
+    {
+      "file": "MENU_MAP_205.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-mapcursor/MENU_MAP_205.png",
+      "sha256": "db3eca4c845588d9a91df1ab7303eebe65cd7fc24c35a648bfae3fdb2154ca48"
+    },
+    {
+      "file": "KG_MENU_MAP_060.png",
+      "source": "research/archives/Nightvassal-offline-research-20260905/assets/icons/landmarks/base-kg/KG_MENU_MAP_060.png",
+      "sha256": "9fbc0371ed3c0b8700f01706a84aa18dbe5e04d4e315c9453bc3105597b15387"
+    }
+  ]
+}

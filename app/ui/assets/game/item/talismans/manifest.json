@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.3.3.0",
+  "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+  "category": "talismans",
+  "paramRows": 62,
+  "uniqueIcons": 62,
+  "missingIconIds": [],
+  "items": [
+    {
+      "paramId": 1000,
+      "name": "红琥珀链坠",
+      "iconId": 18000
+    },
+    {
+      "paramId": 1010,
+      "name": "蓝琥珀链坠",
+      "iconId": 18010
+    },
+    {
+      "paramId": 1020,
+      "name": "绿琥珀链坠",
+      "iconId": 18020
+    },
+    {
+      "paramId": 1040,
+      "name": "黄金树的恩惠",
+      "iconId": 18040
+    },
+    {
+      "paramId": 1100,
+      "name": "银色粪金龟",
+      "iconId": 18110
+    },
+    {
+      "paramId": 1110,
+      "name": "金色粪金龟",
+      "iconId": 18120
+    },
+    {
+      "paramId": 1150,
+      "name": "绿龟护符",
+      "iconId": 18160
+    },
+    {
+      "paramId": 1160,
+      "name": "健壮角饰品",
+      "iconId": 18170
+    },
+    {
+      "paramId": 1170,
+      "name": "免疫角饰品",
+      "iconId": 18180
+    },
+    {
+      "paramId": 1180,
+      "name": "理智角饰品",
+      "iconId": 18190
+    },
+    {
+      "paramId": 1190,
+      "name": "死王子的脓疮",
+      "iconId": 3220
+    },
+    {
+      "paramId": 1200,
+      "name": "斑斓项链",
+      "iconId": 18210
+    },
+    {
+      "paramId": 1210,
+      "name": "大山羊护符",
+      "iconId": 18220
+    },
+    {
+      "paramId": 1230,
+      "name": "战士壶碎片",
+      "iconId": 18870
+    },
+    {
+      "paramId": 1250,
+      "name": "米莉森的义手",
+      "iconId": 18890
+    },
+    {
+      "paramId": 2000,
+      "name": "魔力对蝎",
+      "iconId": 18230
+    },
+    {
+      "paramId": 2010,
+      "name": "雷对蝎",
+      "iconId": 18240
+    },
+    {
+      "paramId": 2020,
+      "name": "火对蝎",
+      "iconId": 18250
+    },
+    {
+      "paramId": 2030,
+      "name": "圣对蝎",
+      "iconId": 18260
+    },
+    {
+      "paramId": 2040,
+      "name": "红羽七刃剑",
+      "iconId": 18270
+    },
+    {
+      "paramId": 2050,
+      "name": "献斗剑护符",
+      "iconId": 18280
+    },
+    {
+      "paramId": 2060,
+      "name": "矛护符",
+      "iconId": 18290
+    },
+    {
+      "paramId": 2070,
+      "name": "大槌护符",
+      "iconId": 18300
+    },
+    {
+      "paramId": 2080,
+      "name": "带翼剑徽章",
+      "iconId": 18310
+    },
+    {
+      "paramId": 2090,
+      "name": "短剑护符",
+      "iconId": 18320
+    },
+    {
+      "paramId": 2100,
+      "name": "远箭护符",
+      "iconId": 18330
+    },
+    {
+      "paramId": 2120,
+      "name": "双头剑护符",
+      "iconId": 18360
+    },
+    {
+      "paramId": 2130,
+      "name": "斧护符",
+      "iconId": 18370
+    },
+    {
+      "paramId": 2150,
+      "name": "硬箭护符",
+      "iconId": 18340
+    },
+    {
+      "paramId": 2160,
+      "name": "鲜血君王的欢愉",
+      "iconId": 18390
+    },
+    {
+      "paramId": 2170,
+      "name": "腐败眷属的欢愉",
+      "iconId": 18400
+    },
+    {
+      "paramId": 2180,
+      "name": "钩爪护符",
+      "iconId": 18800
+    },
+    {
+      "paramId": 2190,
+      "name": "咆哮链坠",
+      "iconId": 18810
+    },
+    {
+      "paramId": 2200,
+      "name": "曲剑护符",
+      "iconId": 18820
+    },
+    {
+      "paramId": 2210,
+      "name": "友好壶",
+      "iconId": 18830
+    },
+    {
+      "paramId": 2220,
+      "name": "调香师护符",
+      "iconId": 18840
+    },
+    {
+      "paramId": 3000,
+      "name": "魔法师球护符",
+      "iconId": 18410
+    },
+    {
+      "paramId": 3040,
+      "name": "信徒的立誓布",
+      "iconId": 18440
+    },
+    {
+      "paramId": 3060,
+      "name": "古王护符",
+      "iconId": 18460
+    },
+    {
+      "paramId": 3070,
+      "name": "拉达冈的肖像",
+      "iconId": 18470
+    },
+    {
+      "paramId": 3080,
+      "name": "源辉石刀",
+      "iconId": 18480
+    },
+    {
+      "paramId": 3090,
+      "name": "葛孚雷的肖像",
+      "iconId": 18860
+    },
+    {
+      "paramId": 4000,
+      "name": "龙徽盾护符",
+      "iconId": 18490
+    },
+    {
+      "paramId": 4010,
+      "name": "魔力龙徽护符",
+      "iconId": 18500
+    },
+    {
+      "paramId": 4020,
+      "name": "火龙徽护符",
+      "iconId": 18510
+    },
+    {
+      "paramId": 4030,
+      "name": "雷龙徽护符",
+      "iconId": 18520
+    },
+    {
+      "paramId": 4040,
+      "name": "圣龙徽护符",
+      "iconId": 18530
+    },
+    {
+      "paramId": 4050,
+      "name": "珍珠龙徽护符",
+      "iconId": 18540
+    },
+    {
+      "paramId": 4070,
+      "name": "熔炉羽护符",
+      "iconId": 18560
+    },
+    {
+      "paramId": 4080,
+      "name": "蓝羽七刃剑",
+      "iconId": 18570
+    },
+    {
+      "paramId": 4090,
+      "name": "献斗盾护符",
+      "iconId": 18580
+    },
+    {
+      "paramId": 4100,
+      "name": "大盾护符",
+      "iconId": 18590
+    },
+    {
+      "paramId": 5000,
+      "name": "红种子护符",
+      "iconId": 18610
+    },
+    {
+      "paramId": 5020,
+      "name": "恩惠露滴护符",
+      "iconId": 18630
+    },
+    {
+      "paramId": 5030,
+      "name": "掠夺浮雕坠饰",
+      "iconId": 18640
+    },
+    {
+      "paramId": 5040,
+      "name": "神皮襁褓",
+      "iconId": 18650
+    },
+    {
+      "paramId": 5050,
+      "name": "染红凶刀",
+      "iconId": 18660
+    },
+    {
+      "paramId": 5060,
+      "name": "染蓝凶刀",
+      "iconId": 18670
+    },
+    {
+      "paramId": 6020,
+      "name": "卡利亚徽章",
+      "iconId": 18700
+    },
+    {
+      "paramId": 6070,
+      "name": "牺牲细枝",
+      "iconId": 18750
+    },
+    {
+      "paramId": 6110,
+      "name": "祖灵角",
+      "iconId": 18880
+    },
+    {
+      "paramId": 7000,
+      "name": "贪欲者的烙印",
+      "iconId": 18900
+    }
+  ]
+}

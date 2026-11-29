@@ -1,0 +1,26 @@
+{
+  "sourceFiles": {
+    "menu/21_common_dlc01_h.sblytbnd.dcx": "E46224C37F7E2C526FFB6ACCC2DB3F212B5DD4C62CC7764E0350FCCBE8288848",
+    "menu/21_common_dlc01_h.tpf.dcx": "71C6D5F2C54DDA5B2117ED41693AB642E9A92C0B9087B70C784DC2C91CD9D53F"
+  },
+  "icons": [
+    {
+      "id": 22297,
+      "stem": "21_common_dlc01_h",
+      "atlas": "SB_StatusIcon_DLC01_0",
+      "prefix": "MENU_StatusIcon_",
+      "width": 80,
+      "height": 80,
+      "sha256": "1E854B638D60FE88B0E5546FF36159E103DAB6CFE69E244EAC9F5B97B102229D"
+    },
+    {
+      "id": 20690,
+      "stem": "21_common_dlc01_h",
+      "atlas": "SB_StatusIcon_DLC01_0",
+      "prefix": "MENU_StatusIcon_",
+      "width": 80,
+      "height": 80,
+      "sha256": "073CA06DBA88545B1D8EFBD8CEAE92645DFA3CA081F0D8C9AC99AC62EC4CC2A4"
+    }
+  ]
+}

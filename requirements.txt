@@ -1,0 +1,7 @@
+PySide6-Essentials>=6.8,<7
+cryptography>=43,<47
+PyYAML>=6,<7
+# 打包 EXE 时需要（PyInstaller + 第三方运行时钩子）
+PyInstaller>=6.10
+pyinstaller-hooks-contrib>=2025.1
+zstandard>=0.23,<1

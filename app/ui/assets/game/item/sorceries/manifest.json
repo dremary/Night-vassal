@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+  "sourceAtlas": "01_common_h/SB_ItemIcon_0",
+  "atlasManifestSha256": "4B6F9D5883C62442984033332B271252B2F4AF5162058BBB1C5D521CF0EEC75D",
+  "items": [
+    {
+      "paramId": 4000,
+      "name": "辉石魔砾",
+      "iconId": 6000
+    },
+    {
+      "paramId": 4001,
+      "name": "辉石大魔砾",
+      "iconId": 6015
+    },
+    {
+      "paramId": 4010,
+      "name": "辉石迅魔砾",
+      "iconId": 6001
+    },
+    {
+      "paramId": 4020,
+      "name": "辉石彗星",
+      "iconId": 6002
+    },
+    {
+      "paramId": 4021,
+      "name": "帚星",
+      "iconId": 6003
+    },
+    {
+      "paramId": 4030,
+      "name": "旋飞魔砾",
+      "iconId": 6004
+    },
+    {
+      "paramId": 4040,
+      "name": "辉石流星",
+      "iconId": 6010
+    },
+    {
+      "paramId": 4050,
+      "name": "流星雨",
+      "iconId": 6016
+    },
+    {
+      "paramId": 4060,
+      "name": "结晶连弹",
+      "iconId": 6009
+    },
+    {
+      "paramId": 4070,
+      "name": "辉石弯弧",
+      "iconId": 6014
+    },
+    {
+      "paramId": 4080,
+      "name": "海摩炮弹",
+      "iconId": 6017
+    },
+    {
+      "paramId": 4090,
+      "name": "结晶散射",
+      "iconId": 6006
+    },
+    {
+      "paramId": 4100,
+      "name": "爆碎岩盘",
+      "iconId": 6018
+    },
+    {
+      "paramId": 4110,
+      "name": "爆破岩盘",
+      "iconId": 6019
+    },
+    {
+      "paramId": 4120,
+      "name": "海摩大槌",
+      "iconId": 6020
+    },
+    {
+      "paramId": 4130,
+      "name": "魔法之境",
+      "iconId": 6103
+    },
+    {
+      "paramId": 4200,
+      "name": "彗星亚兹勒",
+      "iconId": 6012
+    },
+    {
+      "paramId": 4210,
+      "name": "创星雨",
+      "iconId": 6021
+    },
+    {
+      "paramId": 4220,
+      "name": "毁灭流星",
+      "iconId": 6022
+    },
+    {
+      "paramId": 4300,
+      "name": "辉剑圆阵",
+      "iconId": 6005
+    },
+    {
+      "paramId": 4301,
+      "name": "卡利亚圆阵",
+      "iconId": 6023
+    },
+    {
+      "paramId": 4302,
+      "name": "巨剑阵",
+      "iconId": 6024
+    },
+    {
+      "paramId": 4360,
+      "name": "蕾娜菈的满月",
+      "iconId": 6007
+    },
+    {
+      "paramId": 4361,
+      "name": "菈妮的暗月",
+      "iconId": 6025
+    },
+    {
+      "paramId": 4370,
+      "name": "天降魔力",
+      "iconId": 6011
+    },
+    {
+      "paramId": 4380,
+      "name": "罗蕾塔的大弓",
+      "iconId": 6013
+    },
+    {
+      "paramId": 4381,
+      "name": "罗蕾塔的绝招",
+      "iconId": 6026
+    },
+    {
+      "paramId": 4390,
+      "name": "魔法辉剑",
+      "iconId": 6027
+    },
+    {
+      "paramId": 4400,
+      "name": "辉石冰块",
+      "iconId": 6028
+    },
+    {
+      "paramId": 4410,
+      "name": "萨米尔冰风暴",
+      "iconId": 6029
+    },
+    {
+      "paramId": 4420,
+      "name": "冰雾",
+      "iconId": 6030
+    },
+    {
+      "paramId": 4430,
+      "name": "卡利亚大剑",
+      "iconId": 6050
+    },
+    {
+      "paramId": 4431,
+      "name": "亚杜拉的月光剑",
+      "iconId": 6031
+    },
+    {
+      "paramId": 4440,
+      "name": "卡利亚迅剑",
+      "iconId": 6051
+    },
+    {
+      "paramId": 4450,
+      "name": "卡利亚贯刺",
+      "iconId": 6052
+    },
+    {
+      "paramId": 4460,
+      "name": "魔力武器",
+      "iconId": 6100
+    },
+    {
+      "paramId": 4470,
+      "name": "魔力盾牌",
+      "iconId": 6101
+    },
+    {
+      "paramId": 4490,
+      "name": "结冰武器",
+      "iconId": 6507
+    },
+    {
+      "paramId": 4500,
+      "name": "爆散结晶",
+      "iconId": 6033
+    },
+    {
+      "paramId": 4510,
+      "name": "飞散结晶",
+      "iconId": 6034
+    },
+    {
+      "paramId": 4520,
+      "name": "奔放结晶",
+      "iconId": 6035
+    },
+    {
+      "paramId": 4600,
+      "name": "奇袭魔砾",
+      "iconId": 6036
+    },
+    {
+      "paramId": 4610,
+      "name": "黑夜魔砾",
+      "iconId": 6037
+    },
+    {
+      "paramId": 4620,
+      "name": "黑夜彗星",
+      "iconId": 6038
+    },
+    {
+      "paramId": 4630,
+      "name": "托普斯的力场",
+      "iconId": 6039
+    },
+    {
+      "paramId": 4640,
+      "name": "卡利亚式奉还",
+      "iconId": 6040
+    },
+    {
+      "paramId": 4641,
+      "name": "法术 4641",
+      "iconId": 6040
+    },
+    {
+      "paramId": 4642,
+      "name": "法术 4642",
+      "iconId": 6040
+    },
+    {
+      "paramId": 4650,
+      "name": "亘古黑暗",
+      "iconId": 6041
+    },
+    {
+      "paramId": 4700,
+      "name": "陨石",
+      "iconId": 6070
+    },
+    {
+      "paramId": 4701,
+      "name": "艾丝缇陨石",
+      "iconId": 6042
+    },
+    {
+      "paramId": 4710,
+      "name": "岩石球",
+      "iconId": 6071
+    },
+    {
+      "paramId": 4720,
+      "name": "重力球",
+      "iconId": 6043
+    },
+    {
+      "paramId": 4721,
+      "name": "碎星",
+      "iconId": 6044
+    },
+    {
+      "paramId": 4800,
+      "name": "熔岩球",
+      "iconId": 6205
+    },
+    {
+      "paramId": 4810,
+      "name": "格密尔之怒",
+      "iconId": 6212
+    },
+    {
+      "paramId": 4820,
+      "name": "滚烫熔岩",
+      "iconId": 6213
+    },
+    {
+      "paramId": 4830,
+      "name": "拉卡德的怨魂",
+      "iconId": 6045
+    },
+    {
+      "paramId": 4900,
+      "name": "罪恶荆棘",
+      "iconId": 6046
+    },
+    {
+      "paramId": 4910,
+      "name": "责罚荆棘",
+      "iconId": 6047
+    },
+    {
+      "paramId": 5000,
+      "name": "召唤怨魂",
+      "iconId": 6048
+    },
+    {
+      "paramId": 5001,
+      "name": "古老死亡怨魂",
+      "iconId": 6049
+    },
+    {
+      "paramId": 5010,
+      "name": "迸发灵火",
+      "iconId": 6053
+    },
+    {
+      "paramId": 5030,
+      "name": "提比亚的唤声",
+      "iconId": 6099
+    },
+    {
+      "paramId": 5100,
+      "name": "神谕泡泡",
+      "iconId": 6607
+    },
+    {
+      "paramId": 5110,
+      "name": "神谕大泡泡",
+      "iconId": 6608
+    },
+    {
+      "paramId": 6500,
+      "name": "黑夜女巫烟雾",
+      "iconId": 6253
+    },
+    {
+      "paramId": 8000,
+      "name": "法术 8000",
+      "iconId": 6800
+    },
+    {
+      "paramId": 8001,
+      "name": "法术 8001",
+      "iconId": 6801
+    },
+    {
+      "paramId": 8002,
+      "name": "法术 8002",
+      "iconId": 6802
+    },
+    {
+      "paramId": 8003,
+      "name": "法术 8003",
+      "iconId": 6803
+    },
+    {
+      "paramId": 8010,
+      "name": "法术 8010",
+      "iconId": 6810
+    },
+    {
+      "paramId": 8011,
+      "name": "法术 8011",
+      "iconId": 6811
+    },
+    {
+      "paramId": 8012,
+      "name": "法术 8012",
+      "iconId": 6812
+    },
+    {
+      "paramId": 8013,
+      "name": "法术 8013",
+      "iconId": 6813
+    },
+    {
+      "paramId": 8014,
+      "name": "法术 8014",
+      "iconId": 6814
+    },
+    {
+      "paramId": 8015,
+      "name": "法术 8015",
+      "iconId": 6815
+    },
+    {
+      "paramId": 8020,
+      "name": "法术 8020",
+      "iconId": 6820
+    },
+    {
+      "paramId": 8021,
+      "name": "法术 8021",
+      "iconId": 6821
+    },
+    {
+      "paramId": 8022,
+      "name": "法术 8022",
+      "iconId": 6822
+    },
+    {
+      "paramId": 8023,
+      "name": "法术 8023",
+      "iconId": 6823
+    },
+    {
+      "paramId": 8100,
+      "name": "风暴管束者",
+      "iconId": 6800
+    },
+    {
+      "paramId": 8101,
+      "name": "风暴管束者",
+      "iconId": 6801
+    }
+  ],
+  "missingSpellIds": []
+}

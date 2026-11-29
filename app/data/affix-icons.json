@@ -1,0 +1,8302 @@
+{
+  "10000": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "10001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "10002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "11000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "11001": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "11002": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "12000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "12001": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "12002": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "12003": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "13000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "13001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "13002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "14000": {
+    "statusIconId": 20222,
+    "icon": "assets/affix-icons/20222.png"
+  },
+  "14001": {
+    "statusIconId": 20222,
+    "icon": "assets/affix-icons/20222.png"
+  },
+  "14002": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "15000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "15001": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "15002": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "16000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "16001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "16002": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "17000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "17001": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "17002": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "18000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "18001": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "18002": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "19001": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "100000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "310000": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "310100": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "310200": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "310400": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "310401": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "311000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "311100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "311500": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "311600": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "311601": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "311700": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "311701": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "311800": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "311801": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "311900": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "312000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "312001": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "312002": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "312100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "312300": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "312500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "312501": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320001": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "320100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320101": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "320200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320201": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "320300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320301": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "320400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "320500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "320600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "320900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "321000": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "321200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "321300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "321500": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "321600": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "321700": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "321800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "321900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "322000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "322100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "322200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "330000": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "330400": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "330600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "330700": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "330800": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "330801": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "330900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "340000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "340100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "340200": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "340300": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "340400": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "340500": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "340700": {
+    "statusIconId": 20222,
+    "icon": "assets/affix-icons/20222.png"
+  },
+  "340701": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "340800": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "340900": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "341000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "350000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "350200": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "350300": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "350400": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "350500": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "350600": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "360200": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "360700": {
+    "statusIconId": 20223,
+    "icon": "assets/affix-icons/20223.png"
+  },
+  "361100": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "370000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "370001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "370002": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "6001400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001401": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001501": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001601": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001701": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6001801": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6002600": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002601": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002700": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002701": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002800": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002801": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002900": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6002901": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003001": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003101": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003200": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003201": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003300": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003301": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003400": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003401": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003500": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003501": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003600": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6003601": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6005600": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6005601": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6030200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6030600": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "6030800": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "6030900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6030901": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6035100": {
+    "statusIconId": 20015,
+    "icon": "assets/affix-icons/20015.png"
+  },
+  "6040100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6040101": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6040300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6040400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6040500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6043100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6060300": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6060400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6060500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6060600": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "6090000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "6160000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "6260000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6260001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6260300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6260301": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6260400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6260401": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6500000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500100": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500200": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500300": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500400": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500500": {
+    "statusIconId": 20492,
+    "icon": "assets/affix-icons/20492.png"
+  },
+  "6500600": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500700": {
+    "statusIconId": 20491,
+    "icon": "assets/affix-icons/20491.png"
+  },
+  "6500800": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6500900": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "6600000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "6600001": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "6600100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "6600101": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "6610400": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6610500": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "6610600": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "6610700": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "6610800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6610801": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6610802": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6611001": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6611002": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6611100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6611101": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6611102": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "6611200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6611201": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6611202": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6611300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6611301": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6611302": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6611400": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6621000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621700": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621800": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6621900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622700": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622800": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6622900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6623000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6623100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6623200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6624000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6624100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6624200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6624300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6624400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6624500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630700": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630800": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6630900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631700": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631800": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6631900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632700": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632800": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6632900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6633000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6633100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6633200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "6640000": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "6640100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6641000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6641100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6642000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6642100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6643000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6643100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6644000": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6644100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6645000": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6645100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6646000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6646100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6647000": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "6647100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6647200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6647300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6647400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "6647500": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "6820000": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "6820100": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "6820200": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "6820300": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "6820400": {
+    "statusIconId": 20985,
+    "icon": "assets/affix-icons/20985.png"
+  },
+  "6820500": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "6820600": {
+    "statusIconId": 20986,
+    "icon": "assets/affix-icons/20986.png"
+  },
+  "6830000": {
+    "statusIconId": 20268,
+    "icon": "assets/affix-icons/20268.png"
+  },
+  "6830100": {
+    "statusIconId": 20268,
+    "icon": "assets/affix-icons/20268.png"
+  },
+  "6830200": {
+    "statusIconId": 20268,
+    "icon": "assets/affix-icons/20268.png"
+  },
+  "6830300": {
+    "statusIconId": 20268,
+    "icon": "assets/affix-icons/20268.png"
+  },
+  "6830400": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "6840000": {
+    "statusIconId": 20302,
+    "icon": "assets/affix-icons/20302.png"
+  },
+  "6840100": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "6840200": {
+    "statusIconId": 20315,
+    "icon": "assets/affix-icons/20315.png"
+  },
+  "6850200": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "6850500": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "6850700": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "6850800": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "6850900": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "6851200": {
+    "statusIconId": 20068,
+    "icon": "assets/affix-icons/20068.png"
+  },
+  "6851300": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "6851400": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "6851700": {
+    "statusIconId": 20060,
+    "icon": "assets/affix-icons/20060.png"
+  },
+  "7000000": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7000001": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7000002": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7000090": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7000100": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7000101": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7000102": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7000190": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7000200": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7000201": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7000202": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7000290": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7000300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000301": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000302": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000401": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000402": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000500": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7000501": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7000502": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7000600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7000601": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7000602": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7000700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000701": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000702": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7000800": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7000801": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7000802": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7000900": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7000901": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7000902": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7001000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7001001": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7001002": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7001100": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7001400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001401": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001402": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001409": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001501": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001502": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001601": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001602": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001701": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001702": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001801": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7001802": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7002600": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7002700": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7002800": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7002900": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003200": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003300": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003400": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003500": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7003600": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7005600": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7006000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7006001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7006100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7006101": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7006200": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7006300": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7006400": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7006500": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7006600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7006700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7010200": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7010500": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7010700": {
+    "statusIconId": 20222,
+    "icon": "assets/affix-icons/20222.png"
+  },
+  "7010900": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7011000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7011200": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7011600": {
+    "statusIconId": 20222,
+    "icon": "assets/affix-icons/20222.png"
+  },
+  "7011700": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7012000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7012200": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7012300": {
+    "statusIconId": 20408,
+    "icon": "assets/affix-icons/20408.png"
+  },
+  "7020000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7030000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7030200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7030600": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7030700": {
+    "statusIconId": 20429,
+    "icon": "assets/affix-icons/20429.png"
+  },
+  "7030800": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7030900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7031200": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7031300": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7031800": {
+    "statusIconId": 20222,
+    "icon": "assets/affix-icons/20222.png"
+  },
+  "7031900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7032200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7032400": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7032700": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7032800": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7032900": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7033200": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7033400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7034100": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7034400": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7034500": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7034600": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7034700": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7035100": {
+    "statusIconId": 20015,
+    "icon": "assets/affix-icons/20015.png"
+  },
+  "7035400": {
+    "statusIconId": 20985,
+    "icon": "assets/affix-icons/20985.png"
+  },
+  "7035410": {
+    "statusIconId": 20985,
+    "icon": "assets/affix-icons/20985.png"
+  },
+  "7035500": {
+    "statusIconId": 20492,
+    "icon": "assets/affix-icons/20492.png"
+  },
+  "7035510": {
+    "statusIconId": 20492,
+    "icon": "assets/affix-icons/20492.png"
+  },
+  "7035700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7035800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7035900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7036000": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7036100": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7036200": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7036300": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7036400": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7036500": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7036800": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7036900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7037000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7037300": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7037600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7037700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7037800": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7040000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7040100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7040200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7040201": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7040300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7040400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7040500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7043000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7043100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7043200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7043300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7043400": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7043500": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7043600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7043700": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7043800": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044000": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044400": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044500": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7044600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7050000": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7050100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7060000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7060100": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7060200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7070000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7080000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7080900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7081900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7082000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7082100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7082200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7082300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7082400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7082500": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7082600": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "7082700": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7082800": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7082900": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7090000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7090100": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7090300": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7100100": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7100110": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "7110000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7120000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7120900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121700": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121800": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7121900": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122100": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122200": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122300": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122400": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122500": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122600": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7122700": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7122800": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7122900": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123000": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123100": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123200": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123300": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123400": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123500": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123600": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123700": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123800": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7123900": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124000": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124100": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124300": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124400": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124500": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124600": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7124700": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "7126000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7126001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7126002": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7150000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7160000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7170100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7220000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7230000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7230001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "7240000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "7260000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7260300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7260400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7260700": {
+    "statusIconId": 20022,
+    "icon": "assets/affix-icons/20022.png"
+  },
+  "7260800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7260900": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "7270100": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7280000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7290000": {
+    "statusIconId": 20296,
+    "icon": "assets/affix-icons/20296.png"
+  },
+  "7310000": {
+    "statusIconId": 20297,
+    "icon": "assets/affix-icons/20297.png"
+  },
+  "7330000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7330900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7331900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7332000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7332100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7332200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7332300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7332400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "7340000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340100": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340200": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340300": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340400": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340500": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340600": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340700": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340800": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7340900": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341100": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341200": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341300": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341400": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341500": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341700": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341800": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7341900": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7342000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7342100": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7342200": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7342300": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7342400": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "7350000": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350100": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350200": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350300": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350400": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350500": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350600": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350700": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350800": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7350900": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351000": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351100": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351200": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351300": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351400": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351500": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351700": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351800": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7351900": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7352000": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7352100": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7352200": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7352300": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7352400": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "7360600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7360900": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7361200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7361300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7362100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7370300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7370400": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7370600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7370900": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "7371500": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8000000": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8000001": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8010000": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8010001": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8010100": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8010101": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8020000": {
+    "statusIconId": 22293,
+    "icon": "assets/affix-icons/22293.png"
+  },
+  "8020001": {
+    "statusIconId": 22293,
+    "icon": "assets/affix-icons/22293.png"
+  },
+  "8020200": {
+    "statusIconId": 22293,
+    "icon": "assets/affix-icons/22293.png"
+  },
+  "8020201": {
+    "statusIconId": 22293,
+    "icon": "assets/affix-icons/22293.png"
+  },
+  "8100000": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8100001": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8100100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100101": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100102": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100201": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100202": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100301": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100302": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100401": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100402": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8100500": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8100501": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8110000": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8110001": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8110002": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8110010": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8110011": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8110012": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8110100": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "8110101": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "8110102": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "8110110": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "8110111": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "8110112": {
+    "statusIconId": 20982,
+    "icon": "assets/affix-icons/20982.png"
+  },
+  "8110200": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "8110201": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "8110202": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "8110210": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "8110211": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "8110212": {
+    "statusIconId": 20984,
+    "icon": "assets/affix-icons/20984.png"
+  },
+  "8110400": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8110401": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8110402": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8110410": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8110411": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8110412": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8110500": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "8110501": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "8110502": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "8110510": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "8110511": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "8110512": {
+    "statusIconId": 20983,
+    "icon": "assets/affix-icons/20983.png"
+  },
+  "8110700": {
+    "statusIconId": 20504,
+    "icon": "assets/affix-icons/20504.png"
+  },
+  "8110701": {
+    "statusIconId": 20504,
+    "icon": "assets/affix-icons/20504.png"
+  },
+  "8110702": {
+    "statusIconId": 20504,
+    "icon": "assets/affix-icons/20504.png"
+  },
+  "8110703": {
+    "statusIconId": 20504,
+    "icon": "assets/affix-icons/20504.png"
+  },
+  "8110800": {
+    "statusIconId": 20505,
+    "icon": "assets/affix-icons/20505.png"
+  },
+  "8110801": {
+    "statusIconId": 20505,
+    "icon": "assets/affix-icons/20505.png"
+  },
+  "8110802": {
+    "statusIconId": 20505,
+    "icon": "assets/affix-icons/20505.png"
+  },
+  "8110803": {
+    "statusIconId": 20505,
+    "icon": "assets/affix-icons/20505.png"
+  },
+  "8110900": {
+    "statusIconId": 20506,
+    "icon": "assets/affix-icons/20506.png"
+  },
+  "8110901": {
+    "statusIconId": 20506,
+    "icon": "assets/affix-icons/20506.png"
+  },
+  "8110902": {
+    "statusIconId": 20506,
+    "icon": "assets/affix-icons/20506.png"
+  },
+  "8110903": {
+    "statusIconId": 20506,
+    "icon": "assets/affix-icons/20506.png"
+  },
+  "8111000": {
+    "statusIconId": 20507,
+    "icon": "assets/affix-icons/20507.png"
+  },
+  "8111001": {
+    "statusIconId": 20507,
+    "icon": "assets/affix-icons/20507.png"
+  },
+  "8111002": {
+    "statusIconId": 20507,
+    "icon": "assets/affix-icons/20507.png"
+  },
+  "8111003": {
+    "statusIconId": 20507,
+    "icon": "assets/affix-icons/20507.png"
+  },
+  "8120000": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8120001": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8130000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8130001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8130002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8140000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8140001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8140002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8200000": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8200001": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8200100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200101": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200102": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200200": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200201": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200202": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200300": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200301": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200302": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200400": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200401": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200402": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8200500": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8200501": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8210000": {
+    "statusIconId": 20600,
+    "icon": "assets/affix-icons/20600.png"
+  },
+  "8210001": {
+    "statusIconId": 20600,
+    "icon": "assets/affix-icons/20600.png"
+  },
+  "8210002": {
+    "statusIconId": 20600,
+    "icon": "assets/affix-icons/20600.png"
+  },
+  "8210100": {
+    "statusIconId": 20620,
+    "icon": "assets/affix-icons/20620.png"
+  },
+  "8210101": {
+    "statusIconId": 20620,
+    "icon": "assets/affix-icons/20620.png"
+  },
+  "8210102": {
+    "statusIconId": 20620,
+    "icon": "assets/affix-icons/20620.png"
+  },
+  "8210200": {
+    "statusIconId": 20650,
+    "icon": "assets/affix-icons/20650.png"
+  },
+  "8210201": {
+    "statusIconId": 20650,
+    "icon": "assets/affix-icons/20650.png"
+  },
+  "8210202": {
+    "statusIconId": 20650,
+    "icon": "assets/affix-icons/20650.png"
+  },
+  "8210300": {
+    "statusIconId": 20630,
+    "icon": "assets/affix-icons/20630.png"
+  },
+  "8210301": {
+    "statusIconId": 20630,
+    "icon": "assets/affix-icons/20630.png"
+  },
+  "8210302": {
+    "statusIconId": 20630,
+    "icon": "assets/affix-icons/20630.png"
+  },
+  "8210400": {
+    "statusIconId": 20610,
+    "icon": "assets/affix-icons/20610.png"
+  },
+  "8210401": {
+    "statusIconId": 20610,
+    "icon": "assets/affix-icons/20610.png"
+  },
+  "8210402": {
+    "statusIconId": 20610,
+    "icon": "assets/affix-icons/20610.png"
+  },
+  "8210500": {
+    "statusIconId": 20640,
+    "icon": "assets/affix-icons/20640.png"
+  },
+  "8210501": {
+    "statusIconId": 20640,
+    "icon": "assets/affix-icons/20640.png"
+  },
+  "8210502": {
+    "statusIconId": 20640,
+    "icon": "assets/affix-icons/20640.png"
+  },
+  "8210600": {
+    "statusIconId": 20660,
+    "icon": "assets/affix-icons/20660.png"
+  },
+  "8210601": {
+    "statusIconId": 20660,
+    "icon": "assets/affix-icons/20660.png"
+  },
+  "8210602": {
+    "statusIconId": 20660,
+    "icon": "assets/affix-icons/20660.png"
+  },
+  "8210700": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8210701": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8220000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8220001": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8220002": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8230000": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8230001": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8300000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8300001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8300002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8310000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8310001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8310002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320001": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320002": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320101": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320102": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320301": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320302": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8320400": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8320410": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8320420": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8320500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320510": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320520": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320610": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320620": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320710": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8320720": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8330000": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330001": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330002": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330101": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330102": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330103": {
+    "statusIconId": 22207,
+    "icon": "assets/affix-icons/22207.png"
+  },
+  "8330104": {
+    "statusIconId": 22207,
+    "icon": "assets/affix-icons/22207.png"
+  },
+  "8330200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330201": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330202": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330301": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330302": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330400": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330401": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330500": {
+    "statusIconId": 22207,
+    "icon": "assets/affix-icons/22207.png"
+  },
+  "8330600": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330601": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330602": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8330700": {
+    "statusIconId": 22207,
+    "icon": "assets/affix-icons/22207.png"
+  },
+  "8330900": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8330910": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8330920": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8340000": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "8340001": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "8340002": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "8340100": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "8340101": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "8340102": {
+    "statusIconId": 20278,
+    "icon": "assets/affix-icons/20278.png"
+  },
+  "8350000": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "8350001": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "8350002": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "8350200": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "8350201": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "8350202": {
+    "statusIconId": 20295,
+    "icon": "assets/affix-icons/20295.png"
+  },
+  "8350400": {
+    "statusIconId": 22295,
+    "icon": "assets/affix-icons/22295.png"
+  },
+  "8360000": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8370000": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8410000": {
+    "statusIconId": 22222,
+    "icon": "assets/affix-icons/22222.png"
+  },
+  "8410100": {
+    "statusIconId": 22222,
+    "icon": "assets/affix-icons/22222.png"
+  },
+  "8420000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8420001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8420002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8420100": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8420200": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8430000": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8440000": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8440001": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8440200": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8450000": {
+    "statusIconId": 20022,
+    "icon": "assets/affix-icons/20022.png"
+  },
+  "8450100": {
+    "statusIconId": 22222,
+    "icon": "assets/affix-icons/22222.png"
+  },
+  "8460100": {
+    "statusIconId": 20022,
+    "icon": "assets/affix-icons/20022.png"
+  },
+  "8460200": {
+    "statusIconId": 22222,
+    "icon": "assets/affix-icons/22222.png"
+  },
+  "8460300": {
+    "statusIconId": 20022,
+    "icon": "assets/affix-icons/20022.png"
+  },
+  "8460400": {
+    "statusIconId": 22222,
+    "icon": "assets/affix-icons/22222.png"
+  },
+  "8460500": {
+    "statusIconId": 20022,
+    "icon": "assets/affix-icons/20022.png"
+  },
+  "8500000": {
+    "statusIconId": 22267,
+    "icon": "assets/affix-icons/22267.png"
+  },
+  "8500100": {
+    "statusIconId": 20730,
+    "icon": "assets/affix-icons/20730.png"
+  },
+  "8500101": {
+    "statusIconId": 20730,
+    "icon": "assets/affix-icons/20730.png"
+  },
+  "8500102": {
+    "statusIconId": 20730,
+    "icon": "assets/affix-icons/20730.png"
+  },
+  "8510000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "8510001": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "8510002": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "8520000": {
+    "statusIconId": 20229,
+    "icon": "assets/affix-icons/20229.png"
+  },
+  "8520001": {
+    "statusIconId": 20229,
+    "icon": "assets/affix-icons/20229.png"
+  },
+  "8520002": {
+    "statusIconId": 20229,
+    "icon": "assets/affix-icons/20229.png"
+  },
+  "8530000": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8530100": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8530200": {
+    "statusIconId": 22207,
+    "icon": "assets/affix-icons/22207.png"
+  },
+  "8540000": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8600100": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8600101": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8600102": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8600200": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8600201": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8600202": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8600300": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8610000": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8610100": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8610300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8610400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8610500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8610600": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8610700": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8610710": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8610720": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8620000": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8620010": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8620020": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8620100": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8620110": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8620120": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8630000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "8630010": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "8630020": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "8630100": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8630110": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8630120": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8630200": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8630300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8630400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8630500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8630600": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8630700": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8630800": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8640000": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8640100": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8642000": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8650000": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8650100": {
+    "statusIconId": 22292,
+    "icon": "assets/affix-icons/22292.png"
+  },
+  "8652000": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8652010": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8652020": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8652100": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8652110": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8652120": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8660000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8660001": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8660002": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8660100": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8660101": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8660102": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8660200": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8660300": {
+    "statusIconId": 22208,
+    "icon": "assets/affix-icons/22208.png"
+  },
+  "8670000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8670001": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8670002": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8670100": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8670101": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8670102": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8690000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8690100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8690200": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8690300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8690400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8700002": {
+    "statusIconId": 22291,
+    "icon": "assets/affix-icons/22291.png"
+  },
+  "8710002": {
+    "statusIconId": 22206,
+    "icon": "assets/affix-icons/22206.png"
+  },
+  "8760000": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "8760050": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "8760100": {
+    "statusIconId": 20258,
+    "icon": "assets/affix-icons/20258.png"
+  },
+  "8760150": {
+    "statusIconId": 20258,
+    "icon": "assets/affix-icons/20258.png"
+  },
+  "8760200": {
+    "statusIconId": 20259,
+    "icon": "assets/affix-icons/20259.png"
+  },
+  "8760250": {
+    "statusIconId": 20259,
+    "icon": "assets/affix-icons/20259.png"
+  },
+  "8761000": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8761050": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8761100": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8761150": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8762000": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8762050": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8763000": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "8763050": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "8766000": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "8766050": {
+    "statusIconId": 20260,
+    "icon": "assets/affix-icons/20260.png"
+  },
+  "8770000": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8770050": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8771000": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8771050": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8800100": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8800150": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8800200": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8800250": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8801000": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8801050": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8810000": {
+    "statusIconId": 20068,
+    "icon": "assets/affix-icons/20068.png"
+  },
+  "8810050": {
+    "statusIconId": 20068,
+    "icon": "assets/affix-icons/20068.png"
+  },
+  "8810200": {
+    "statusIconId": 20115,
+    "icon": "assets/affix-icons/20115.png"
+  },
+  "8810250": {
+    "statusIconId": 20115,
+    "icon": "assets/affix-icons/20115.png"
+  },
+  "8810300": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8810350": {
+    "statusIconId": 20980,
+    "icon": "assets/affix-icons/20980.png"
+  },
+  "8810400": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8810450": {
+    "statusIconId": 20981,
+    "icon": "assets/affix-icons/20981.png"
+  },
+  "8813100": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8813150": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "8821000": {
+    "statusIconId": 20068,
+    "icon": "assets/affix-icons/20068.png"
+  },
+  "8821050": {
+    "statusIconId": 20068,
+    "icon": "assets/affix-icons/20068.png"
+  },
+  "8830000": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8830050": {
+    "statusIconId": 20269,
+    "icon": "assets/affix-icons/20269.png"
+  },
+  "8831000": {
+    "statusIconId": 20115,
+    "icon": "assets/affix-icons/20115.png"
+  },
+  "8831050": {
+    "statusIconId": 20115,
+    "icon": "assets/affix-icons/20115.png"
+  },
+  "8831200": {
+    "statusIconId": 20060,
+    "icon": "assets/affix-icons/20060.png"
+  },
+  "8831250": {
+    "statusIconId": 20060,
+    "icon": "assets/affix-icons/20060.png"
+  },
+  "8850000": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8850050": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8850100": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8850150": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8850200": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8850250": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8850300": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "8850350": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "8850400": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "8850450": {
+    "statusIconId": 20293,
+    "icon": "assets/affix-icons/20293.png"
+  },
+  "8850500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8850550": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8850600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8850650": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8850700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8850750": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8850800": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8850850": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8850900": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8850950": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8851000": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8851050": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8851100": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8851150": {
+    "statusIconId": 20208,
+    "icon": "assets/affix-icons/20208.png"
+  },
+  "8851200": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8851250": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8851300": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8851350": {
+    "statusIconId": 20207,
+    "icon": "assets/affix-icons/20207.png"
+  },
+  "8851800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8851850": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8851900": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8851950": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "8852000": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "8852050": {
+    "statusIconId": 20267,
+    "icon": "assets/affix-icons/20267.png"
+  },
+  "8880000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8880200": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8880300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8881000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8881200": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8881500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8882100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8882500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8883000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8883100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8883200": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8883300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8883400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8884200": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8884300": {
+    "statusIconId": 20008,
+    "icon": "assets/affix-icons/20008.png"
+  },
+  "8885000": {
+    "statusIconId": 20292,
+    "icon": "assets/affix-icons/20292.png"
+  },
+  "8885100": {
+    "statusIconId": 20014,
+    "icon": "assets/affix-icons/20014.png"
+  },
+  "8885200": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "8990000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990010": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990020": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990030": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990040": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990050": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990110": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990120": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990130": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990140": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990150": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990210": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990220": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990230": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990240": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "8990250": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9021400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9030900": {
+    "statusIconId": 20069,
+    "icon": "assets/affix-icons/20069.png"
+  },
+  "9031000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9031400": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "9031500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9031700": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9040200": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9040500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9040800": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9041000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9060400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9071000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9081000": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9090200": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9111500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9122000": {
+    "statusIconId": 20013,
+    "icon": "assets/affix-icons/20013.png"
+  },
+  "9130300": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9150400": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9151100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9160900": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9170100": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9200600": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9210600": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9230500": {
+    "statusIconId": 20006,
+    "icon": "assets/affix-icons/20006.png"
+  },
+  "9330900": {
+    "statusIconId": 20007,
+    "icon": "assets/affix-icons/20007.png"
+  },
+  "9420000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990100": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990101": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990102": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990103": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990104": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990105": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990106": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990107": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990108": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990109": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990110": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990111": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990112": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990113": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990114": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990115": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990116": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990117": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990118": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990119": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990120": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990121": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990122": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990123": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990124": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990125": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990126": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990127": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990128": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990129": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990130": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990131": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990132": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990133": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990134": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990135": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990136": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990137": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990138": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990139": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990140": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990141": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990142": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990143": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990144": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990145": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990146": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990147": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990148": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990149": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990150": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990151": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990152": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990153": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990154": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990155": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990156": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990157": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990158": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990159": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990160": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990161": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990162": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990163": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990164": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990165": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990166": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990167": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990168": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990169": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990170": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990171": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990172": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990173": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990174": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990175": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990176": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990177": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990178": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990179": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990180": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990181": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990182": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990183": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990184": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990185": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990186": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990187": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990188": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990189": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990190": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990191": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990192": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990193": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990194": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990195": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990196": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990197": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990198": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990199": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990200": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990201": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990202": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990203": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990204": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990205": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990206": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990207": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990208": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990209": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990210": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990211": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990212": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990213": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990214": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990215": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990216": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990217": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990218": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990219": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990220": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990221": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990222": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990223": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990224": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990225": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990226": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990227": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990228": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990229": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990230": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990231": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990232": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990233": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990234": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990235": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990236": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990237": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990238": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990239": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990240": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990241": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990242": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990243": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990244": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990245": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990246": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990247": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990248": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990249": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990250": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990251": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990252": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990253": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990254": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990255": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990256": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990257": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990258": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990259": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990260": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990261": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990262": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990263": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990264": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990265": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990266": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990267": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990268": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990269": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990270": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990271": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990272": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990273": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990274": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990275": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990276": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990277": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990278": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990279": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990280": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990281": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990282": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990283": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990284": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990285": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990286": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990287": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990288": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990289": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990290": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990291": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990292": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990293": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990294": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990295": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990296": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990297": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990298": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990299": {
+    "statusIconId": 20291,
+    "icon": "assets/affix-icons/20291.png"
+  },
+  "9990300": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990301": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990302": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990303": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990304": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990305": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990306": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990307": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990308": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990309": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990310": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990311": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990312": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990313": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990314": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990315": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990316": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990317": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990318": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990319": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990320": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990321": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990322": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990323": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990324": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990325": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990326": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990327": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990328": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990329": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990330": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990331": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990332": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990333": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990334": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990335": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990336": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990337": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990338": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990339": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990340": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990341": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990342": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990343": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990344": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990345": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990346": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990347": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990348": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990349": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990350": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990351": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990352": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990353": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990354": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990355": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990356": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990357": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990358": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990359": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990360": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990361": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990362": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990363": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990364": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990365": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990366": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990367": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990368": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990369": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990370": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990371": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990372": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990373": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990374": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990375": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990376": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990377": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990378": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990379": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990380": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990381": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990382": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990383": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990384": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990385": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990386": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990387": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990388": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990389": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990390": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990391": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990392": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990393": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990394": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990395": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990396": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990397": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990398": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990399": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990400": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990401": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990402": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990403": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990404": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990405": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990406": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990407": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990408": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990409": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990410": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990411": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990412": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990413": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990414": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990415": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990416": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990417": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990418": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990419": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990420": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990421": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990422": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990423": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990424": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990425": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990426": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990427": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990428": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990429": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990430": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990431": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990432": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990433": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990434": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990435": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990436": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990437": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990438": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990439": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990440": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990441": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990442": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990443": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990444": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990445": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990446": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990447": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990448": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990449": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990450": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990451": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990452": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990453": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990454": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990455": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990456": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990457": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990458": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990459": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990460": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990461": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990462": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990463": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990464": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990465": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990466": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990467": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990468": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990469": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990470": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990471": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990472": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990473": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990474": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990475": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990476": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990477": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990478": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990479": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990480": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990481": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990482": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990483": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990484": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990485": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990486": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990487": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990488": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990489": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990490": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990491": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990492": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990493": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990494": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990495": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990496": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990497": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990498": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990499": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990500": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990501": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990502": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990503": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990504": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990505": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990506": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990507": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990508": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990509": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990510": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990511": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990512": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990513": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990514": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990515": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990516": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990517": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990518": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990519": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990520": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990521": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990522": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990523": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990524": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990525": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990526": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990527": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990528": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990529": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990530": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990531": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990532": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990533": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990534": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990535": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990536": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990537": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990538": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990539": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990540": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990541": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990542": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990543": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990544": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990545": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990546": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990547": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990548": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990549": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990550": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990551": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990552": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990553": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990554": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990555": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990556": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990557": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990558": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990559": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990560": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990561": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990562": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990563": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990564": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990565": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990566": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990567": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990568": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990569": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990570": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990571": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990572": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990573": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990574": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990575": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990576": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990577": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990578": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990579": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990580": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990581": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990582": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990583": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990584": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990585": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990586": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990587": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990588": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990589": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990590": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990591": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990592": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990593": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990594": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990595": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990596": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990597": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990598": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990599": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990600": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990601": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990602": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990603": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990604": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990605": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990606": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990607": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990608": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990609": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990610": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990611": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990612": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990613": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990614": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990615": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990616": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990617": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990618": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990619": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990620": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990621": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990622": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990623": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990624": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990625": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990626": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990627": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990628": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990629": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990630": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990631": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990632": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990633": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990634": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990635": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990636": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990637": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990638": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990639": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990640": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990641": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990642": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990643": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990644": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990645": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990646": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990647": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990648": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990649": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990650": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990651": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990652": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990653": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990654": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990655": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990656": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990657": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990658": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990659": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990660": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990661": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990662": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990663": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990664": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990665": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990666": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990667": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990668": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990669": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990670": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990671": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990672": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990673": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990674": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990675": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990676": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990677": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990678": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990679": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990680": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990681": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990682": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990683": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990684": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990685": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990686": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990687": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990688": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990689": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990690": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990691": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990692": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990693": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990694": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990695": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990696": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990697": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990698": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990699": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990700": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990701": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990702": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990703": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990704": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990705": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990706": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990707": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990708": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990709": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990710": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990711": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990712": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990713": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990714": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990715": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990716": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990717": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990718": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990719": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990720": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990721": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990722": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990723": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990724": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990725": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990726": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990727": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990728": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990729": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990730": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990731": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990732": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990733": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990734": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990735": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990736": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990737": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990738": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990739": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990740": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990741": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990742": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990743": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990744": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990745": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990746": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990747": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990748": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990749": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990750": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990751": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990752": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990753": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990754": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990755": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990756": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990757": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990758": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990759": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990760": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990761": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990762": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990763": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990764": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990765": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990766": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990767": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990768": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990769": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990770": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990771": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990772": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990773": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990774": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990775": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990776": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990777": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990778": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990779": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990780": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990781": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990782": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990783": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990784": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990785": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990786": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990787": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990788": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990789": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990790": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990791": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990792": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990793": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990794": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990795": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990796": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990797": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990798": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990799": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990800": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990801": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990802": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990803": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990804": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990805": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990806": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990807": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990808": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990809": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990810": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990811": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990812": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990813": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990814": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990815": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990816": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990817": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990818": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990819": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990820": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990821": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990822": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990823": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990824": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990825": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990826": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990827": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990828": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990829": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990830": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990831": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990832": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990833": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990834": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990835": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990836": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990837": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990838": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990839": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990840": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990841": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990842": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990843": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990844": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990845": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990846": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990847": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990848": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990849": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990850": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990851": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990852": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990853": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990854": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990855": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990856": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990857": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990858": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990859": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990860": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990861": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990862": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990863": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990864": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990865": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990866": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990867": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990868": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990869": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990870": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990871": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990872": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990873": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990874": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990875": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990876": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990877": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990878": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990879": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990880": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990881": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990882": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990883": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990884": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990885": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990886": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990887": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990888": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990889": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990890": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990891": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990892": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990893": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990894": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990895": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990896": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990897": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990898": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990899": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990900": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990901": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990902": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990903": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990904": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990905": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990906": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990907": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990908": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990909": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990910": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990911": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990912": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990913": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990914": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990915": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990916": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990917": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990918": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990919": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990920": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990921": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990922": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990923": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990924": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990925": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990926": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990927": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990928": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990929": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990930": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990931": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990932": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990933": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990934": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990935": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990936": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990937": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990938": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990939": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990940": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990941": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990942": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990943": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990944": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990945": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990946": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990947": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990948": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990949": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990950": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990951": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990952": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990953": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990954": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990955": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990956": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990957": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990958": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990959": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990960": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990961": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990962": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990963": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990964": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990965": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990966": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990967": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990968": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990969": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990970": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990971": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990972": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990973": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990974": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990975": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990976": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990977": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990978": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990979": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990980": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990981": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990982": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990983": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990984": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990985": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990986": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990987": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990988": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990989": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990990": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990991": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990992": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990993": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990994": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990995": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990996": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990997": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990998": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9990999": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991000": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991001": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991002": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991003": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991004": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991005": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991006": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991007": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991008": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991009": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991010": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991011": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991012": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991013": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991014": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991015": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991016": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991017": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991018": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991019": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991020": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991021": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991022": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991023": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991024": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991025": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991026": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991027": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991028": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991029": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991030": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991031": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991032": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991033": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991034": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991035": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991036": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991037": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991038": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991039": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991040": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991041": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991042": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991043": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991044": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991045": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991046": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991047": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991048": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991049": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991050": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991051": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991052": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991053": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991054": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991055": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991056": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991057": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991058": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991059": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991060": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991061": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991062": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991063": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991064": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991065": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991066": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991067": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991068": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991069": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991070": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991071": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991072": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991073": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991074": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991075": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991076": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991077": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991078": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991079": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991080": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991081": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991082": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991083": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991084": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991085": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991086": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991087": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991088": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991089": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991090": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991091": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991092": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991093": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991094": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991095": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991096": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991097": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991098": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  },
+  "9991099": {
+    "statusIconId": 20206,
+    "icon": "assets/affix-icons/20206.png"
+  }
+}

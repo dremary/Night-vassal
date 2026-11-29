@@ -1,0 +1,26 @@
+第三方许可与数据来源
+====================
+
+Nightvassal 自身的软件代码使用 AGPL-3.0，原文见 LICENSE。第三方组件及资料适用各自的许可。组件清单和许可原文保存在本目录。
+
+运行与构建组件
+--------------
+
+- Python、Qt/PySide6 Essentials、shiboken6、cryptography、PyYAML、cffi、python-zstandard 和 zstd 的许可见本目录的 README.txt。发布包记录实际版本。
+- PyInstaller 和 pyinstaller-hooks-contrib 的原始许可见 PyInstaller-COPYING.txt 和 pyinstaller-hooks-contrib-LICENSE.txt。
+- me3 采用 MIT 或 Apache-2.0 许可。构建脚本从官方 Releases 下载并校验发行包，安装后在 merchant_container/me3/release.json 记录版本和 SHA-256。两份原始许可证都在 merchant_container/me3/。https://github.com/garyttierney/me3
+- Smithbox / Andre 的 SoulsMemoryHandler 指针链是 app/core/nr_reload.py 的参考。MIT 许可原文见 smithbox-MIT.txt。
+- Adobe Source Han Serif CN 采用 SIL Open Font License 1.1。字体来源及摘要见 app/ui/assets/fonts/manifest.json，原文见 source-han-serif-OFL-1.1.txt。
+
+游戏数据与社区资料
+------------------
+
+- 遗物词条池和地图数据主要由游戏的 PARAM、FMG、MSB 和 EMEVD 提取并核验。地图图层和水晶位置的来源见 app/data/map-geometry.json，游戏图标的来源及摘要见 app/ui/assets/ 下的清单。法术攻击行来自 Magic、Bullet 和 AtkParam_Pc 的引用关系。
+- NightreignQuickRef（Cecilia / xxiixi）的部分分类、叠加性和人工说明仍保留，许可原文见 GPL-3.0-only.txt。https://github.com/xxiixi/NightreignQuickRef
+- 黑夜君临计算器资料（虚空蛋黄酱）仍用于普通攻击模组、战技动作选行和命名，以及部分计算标记。词条页面保留社区资料出处。https://tieba.baidu.com/p/9906444262 · https://tieba.baidu.com/p/9935090782
+- app/data/data-browser.json 保留历史文本来源及从当前游戏参数和简中 FMG 补充的数据来源。游戏数值的来源与保留的社区人工说明以上述清单为准。
+
+游戏素材
+--------
+
+游戏图标、地图、角色图片、界面素材和游戏文本的著作权及相关权利属于各自的合法权利人。Nightvassal 是非官方工具。项目软件的开源许可不授予游戏素材的再分发许可。详见本目录的 GAME_ASSETS_NOTICE.txt。

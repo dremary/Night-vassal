@@ -1,0 +1,1940 @@
+{
+  "schemaVersion": 1,
+  "source": "research/merchant/itp_base.json (Nightreign 1.3.3.0 runtime dump)",
+  "shops": {
+    "normal-old": 49000,
+    "normal-new": 49020,
+    "deep-old": 49100,
+    "deep-new": 49300
+  },
+  "tables": {
+    "49000": [
+      {
+        "itemId": 100,
+        "category": 5,
+        "weight": 0,
+        "index": 589
+      },
+      {
+        "itemId": 101,
+        "category": 5,
+        "weight": 0,
+        "index": 590
+      },
+      {
+        "itemId": 102,
+        "category": 5,
+        "weight": 100,
+        "index": 591
+      },
+      {
+        "itemId": 103,
+        "category": 5,
+        "weight": 0,
+        "index": 592
+      },
+      {
+        "itemId": 104,
+        "category": 5,
+        "weight": 0,
+        "index": 593
+      },
+      {
+        "itemId": 105,
+        "category": 5,
+        "weight": 100,
+        "index": 594
+      },
+      {
+        "itemId": 106,
+        "category": 5,
+        "weight": 0,
+        "index": 595
+      },
+      {
+        "itemId": 107,
+        "category": 5,
+        "weight": 0,
+        "index": 596
+      },
+      {
+        "itemId": 108,
+        "category": 5,
+        "weight": 100,
+        "index": 597
+      },
+      {
+        "itemId": 109,
+        "category": 5,
+        "weight": 0,
+        "index": 598
+      },
+      {
+        "itemId": 110,
+        "category": 5,
+        "weight": 0,
+        "index": 599
+      },
+      {
+        "itemId": 111,
+        "category": 5,
+        "weight": 100,
+        "index": 600
+      },
+      {
+        "itemId": 112,
+        "category": 5,
+        "weight": 0,
+        "index": 601
+      },
+      {
+        "itemId": 113,
+        "category": 5,
+        "weight": 0,
+        "index": 602
+      },
+      {
+        "itemId": 114,
+        "category": 5,
+        "weight": 100,
+        "index": 603
+      },
+      {
+        "itemId": 115,
+        "category": 5,
+        "weight": 0,
+        "index": 604
+      },
+      {
+        "itemId": 116,
+        "category": 5,
+        "weight": 0,
+        "index": 605
+      },
+      {
+        "itemId": 117,
+        "category": 5,
+        "weight": 100,
+        "index": 606
+      },
+      {
+        "itemId": 118,
+        "category": 5,
+        "weight": 0,
+        "index": 607
+      },
+      {
+        "itemId": 119,
+        "category": 5,
+        "weight": 0,
+        "index": 608
+      },
+      {
+        "itemId": 120,
+        "category": 5,
+        "weight": 100,
+        "index": 609
+      },
+      {
+        "itemId": 121,
+        "category": 5,
+        "weight": 0,
+        "index": 610
+      },
+      {
+        "itemId": 122,
+        "category": 5,
+        "weight": 0,
+        "index": 611
+      },
+      {
+        "itemId": 123,
+        "category": 5,
+        "weight": 100,
+        "index": 612
+      },
+      {
+        "itemId": 124,
+        "category": 5,
+        "weight": 0,
+        "index": 613
+      },
+      {
+        "itemId": 125,
+        "category": 5,
+        "weight": 0,
+        "index": 614
+      },
+      {
+        "itemId": 126,
+        "category": 5,
+        "weight": 100,
+        "index": 615
+      },
+      {
+        "itemId": 127,
+        "category": 5,
+        "weight": 0,
+        "index": 616
+      },
+      {
+        "itemId": 128,
+        "category": 5,
+        "weight": 0,
+        "index": 617
+      },
+      {
+        "itemId": 129,
+        "category": 5,
+        "weight": 100,
+        "index": 618
+      },
+      {
+        "itemId": 130,
+        "category": 5,
+        "weight": 0,
+        "index": 619
+      },
+      {
+        "itemId": 131,
+        "category": 5,
+        "weight": 0,
+        "index": 620
+      },
+      {
+        "itemId": 132,
+        "category": 5,
+        "weight": 100,
+        "index": 621
+      },
+      {
+        "itemId": 133,
+        "category": 5,
+        "weight": 0,
+        "index": 622
+      },
+      {
+        "itemId": 134,
+        "category": 5,
+        "weight": 0,
+        "index": 623
+      },
+      {
+        "itemId": 135,
+        "category": 5,
+        "weight": 100,
+        "index": 624
+      }
+    ],
+    "49020": [
+      {
+        "itemId": 200,
+        "category": 5,
+        "weight": 0,
+        "index": 637
+      },
+      {
+        "itemId": 201,
+        "category": 5,
+        "weight": 0,
+        "index": 638
+      },
+      {
+        "itemId": 202,
+        "category": 5,
+        "weight": 100,
+        "index": 639
+      },
+      {
+        "itemId": 203,
+        "category": 5,
+        "weight": 0,
+        "index": 640
+      },
+      {
+        "itemId": 204,
+        "category": 5,
+        "weight": 0,
+        "index": 641
+      },
+      {
+        "itemId": 205,
+        "category": 5,
+        "weight": 100,
+        "index": 642
+      },
+      {
+        "itemId": 206,
+        "category": 5,
+        "weight": 0,
+        "index": 643
+      },
+      {
+        "itemId": 207,
+        "category": 5,
+        "weight": 0,
+        "index": 644
+      },
+      {
+        "itemId": 208,
+        "category": 5,
+        "weight": 100,
+        "index": 645
+      },
+      {
+        "itemId": 209,
+        "category": 5,
+        "weight": 0,
+        "index": 646
+      },
+      {
+        "itemId": 210,
+        "category": 5,
+        "weight": 0,
+        "index": 647
+      },
+      {
+        "itemId": 211,
+        "category": 5,
+        "weight": 100,
+        "index": 648
+      },
+      {
+        "itemId": 212,
+        "category": 5,
+        "weight": 0,
+        "index": 649
+      },
+      {
+        "itemId": 213,
+        "category": 5,
+        "weight": 0,
+        "index": 650
+      },
+      {
+        "itemId": 214,
+        "category": 5,
+        "weight": 110,
+        "index": 651
+      },
+      {
+        "itemId": 215,
+        "category": 5,
+        "weight": 0,
+        "index": 652
+      },
+      {
+        "itemId": 216,
+        "category": 5,
+        "weight": 0,
+        "index": 653
+      },
+      {
+        "itemId": 217,
+        "category": 5,
+        "weight": 100,
+        "index": 654
+      },
+      {
+        "itemId": 218,
+        "category": 5,
+        "weight": 0,
+        "index": 655
+      },
+      {
+        "itemId": 219,
+        "category": 5,
+        "weight": 0,
+        "index": 656
+      },
+      {
+        "itemId": 220,
+        "category": 5,
+        "weight": 120,
+        "index": 657
+      },
+      {
+        "itemId": 221,
+        "category": 5,
+        "weight": 0,
+        "index": 658
+      },
+      {
+        "itemId": 222,
+        "category": 5,
+        "weight": 0,
+        "index": 659
+      },
+      {
+        "itemId": 223,
+        "category": 5,
+        "weight": 100,
+        "index": 660
+      },
+      {
+        "itemId": 224,
+        "category": 5,
+        "weight": 0,
+        "index": 661
+      },
+      {
+        "itemId": 225,
+        "category": 5,
+        "weight": 0,
+        "index": 662
+      },
+      {
+        "itemId": 226,
+        "category": 5,
+        "weight": 100,
+        "index": 663
+      },
+      {
+        "itemId": 227,
+        "category": 5,
+        "weight": 0,
+        "index": 664
+      },
+      {
+        "itemId": 228,
+        "category": 5,
+        "weight": 0,
+        "index": 665
+      },
+      {
+        "itemId": 229,
+        "category": 5,
+        "weight": 100,
+        "index": 666
+      },
+      {
+        "itemId": 230,
+        "category": 5,
+        "weight": 0,
+        "index": 667
+      },
+      {
+        "itemId": 231,
+        "category": 5,
+        "weight": 0,
+        "index": 668
+      },
+      {
+        "itemId": 232,
+        "category": 5,
+        "weight": 100,
+        "index": 669
+      },
+      {
+        "itemId": 233,
+        "category": 5,
+        "weight": 0,
+        "index": 670
+      },
+      {
+        "itemId": 234,
+        "category": 5,
+        "weight": 0,
+        "index": 671
+      },
+      {
+        "itemId": 235,
+        "category": 5,
+        "weight": 100,
+        "index": 672
+      }
+    ],
+    "49100": [
+      {
+        "itemId": 49110,
+        "category": 7,
+        "weight": 0,
+        "index": 685
+      },
+      {
+        "itemId": 49111,
+        "category": 7,
+        "weight": 0,
+        "index": 686
+      },
+      {
+        "itemId": 49112,
+        "category": 7,
+        "weight": 400,
+        "index": 687
+      }
+    ],
+    "49110": [
+      {
+        "itemId": 49120,
+        "category": 7,
+        "weight": 100,
+        "index": 688
+      },
+      {
+        "itemId": 49121,
+        "category": 7,
+        "weight": 100,
+        "index": 689
+      }
+    ],
+    "49111": [
+      {
+        "itemId": 49130,
+        "category": 7,
+        "weight": 300,
+        "index": 690
+      },
+      {
+        "itemId": 49131,
+        "category": 7,
+        "weight": 500,
+        "index": 691
+      },
+      {
+        "itemId": 49132,
+        "category": 7,
+        "weight": 200,
+        "index": 692
+      }
+    ],
+    "49112": [
+      {
+        "itemId": 49140,
+        "category": 7,
+        "weight": 0,
+        "index": 693
+      },
+      {
+        "itemId": 49141,
+        "category": 7,
+        "weight": 100,
+        "index": 694
+      },
+      {
+        "itemId": 49142,
+        "category": 7,
+        "weight": 0,
+        "index": 695
+      },
+      {
+        "itemId": 49143,
+        "category": 7,
+        "weight": 0,
+        "index": 696
+      }
+    ],
+    "49120": [
+      {
+        "itemId": 2003000,
+        "category": 5,
+        "weight": 100,
+        "index": 697
+      },
+      {
+        "itemId": 2003010,
+        "category": 5,
+        "weight": 100,
+        "index": 698
+      },
+      {
+        "itemId": 2003020,
+        "category": 5,
+        "weight": 100,
+        "index": 699
+      },
+      {
+        "itemId": 2003100,
+        "category": 5,
+        "weight": 100,
+        "index": 700
+      },
+      {
+        "itemId": 2003110,
+        "category": 5,
+        "weight": 100,
+        "index": 701
+      },
+      {
+        "itemId": 2003120,
+        "category": 5,
+        "weight": 100,
+        "index": 702
+      },
+      {
+        "itemId": 2003200,
+        "category": 5,
+        "weight": 100,
+        "index": 703
+      },
+      {
+        "itemId": 2003210,
+        "category": 5,
+        "weight": 100,
+        "index": 704
+      },
+      {
+        "itemId": 2003220,
+        "category": 5,
+        "weight": 100,
+        "index": 705
+      },
+      {
+        "itemId": 2003300,
+        "category": 5,
+        "weight": 100,
+        "index": 706
+      },
+      {
+        "itemId": 2003310,
+        "category": 5,
+        "weight": 100,
+        "index": 707
+      },
+      {
+        "itemId": 2003320,
+        "category": 5,
+        "weight": 100,
+        "index": 708
+      }
+    ],
+    "49121": [
+      {
+        "itemId": 2000000,
+        "category": 5,
+        "weight": 100,
+        "index": 709
+      },
+      {
+        "itemId": 2000010,
+        "category": 5,
+        "weight": 100,
+        "index": 710
+      },
+      {
+        "itemId": 2000020,
+        "category": 5,
+        "weight": 100,
+        "index": 711
+      },
+      {
+        "itemId": 2000100,
+        "category": 5,
+        "weight": 100,
+        "index": 712
+      },
+      {
+        "itemId": 2000110,
+        "category": 5,
+        "weight": 100,
+        "index": 713
+      },
+      {
+        "itemId": 2000120,
+        "category": 5,
+        "weight": 100,
+        "index": 714
+      },
+      {
+        "itemId": 2000200,
+        "category": 5,
+        "weight": 100,
+        "index": 715
+      },
+      {
+        "itemId": 2000210,
+        "category": 5,
+        "weight": 100,
+        "index": 716
+      },
+      {
+        "itemId": 2000220,
+        "category": 5,
+        "weight": 100,
+        "index": 717
+      },
+      {
+        "itemId": 2000300,
+        "category": 5,
+        "weight": 100,
+        "index": 718
+      },
+      {
+        "itemId": 2000310,
+        "category": 5,
+        "weight": 100,
+        "index": 719
+      },
+      {
+        "itemId": 2000320,
+        "category": 5,
+        "weight": 100,
+        "index": 720
+      }
+    ],
+    "49130": [
+      {
+        "itemId": 2003001,
+        "category": 5,
+        "weight": 100,
+        "index": 721
+      },
+      {
+        "itemId": 2003011,
+        "category": 5,
+        "weight": 100,
+        "index": 722
+      },
+      {
+        "itemId": 2003021,
+        "category": 5,
+        "weight": 100,
+        "index": 723
+      },
+      {
+        "itemId": 2003101,
+        "category": 5,
+        "weight": 100,
+        "index": 724
+      },
+      {
+        "itemId": 2003111,
+        "category": 5,
+        "weight": 100,
+        "index": 725
+      },
+      {
+        "itemId": 2003121,
+        "category": 5,
+        "weight": 100,
+        "index": 726
+      },
+      {
+        "itemId": 2003201,
+        "category": 5,
+        "weight": 100,
+        "index": 727
+      },
+      {
+        "itemId": 2003211,
+        "category": 5,
+        "weight": 100,
+        "index": 728
+      },
+      {
+        "itemId": 2003221,
+        "category": 5,
+        "weight": 100,
+        "index": 729
+      },
+      {
+        "itemId": 2003301,
+        "category": 5,
+        "weight": 100,
+        "index": 730
+      },
+      {
+        "itemId": 2003311,
+        "category": 5,
+        "weight": 100,
+        "index": 731
+      },
+      {
+        "itemId": 2003321,
+        "category": 5,
+        "weight": 100,
+        "index": 732
+      }
+    ],
+    "49131": [
+      {
+        "itemId": 2000001,
+        "category": 5,
+        "weight": 100,
+        "index": 733
+      },
+      {
+        "itemId": 2000011,
+        "category": 5,
+        "weight": 100,
+        "index": 734
+      },
+      {
+        "itemId": 2000021,
+        "category": 5,
+        "weight": 100,
+        "index": 735
+      },
+      {
+        "itemId": 2000101,
+        "category": 5,
+        "weight": 100,
+        "index": 736
+      },
+      {
+        "itemId": 2000111,
+        "category": 5,
+        "weight": 100,
+        "index": 737
+      },
+      {
+        "itemId": 2000121,
+        "category": 5,
+        "weight": 100,
+        "index": 738
+      },
+      {
+        "itemId": 2000201,
+        "category": 5,
+        "weight": 100,
+        "index": 739
+      },
+      {
+        "itemId": 2000211,
+        "category": 5,
+        "weight": 100,
+        "index": 740
+      },
+      {
+        "itemId": 2000221,
+        "category": 5,
+        "weight": 100,
+        "index": 741
+      },
+      {
+        "itemId": 2000301,
+        "category": 5,
+        "weight": 100,
+        "index": 742
+      },
+      {
+        "itemId": 2000311,
+        "category": 5,
+        "weight": 100,
+        "index": 743
+      },
+      {
+        "itemId": 2000321,
+        "category": 5,
+        "weight": 100,
+        "index": 744
+      }
+    ],
+    "49132": [
+      {
+        "itemId": 2001001,
+        "category": 5,
+        "weight": 100,
+        "index": 745
+      },
+      {
+        "itemId": 2001011,
+        "category": 5,
+        "weight": 100,
+        "index": 746
+      },
+      {
+        "itemId": 2001021,
+        "category": 5,
+        "weight": 100,
+        "index": 747
+      },
+      {
+        "itemId": 2001101,
+        "category": 5,
+        "weight": 100,
+        "index": 748
+      },
+      {
+        "itemId": 2001111,
+        "category": 5,
+        "weight": 100,
+        "index": 749
+      },
+      {
+        "itemId": 2001121,
+        "category": 5,
+        "weight": 100,
+        "index": 750
+      },
+      {
+        "itemId": 2001201,
+        "category": 5,
+        "weight": 100,
+        "index": 751
+      },
+      {
+        "itemId": 2001211,
+        "category": 5,
+        "weight": 100,
+        "index": 752
+      },
+      {
+        "itemId": 2001221,
+        "category": 5,
+        "weight": 100,
+        "index": 753
+      },
+      {
+        "itemId": 2001301,
+        "category": 5,
+        "weight": 100,
+        "index": 754
+      },
+      {
+        "itemId": 2001311,
+        "category": 5,
+        "weight": 100,
+        "index": 755
+      },
+      {
+        "itemId": 2001321,
+        "category": 5,
+        "weight": 100,
+        "index": 756
+      }
+    ],
+    "49140": [
+      {
+        "itemId": 2003002,
+        "category": 5,
+        "weight": 100,
+        "index": 757
+      },
+      {
+        "itemId": 2003012,
+        "category": 5,
+        "weight": 100,
+        "index": 758
+      },
+      {
+        "itemId": 2003022,
+        "category": 5,
+        "weight": 100,
+        "index": 759
+      },
+      {
+        "itemId": 2003102,
+        "category": 5,
+        "weight": 100,
+        "index": 760
+      },
+      {
+        "itemId": 2003112,
+        "category": 5,
+        "weight": 100,
+        "index": 761
+      },
+      {
+        "itemId": 2003122,
+        "category": 5,
+        "weight": 100,
+        "index": 762
+      },
+      {
+        "itemId": 2003202,
+        "category": 5,
+        "weight": 100,
+        "index": 763
+      },
+      {
+        "itemId": 2003212,
+        "category": 5,
+        "weight": 100,
+        "index": 764
+      },
+      {
+        "itemId": 2003222,
+        "category": 5,
+        "weight": 100,
+        "index": 765
+      },
+      {
+        "itemId": 2003302,
+        "category": 5,
+        "weight": 100,
+        "index": 766
+      },
+      {
+        "itemId": 2003312,
+        "category": 5,
+        "weight": 100,
+        "index": 767
+      },
+      {
+        "itemId": 2003322,
+        "category": 5,
+        "weight": 100,
+        "index": 768
+      }
+    ],
+    "49141": [
+      {
+        "itemId": 2000002,
+        "category": 5,
+        "weight": 100,
+        "index": 769
+      },
+      {
+        "itemId": 2000012,
+        "category": 5,
+        "weight": 100,
+        "index": 770
+      },
+      {
+        "itemId": 2000022,
+        "category": 5,
+        "weight": 100,
+        "index": 771
+      },
+      {
+        "itemId": 2000102,
+        "category": 5,
+        "weight": 100,
+        "index": 772
+      },
+      {
+        "itemId": 2000112,
+        "category": 5,
+        "weight": 100,
+        "index": 773
+      },
+      {
+        "itemId": 2000122,
+        "category": 5,
+        "weight": 100,
+        "index": 774
+      },
+      {
+        "itemId": 2000202,
+        "category": 5,
+        "weight": 100,
+        "index": 775
+      },
+      {
+        "itemId": 2000212,
+        "category": 5,
+        "weight": 100,
+        "index": 776
+      },
+      {
+        "itemId": 2000222,
+        "category": 5,
+        "weight": 100,
+        "index": 777
+      },
+      {
+        "itemId": 2000302,
+        "category": 5,
+        "weight": 100,
+        "index": 778
+      },
+      {
+        "itemId": 2000312,
+        "category": 5,
+        "weight": 100,
+        "index": 779
+      },
+      {
+        "itemId": 2000322,
+        "category": 5,
+        "weight": 100,
+        "index": 780
+      }
+    ],
+    "49142": [
+      {
+        "itemId": 2001002,
+        "category": 5,
+        "weight": 100,
+        "index": 781
+      },
+      {
+        "itemId": 2001012,
+        "category": 5,
+        "weight": 100,
+        "index": 782
+      },
+      {
+        "itemId": 2001022,
+        "category": 5,
+        "weight": 100,
+        "index": 783
+      },
+      {
+        "itemId": 2001102,
+        "category": 5,
+        "weight": 100,
+        "index": 784
+      },
+      {
+        "itemId": 2001112,
+        "category": 5,
+        "weight": 100,
+        "index": 785
+      },
+      {
+        "itemId": 2001122,
+        "category": 5,
+        "weight": 100,
+        "index": 786
+      },
+      {
+        "itemId": 2001202,
+        "category": 5,
+        "weight": 100,
+        "index": 787
+      },
+      {
+        "itemId": 2001212,
+        "category": 5,
+        "weight": 100,
+        "index": 788
+      },
+      {
+        "itemId": 2001222,
+        "category": 5,
+        "weight": 100,
+        "index": 789
+      },
+      {
+        "itemId": 2001302,
+        "category": 5,
+        "weight": 100,
+        "index": 790
+      },
+      {
+        "itemId": 2001312,
+        "category": 5,
+        "weight": 100,
+        "index": 791
+      },
+      {
+        "itemId": 2001322,
+        "category": 5,
+        "weight": 100,
+        "index": 792
+      }
+    ],
+    "49143": [
+      {
+        "itemId": 2002002,
+        "category": 5,
+        "weight": 100,
+        "index": 793
+      },
+      {
+        "itemId": 2002012,
+        "category": 5,
+        "weight": 100,
+        "index": 794
+      },
+      {
+        "itemId": 2002022,
+        "category": 5,
+        "weight": 100,
+        "index": 795
+      },
+      {
+        "itemId": 2002102,
+        "category": 5,
+        "weight": 100,
+        "index": 796
+      },
+      {
+        "itemId": 2002112,
+        "category": 5,
+        "weight": 100,
+        "index": 797
+      },
+      {
+        "itemId": 2002122,
+        "category": 5,
+        "weight": 100,
+        "index": 798
+      },
+      {
+        "itemId": 2002202,
+        "category": 5,
+        "weight": 100,
+        "index": 799
+      },
+      {
+        "itemId": 2002212,
+        "category": 5,
+        "weight": 100,
+        "index": 800
+      },
+      {
+        "itemId": 2002222,
+        "category": 5,
+        "weight": 100,
+        "index": 801
+      },
+      {
+        "itemId": 2002302,
+        "category": 5,
+        "weight": 100,
+        "index": 802
+      },
+      {
+        "itemId": 2002312,
+        "category": 5,
+        "weight": 100,
+        "index": 803
+      },
+      {
+        "itemId": 2002322,
+        "category": 5,
+        "weight": 100,
+        "index": 804
+      }
+    ],
+    "49300": [
+      {
+        "itemId": 49310,
+        "category": 7,
+        "weight": 0,
+        "index": 858
+      },
+      {
+        "itemId": 49311,
+        "category": 7,
+        "weight": 0,
+        "index": 859
+      },
+      {
+        "itemId": 49312,
+        "category": 7,
+        "weight": 400,
+        "index": 860
+      }
+    ],
+    "49310": [
+      {
+        "itemId": 49320,
+        "category": 7,
+        "weight": 100,
+        "index": 861
+      },
+      {
+        "itemId": 49321,
+        "category": 7,
+        "weight": 100,
+        "index": 862
+      }
+    ],
+    "49311": [
+      {
+        "itemId": 49330,
+        "category": 7,
+        "weight": 300,
+        "index": 863
+      },
+      {
+        "itemId": 49331,
+        "category": 7,
+        "weight": 500,
+        "index": 864
+      },
+      {
+        "itemId": 49332,
+        "category": 7,
+        "weight": 200,
+        "index": 865
+      }
+    ],
+    "49312": [
+      {
+        "itemId": 49340,
+        "category": 7,
+        "weight": 0,
+        "index": 866
+      },
+      {
+        "itemId": 49341,
+        "category": 7,
+        "weight": 100,
+        "index": 867
+      },
+      {
+        "itemId": 49342,
+        "category": 7,
+        "weight": 0,
+        "index": 868
+      },
+      {
+        "itemId": 49343,
+        "category": 7,
+        "weight": 0,
+        "index": 869
+      }
+    ],
+    "49320": [
+      {
+        "itemId": 2013000,
+        "category": 5,
+        "weight": 100,
+        "index": 870
+      },
+      {
+        "itemId": 2013010,
+        "category": 5,
+        "weight": 100,
+        "index": 871
+      },
+      {
+        "itemId": 2013020,
+        "category": 5,
+        "weight": 100,
+        "index": 872
+      },
+      {
+        "itemId": 2013100,
+        "category": 5,
+        "weight": 100,
+        "index": 873
+      },
+      {
+        "itemId": 2013110,
+        "category": 5,
+        "weight": 100,
+        "index": 874
+      },
+      {
+        "itemId": 2013120,
+        "category": 5,
+        "weight": 100,
+        "index": 875
+      },
+      {
+        "itemId": 2013200,
+        "category": 5,
+        "weight": 100,
+        "index": 876
+      },
+      {
+        "itemId": 2013210,
+        "category": 5,
+        "weight": 100,
+        "index": 877
+      },
+      {
+        "itemId": 2013220,
+        "category": 5,
+        "weight": 100,
+        "index": 878
+      },
+      {
+        "itemId": 2013300,
+        "category": 5,
+        "weight": 100,
+        "index": 879
+      },
+      {
+        "itemId": 2013310,
+        "category": 5,
+        "weight": 100,
+        "index": 880
+      },
+      {
+        "itemId": 2013320,
+        "category": 5,
+        "weight": 100,
+        "index": 881
+      }
+    ],
+    "49321": [
+      {
+        "itemId": 2010000,
+        "category": 5,
+        "weight": 100,
+        "index": 882
+      },
+      {
+        "itemId": 2010010,
+        "category": 5,
+        "weight": 100,
+        "index": 883
+      },
+      {
+        "itemId": 2010020,
+        "category": 5,
+        "weight": 100,
+        "index": 884
+      },
+      {
+        "itemId": 2010100,
+        "category": 5,
+        "weight": 100,
+        "index": 885
+      },
+      {
+        "itemId": 2010110,
+        "category": 5,
+        "weight": 100,
+        "index": 886
+      },
+      {
+        "itemId": 2010120,
+        "category": 5,
+        "weight": 100,
+        "index": 887
+      },
+      {
+        "itemId": 2010200,
+        "category": 5,
+        "weight": 100,
+        "index": 888
+      },
+      {
+        "itemId": 2010210,
+        "category": 5,
+        "weight": 100,
+        "index": 889
+      },
+      {
+        "itemId": 2010220,
+        "category": 5,
+        "weight": 100,
+        "index": 890
+      },
+      {
+        "itemId": 2010300,
+        "category": 5,
+        "weight": 100,
+        "index": 891
+      },
+      {
+        "itemId": 2010310,
+        "category": 5,
+        "weight": 100,
+        "index": 892
+      },
+      {
+        "itemId": 2010320,
+        "category": 5,
+        "weight": 100,
+        "index": 893
+      }
+    ],
+    "49330": [
+      {
+        "itemId": 2013001,
+        "category": 5,
+        "weight": 100,
+        "index": 894
+      },
+      {
+        "itemId": 2013011,
+        "category": 5,
+        "weight": 100,
+        "index": 895
+      },
+      {
+        "itemId": 2013021,
+        "category": 5,
+        "weight": 100,
+        "index": 896
+      },
+      {
+        "itemId": 2013101,
+        "category": 5,
+        "weight": 100,
+        "index": 897
+      },
+      {
+        "itemId": 2013111,
+        "category": 5,
+        "weight": 100,
+        "index": 898
+      },
+      {
+        "itemId": 2013121,
+        "category": 5,
+        "weight": 100,
+        "index": 899
+      },
+      {
+        "itemId": 2013201,
+        "category": 5,
+        "weight": 100,
+        "index": 900
+      },
+      {
+        "itemId": 2013211,
+        "category": 5,
+        "weight": 100,
+        "index": 901
+      },
+      {
+        "itemId": 2013221,
+        "category": 5,
+        "weight": 100,
+        "index": 902
+      },
+      {
+        "itemId": 2013301,
+        "category": 5,
+        "weight": 100,
+        "index": 903
+      },
+      {
+        "itemId": 2013311,
+        "category": 5,
+        "weight": 100,
+        "index": 904
+      },
+      {
+        "itemId": 2013321,
+        "category": 5,
+        "weight": 100,
+        "index": 905
+      }
+    ],
+    "49331": [
+      {
+        "itemId": 2010001,
+        "category": 5,
+        "weight": 100,
+        "index": 906
+      },
+      {
+        "itemId": 2010011,
+        "category": 5,
+        "weight": 100,
+        "index": 907
+      },
+      {
+        "itemId": 2010021,
+        "category": 5,
+        "weight": 100,
+        "index": 908
+      },
+      {
+        "itemId": 2010101,
+        "category": 5,
+        "weight": 100,
+        "index": 909
+      },
+      {
+        "itemId": 2010111,
+        "category": 5,
+        "weight": 100,
+        "index": 910
+      },
+      {
+        "itemId": 2010121,
+        "category": 5,
+        "weight": 100,
+        "index": 911
+      },
+      {
+        "itemId": 2010201,
+        "category": 5,
+        "weight": 100,
+        "index": 912
+      },
+      {
+        "itemId": 2010211,
+        "category": 5,
+        "weight": 100,
+        "index": 913
+      },
+      {
+        "itemId": 2010221,
+        "category": 5,
+        "weight": 100,
+        "index": 914
+      },
+      {
+        "itemId": 2010301,
+        "category": 5,
+        "weight": 100,
+        "index": 915
+      },
+      {
+        "itemId": 2010311,
+        "category": 5,
+        "weight": 100,
+        "index": 916
+      },
+      {
+        "itemId": 2010321,
+        "category": 5,
+        "weight": 100,
+        "index": 917
+      }
+    ],
+    "49332": [
+      {
+        "itemId": 2011001,
+        "category": 5,
+        "weight": 100,
+        "index": 918
+      },
+      {
+        "itemId": 2011011,
+        "category": 5,
+        "weight": 100,
+        "index": 919
+      },
+      {
+        "itemId": 2011021,
+        "category": 5,
+        "weight": 100,
+        "index": 920
+      },
+      {
+        "itemId": 2011101,
+        "category": 5,
+        "weight": 100,
+        "index": 921
+      },
+      {
+        "itemId": 2011111,
+        "category": 5,
+        "weight": 100,
+        "index": 922
+      },
+      {
+        "itemId": 2011121,
+        "category": 5,
+        "weight": 100,
+        "index": 923
+      },
+      {
+        "itemId": 2011201,
+        "category": 5,
+        "weight": 100,
+        "index": 924
+      },
+      {
+        "itemId": 2011211,
+        "category": 5,
+        "weight": 100,
+        "index": 925
+      },
+      {
+        "itemId": 2011221,
+        "category": 5,
+        "weight": 100,
+        "index": 926
+      },
+      {
+        "itemId": 2011301,
+        "category": 5,
+        "weight": 100,
+        "index": 927
+      },
+      {
+        "itemId": 2011311,
+        "category": 5,
+        "weight": 100,
+        "index": 928
+      },
+      {
+        "itemId": 2011321,
+        "category": 5,
+        "weight": 100,
+        "index": 929
+      }
+    ],
+    "49340": [
+      {
+        "itemId": 2013002,
+        "category": 5,
+        "weight": 100,
+        "index": 930
+      },
+      {
+        "itemId": 2013012,
+        "category": 5,
+        "weight": 100,
+        "index": 931
+      },
+      {
+        "itemId": 2013022,
+        "category": 5,
+        "weight": 100,
+        "index": 932
+      },
+      {
+        "itemId": 2013102,
+        "category": 5,
+        "weight": 100,
+        "index": 933
+      },
+      {
+        "itemId": 2013112,
+        "category": 5,
+        "weight": 100,
+        "index": 934
+      },
+      {
+        "itemId": 2013122,
+        "category": 5,
+        "weight": 100,
+        "index": 935
+      },
+      {
+        "itemId": 2013202,
+        "category": 5,
+        "weight": 100,
+        "index": 936
+      },
+      {
+        "itemId": 2013212,
+        "category": 5,
+        "weight": 100,
+        "index": 937
+      },
+      {
+        "itemId": 2013222,
+        "category": 5,
+        "weight": 100,
+        "index": 938
+      },
+      {
+        "itemId": 2013302,
+        "category": 5,
+        "weight": 100,
+        "index": 939
+      },
+      {
+        "itemId": 2013312,
+        "category": 5,
+        "weight": 100,
+        "index": 940
+      },
+      {
+        "itemId": 2013322,
+        "category": 5,
+        "weight": 100,
+        "index": 941
+      }
+    ],
+    "49341": [
+      {
+        "itemId": 2010002,
+        "category": 5,
+        "weight": 100,
+        "index": 942
+      },
+      {
+        "itemId": 2010012,
+        "category": 5,
+        "weight": 100,
+        "index": 943
+      },
+      {
+        "itemId": 2010022,
+        "category": 5,
+        "weight": 100,
+        "index": 944
+      },
+      {
+        "itemId": 2010102,
+        "category": 5,
+        "weight": 100,
+        "index": 945
+      },
+      {
+        "itemId": 2010112,
+        "category": 5,
+        "weight": 100,
+        "index": 946
+      },
+      {
+        "itemId": 2010122,
+        "category": 5,
+        "weight": 100,
+        "index": 947
+      },
+      {
+        "itemId": 2010202,
+        "category": 5,
+        "weight": 100,
+        "index": 948
+      },
+      {
+        "itemId": 2010212,
+        "category": 5,
+        "weight": 100,
+        "index": 949
+      },
+      {
+        "itemId": 2010222,
+        "category": 5,
+        "weight": 100,
+        "index": 950
+      },
+      {
+        "itemId": 2010302,
+        "category": 5,
+        "weight": 100,
+        "index": 951
+      },
+      {
+        "itemId": 2010312,
+        "category": 5,
+        "weight": 100,
+        "index": 952
+      },
+      {
+        "itemId": 2010322,
+        "category": 5,
+        "weight": 100,
+        "index": 953
+      }
+    ],
+    "49342": [
+      {
+        "itemId": 2011002,
+        "category": 5,
+        "weight": 100,
+        "index": 954
+      },
+      {
+        "itemId": 2011012,
+        "category": 5,
+        "weight": 100,
+        "index": 955
+      },
+      {
+        "itemId": 2011022,
+        "category": 5,
+        "weight": 100,
+        "index": 956
+      },
+      {
+        "itemId": 2011102,
+        "category": 5,
+        "weight": 100,
+        "index": 957
+      },
+      {
+        "itemId": 2011112,
+        "category": 5,
+        "weight": 100,
+        "index": 958
+      },
+      {
+        "itemId": 2011122,
+        "category": 5,
+        "weight": 100,
+        "index": 959
+      },
+      {
+        "itemId": 2011202,
+        "category": 5,
+        "weight": 100,
+        "index": 960
+      },
+      {
+        "itemId": 2011212,
+        "category": 5,
+        "weight": 100,
+        "index": 961
+      },
+      {
+        "itemId": 2011222,
+        "category": 5,
+        "weight": 100,
+        "index": 962
+      },
+      {
+        "itemId": 2011302,
+        "category": 5,
+        "weight": 100,
+        "index": 963
+      },
+      {
+        "itemId": 2011312,
+        "category": 5,
+        "weight": 100,
+        "index": 964
+      },
+      {
+        "itemId": 2011322,
+        "category": 5,
+        "weight": 100,
+        "index": 965
+      }
+    ],
+    "49343": [
+      {
+        "itemId": 2012002,
+        "category": 5,
+        "weight": 100,
+        "index": 966
+      },
+      {
+        "itemId": 2012012,
+        "category": 5,
+        "weight": 100,
+        "index": 967
+      },
+      {
+        "itemId": 2012022,
+        "category": 5,
+        "weight": 100,
+        "index": 968
+      },
+      {
+        "itemId": 2012102,
+        "category": 5,
+        "weight": 100,
+        "index": 969
+      },
+      {
+        "itemId": 2012112,
+        "category": 5,
+        "weight": 100,
+        "index": 970
+      },
+      {
+        "itemId": 2012122,
+        "category": 5,
+        "weight": 100,
+        "index": 971
+      },
+      {
+        "itemId": 2012202,
+        "category": 5,
+        "weight": 100,
+        "index": 972
+      },
+      {
+        "itemId": 2012212,
+        "category": 5,
+        "weight": 100,
+        "index": 973
+      },
+      {
+        "itemId": 2012222,
+        "category": 5,
+        "weight": 100,
+        "index": 974
+      },
+      {
+        "itemId": 2012302,
+        "category": 5,
+        "weight": 100,
+        "index": 975
+      },
+      {
+        "itemId": 2012312,
+        "category": 5,
+        "weight": 100,
+        "index": 976
+      },
+      {
+        "itemId": 2012322,
+        "category": 5,
+        "weight": 100,
+        "index": 977
+      }
+    ]
+  }
+}

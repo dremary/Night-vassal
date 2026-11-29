@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.3.3.0",
+  "regulationSha256": "876A3CA279A4561D0C69F81FE5E510C75C59AB9A8A201694F8CF4A42C91E0268",
+  "category": "incantations",
+  "paramRows": 93,
+  "uniqueIcons": 93,
+  "missingIconIds": [],
+  "items": [
+    {
+      "paramId": 6000,
+      "name": "燃火",
+      "iconId": 6200
+    },
+    {
+      "paramId": 6001,
+      "name": "火焰啊！",
+      "iconId": 6201
+    },
+    {
+      "paramId": 6010,
+      "name": "投火",
+      "iconId": 6202
+    },
+    {
+      "paramId": 6020,
+      "name": "火焰啊，倾注吧",
+      "iconId": 6206
+    },
+    {
+      "paramId": 6030,
+      "name": "火焰啊，缠绕吧",
+      "iconId": 6209
+    },
+    {
+      "paramId": 6050,
+      "name": "火焰啊，赐予我力量！",
+      "iconId": 6308
+    },
+    {
+      "paramId": 6060,
+      "name": "火焰的庇佑啊",
+      "iconId": 6309
+    },
+    {
+      "paramId": 6100,
+      "name": "感受巨人火焰吧",
+      "iconId": 6204
+    },
+    {
+      "paramId": 6110,
+      "name": "恶神火焰",
+      "iconId": 6207
+    },
+    {
+      "paramId": 6120,
+      "name": "火焰啊，吞噬一切！",
+      "iconId": 6211
+    },
+    {
+      "paramId": 6210,
+      "name": "黑焰",
+      "iconId": 6203
+    },
+    {
+      "paramId": 6220,
+      "name": "火焰啊，喷发吧",
+      "iconId": 6208
+    },
+    {
+      "paramId": 6230,
+      "name": "横扫黑焰",
+      "iconId": 6210
+    },
+    {
+      "paramId": 6240,
+      "name": "黑焰仪式",
+      "iconId": 6214
+    },
+    {
+      "paramId": 6250,
+      "name": "黑焰刀刃",
+      "iconId": 6306
+    },
+    {
+      "paramId": 6260,
+      "name": "黑焰庇佑",
+      "iconId": 6310
+    },
+    {
+      "paramId": 6270,
+      "name": "贵族气场",
+      "iconId": 6055
+    },
+    {
+      "paramId": 6300,
+      "name": "血焰爪痕",
+      "iconId": 6056
+    },
+    {
+      "paramId": 6310,
+      "name": "授血",
+      "iconId": 6254
+    },
+    {
+      "paramId": 6320,
+      "name": "血焰刀刃",
+      "iconId": 6307
+    },
+    {
+      "paramId": 6330,
+      "name": "黄金魔力防护",
+      "iconId": 6311
+    },
+    {
+      "paramId": 6340,
+      "name": "黄金树庇佑",
+      "iconId": 6255
+    },
+    {
+      "paramId": 6400,
+      "name": "拒绝",
+      "iconId": 6250
+    },
+    {
+      "paramId": 6410,
+      "name": "黄金之怒",
+      "iconId": 6251
+    },
+    {
+      "paramId": 6420,
+      "name": "紧急恢复",
+      "iconId": 6300
+    },
+    {
+      "paramId": 6421,
+      "name": "恢复",
+      "iconId": 6301
+    },
+    {
+      "paramId": 6422,
+      "name": "大恢复",
+      "iconId": 6505
+    },
+    {
+      "paramId": 6423,
+      "name": "王之恢复",
+      "iconId": 6506
+    },
+    {
+      "paramId": 6424,
+      "name": "黄金树恢复",
+      "iconId": 6302
+    },
+    {
+      "paramId": 6430,
+      "name": "恩惠赐福",
+      "iconId": 6304
+    },
+    {
+      "paramId": 6431,
+      "name": "黄金树恩惠",
+      "iconId": 6305
+    },
+    {
+      "paramId": 6450,
+      "name": "火防护",
+      "iconId": 6707
+    },
+    {
+      "paramId": 6460,
+      "name": "魔力防护",
+      "iconId": 6708
+    },
+    {
+      "paramId": 6470,
+      "name": "雷防护",
+      "iconId": 6709
+    },
+    {
+      "paramId": 6480,
+      "name": "圣防护",
+      "iconId": 6710
+    },
+    {
+      "paramId": 6490,
+      "name": "王之圣防护",
+      "iconId": 6711
+    },
+    {
+      "paramId": 6500,
+      "name": "黑夜女巫烟雾",
+      "iconId": 6253
+    },
+    {
+      "paramId": 6520,
+      "name": "诱敌幻影",
+      "iconId": 6313
+    },
+    {
+      "paramId": 6530,
+      "name": "黑暗",
+      "iconId": 6059
+    },
+    {
+      "paramId": 6600,
+      "name": "黄金树立誓",
+      "iconId": 6504
+    },
+    {
+      "paramId": 6700,
+      "name": "光环",
+      "iconId": 6252
+    },
+    {
+      "paramId": 6701,
+      "name": "化三光环",
+      "iconId": 6061
+    },
+    {
+      "paramId": 6710,
+      "name": "拉达冈的光环",
+      "iconId": 6062
+    },
+    {
+      "paramId": 6720,
+      "name": "艾尔登流星",
+      "iconId": 6063
+    },
+    {
+      "paramId": 6730,
+      "name": "回归性原理",
+      "iconId": 6064
+    },
+    {
+      "paramId": 6740,
+      "name": "不变盾牌",
+      "iconId": 6065
+    },
+    {
+      "paramId": 6750,
+      "name": "纠死圣律",
+      "iconId": 6256
+    },
+    {
+      "paramId": 6760,
+      "name": "因果性原理",
+      "iconId": 6066
+    },
+    {
+      "paramId": 6770,
+      "name": "圣律剑刃",
+      "iconId": 6067
+    },
+    {
+      "paramId": 6800,
+      "name": "兽石",
+      "iconId": 6400
+    },
+    {
+      "paramId": 6810,
+      "name": "古兰格的岩石",
+      "iconId": 6401
+    },
+    {
+      "paramId": 6820,
+      "name": "兽爪",
+      "iconId": 6402
+    },
+    {
+      "paramId": 6830,
+      "name": "古兰格的兽爪",
+      "iconId": 6403
+    },
+    {
+      "paramId": 6840,
+      "name": "野兽活力",
+      "iconId": 6500
+    },
+    {
+      "paramId": 6900,
+      "name": "雷电枪",
+      "iconId": 6406
+    },
+    {
+      "paramId": 6910,
+      "name": "古龙雷击",
+      "iconId": 6069
+    },
+    {
+      "paramId": 6920,
+      "name": "雷击",
+      "iconId": 6408
+    },
+    {
+      "paramId": 6921,
+      "name": "冰雷枪",
+      "iconId": 6072
+    },
+    {
+      "paramId": 6930,
+      "name": "精准雷击",
+      "iconId": 6073
+    },
+    {
+      "paramId": 6940,
+      "name": "古龙雷枪",
+      "iconId": 6074
+    },
+    {
+      "paramId": 6941,
+      "name": "弗尔桑克斯的雷枪",
+      "iconId": 6075
+    },
+    {
+      "paramId": 6950,
+      "name": "兰斯桑克斯的剃刀",
+      "iconId": 6076
+    },
+    {
+      "paramId": 6960,
+      "name": "雷武器",
+      "iconId": 6077
+    },
+    {
+      "paramId": 6971,
+      "name": "龙雷庇佑",
+      "iconId": 6079
+    },
+    {
+      "paramId": 7000,
+      "name": "龙焰",
+      "iconId": 6080
+    },
+    {
+      "paramId": 7001,
+      "name": "亚基尔的火焰",
+      "iconId": 6081
+    },
+    {
+      "paramId": 7010,
+      "name": "熔岩吐息",
+      "iconId": 6082
+    },
+    {
+      "paramId": 7011,
+      "name": "席欧朵利克的熔岩",
+      "iconId": 6105
+    },
+    {
+      "paramId": 7020,
+      "name": "龙冰",
+      "iconId": 6083
+    },
+    {
+      "paramId": 7021,
+      "name": "玻列琉斯的冰雾",
+      "iconId": 6084
+    },
+    {
+      "paramId": 7030,
+      "name": "腐败吐息",
+      "iconId": 6085
+    },
+    {
+      "paramId": 7031,
+      "name": "艾格基斯的腐败",
+      "iconId": 6086
+    },
+    {
+      "paramId": 7040,
+      "name": "辉石吐息",
+      "iconId": 6087
+    },
+    {
+      "paramId": 7041,
+      "name": "史玛拉格的辉石",
+      "iconId": 6088
+    },
+    {
+      "paramId": 7050,
+      "name": "普拉顿桑克斯的凋亡",
+      "iconId": 6089
+    },
+    {
+      "paramId": 7060,
+      "name": "龙爪",
+      "iconId": 6090
+    },
+    {
+      "paramId": 7080,
+      "name": "龙咬",
+      "iconId": 6091
+    },
+    {
+      "paramId": 7090,
+      "name": "桂奥尔的咆哮",
+      "iconId": 6092
+    },
+    {
+      "paramId": 7200,
+      "name": "虫丝",
+      "iconId": 6609
+    },
+    {
+      "paramId": 7210,
+      "name": "蝇群",
+      "iconId": 6611
+    },
+    {
+      "paramId": 7220,
+      "name": "毒雾",
+      "iconId": 6610
+    },
+    {
+      "paramId": 7230,
+      "name": "毒刃",
+      "iconId": 6612
+    },
+    {
+      "paramId": 7240,
+      "name": "猩红艾奥尼亚",
+      "iconId": 6713
+    },
+    {
+      "paramId": 7310,
+      "name": "癫火",
+      "iconId": 6095
+    },
+    {
+      "paramId": 7311,
+      "name": "难耐癫火",
+      "iconId": 6096
+    },
+    {
+      "paramId": 7320,
+      "name": "划空癫火",
+      "iconId": 6097
+    },
+    {
+      "paramId": 7330,
+      "name": "夏玻利利的嘶吼",
+      "iconId": 6098
+    },
+    {
+      "paramId": 7500,
+      "name": "熔炉百相之尾",
+      "iconId": 6613
+    },
+    {
+      "paramId": 7510,
+      "name": "熔炉百相之角",
+      "iconId": 6614
+    },
+    {
+      "paramId": 7520,
+      "name": "熔炉百相之喉囊",
+      "iconId": 6615
+    },
+    {
+      "paramId": 7530,
+      "name": "黑剑",
+      "iconId": 6712
+    },
+    {
+      "paramId": 7900,
+      "name": "火焰重罪",
+      "iconId": 6060
+    },
+    {
+      "paramId": 7903,
+      "name": "黄金雷防护",
+      "iconId": 6706
+    }
+  ]
+}
